@@ -1,0 +1,550 @@
+{
+  "config": {
+    "boot_chunk": 200,
+    "chunk": 1024,
+    "datasets": [
+      "isic2019",
+      "breakhis",
+      "cbis_ddsm",
+      "rfmid",
+      "vindr_cxr",
+      "chexpert"
+    ],
+    "delta": 0.05,
+    "n_boot": 2000,
+    "n_perm": 20,
+    "rules": {
+      "breakhis": "class",
+      "cbis_ddsm": "jaccard0.5",
+      "chexpert": "share",
+      "isic2019": "class",
+      "rfmid": "share",
+      "vindr_cxr": "share"
+    },
+    "seed": 0
+  },
+  "datasets": [
+    {
+      "dataset": "isic2019",
+      "images_per_patient_max": 21,
+      "images_per_patient_mean": 1.8388384754990925,
+      "n_patients": 2755,
+      "n_queries": 5066,
+      "n_valid": 5066,
+      "patient_level_equals_image_level": false,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\isic2019__class__f7bd4f12fa10\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\isic2019__class__f7bd4f12fa10\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\isic2019__class__f7bd4f12fa10\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\isic2019__biomedclip__class__de2a8e9da114\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\isic2019__clip_vitb16__class__db52ab1ba348\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\isic2019__dinov2_vitb14__class__5457d74ca53d\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\isic2019__resnet50_in__class__3b8db226f441\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\isic2019__resnet50_random__class__ceaae1d22a8a\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\isic2019__finetune__uniform__s0__a2c3611674d2\\epochs\\ep019\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\isic2019__finetune__uniform__s1__555193632987\\epochs\\ep015\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\isic2019__head__uniform__s0__ac7b8cf185c1\\epochs\\ep044\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\isic2019__head__uniform__s1__4a1764958956\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\isic2019__head__uniform__s2__1310a4436bd7\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "class",
+      "seconds": 1.4
+    },
+    {
+      "dataset": "breakhis",
+      "images_per_patient_max": 178,
+      "images_per_patient_mean": 101.06666666666666,
+      "n_patients": 15,
+      "n_queries": 1516,
+      "n_valid": 1516,
+      "patient_level_equals_image_level": false,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\breakhis__class__0400e92db758\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\breakhis__class__0400e92db758\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\breakhis__class__0400e92db758\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\breakhis__biomedclip__class__95a9f91dacf4\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\breakhis__clip_vitb16__class__24272708504c\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\breakhis__dinov2_vitb14__class__ed568cacac14\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\breakhis__resnet50_in__class__b5f523cfb376\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\breakhis__resnet50_random__class__bca1ed42ff67\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\breakhis__head__uniform__s0__6e6e2b57aa09\\epochs\\ep044\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\breakhis__head__uniform__s1__74c4ab645e69\\epochs\\ep034\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\breakhis__head__uniform__s2__3b4332917b35\\epochs\\ep034\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "class",
+      "seconds": 0.5
+    },
+    {
+      "dataset": "cbis_ddsm",
+      "images_per_patient_max": 8,
+      "images_per_patient_mean": 2.017191977077364,
+      "n_patients": 349,
+      "n_queries": 704,
+      "n_valid": 704,
+      "patient_level_equals_image_level": false,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\cbis_ddsm__jaccard0.5__fe355c7a3a54\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\cbis_ddsm__jaccard0.5__fe355c7a3a54\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\cbis_ddsm__jaccard0.5__fe355c7a3a54\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\cbis_ddsm__biomedclip__jaccard0.5__01bbce642e73\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\cbis_ddsm__clip_vitb16__jaccard0.5__5501e79eaf40\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\cbis_ddsm__dinov2_vitb14__jaccard0.5__031c37dab4ab\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\cbis_ddsm__resnet50_in__jaccard0.5__b2cab03df845\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\cbis_ddsm__resnet50_random__jaccard0.5__d615e8965a5b\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\cbis_ddsm__finetune__uniform__s0__41d3ec74667c\\epochs\\ep016\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\cbis_ddsm__finetune__uniform__s1__128c4cb9d866\\epochs\\ep019\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\cbis_ddsm__head__uniform__s0__ea7c111fe271\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\cbis_ddsm__head__uniform__s1__912fcbe2865c\\epochs\\ep044\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\cbis_ddsm__head__uniform__s2__aa100d68146b\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "jaccard0.5",
+      "seconds": 0.4
+    },
+    {
+      "dataset": "rfmid",
+      "images_per_patient_max": 1,
+      "images_per_patient_mean": 1.0,
+      "n_patients": 640,
+      "n_queries": 640,
+      "n_valid": 639,
+      "patient_level_equals_image_level": true,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\rfmid__share__0e4401a5f025\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\rfmid__share__0e4401a5f025\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\rfmid__share__0e4401a5f025\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\rfmid__biomedclip__share__28a55b3347ea\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\rfmid__clip_vitb16__share__31d2962d9ca7\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\rfmid__dinov2_vitb14__share__dacfc28607ca\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\rfmid__resnet50_in__share__4868bcc72a5b\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\rfmid__resnet50_random__share__f67a1bb97b0c\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\rfmid__finetune__uniform__s0__7e7aad53e264\\epochs\\ep017\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\rfmid__finetune__uniform__s1__a33175eb20b7\\epochs\\ep019\\eval_test",
+          "kind": "finetune",
+          "name": "finetune",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\rfmid__head__uniform__s0__11963032b405\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\rfmid__head__uniform__s1__1fbc54eaa486\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\rfmid__head__uniform__s2__9aceb916f3f0\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "share",
+      "seconds": 0.3
+    },
+    {
+      "dataset": "vindr_cxr",
+      "images_per_patient_max": 1,
+      "images_per_patient_mean": 1.0,
+      "n_patients": 3000,
+      "n_queries": 3000,
+      "n_valid": 3000,
+      "patient_level_equals_image_level": true,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\vindr_cxr__share__7ba1b7df8b6a\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\vindr_cxr__share__7ba1b7df8b6a\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\vindr_cxr__share__7ba1b7df8b6a\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__biomedclip__share__6a8afb9ccf7d\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__clip_vitb16__share__6be7de237c9e\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__dinov2_vitb14__share__97e5f1181394\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__resnet50_in__share__a5e803894fe4\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__resnet50_random__share__da7658db51a1\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\vindr_cxr__xrv_densenet__share__f1abfe956e4b\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.xrv_densenet",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\vindr_cxr__head__uniform__s0__460413ffecfd\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\vindr_cxr__head__uniform__s1__2086f9a0d1e2\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\vindr_cxr__head__uniform__s2__3d4d3f3a6045\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "share",
+      "seconds": 1.0
+    },
+    {
+      "dataset": "chexpert",
+      "images_per_patient_max": 39,
+      "images_per_patient_mean": 3.02262443438914,
+      "n_patients": 1326,
+      "n_queries": 4008,
+      "n_valid": 4008,
+      "patient_level_equals_image_level": false,
+      "rankers": [
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\chexpert__share__c22ef0e31ac6\\scorers\\random\\eval_test",
+          "kind": "random",
+          "name": "random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\chexpert__share__c22ef0e31ac6\\scorers\\degreepop_train.pair\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_common",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e1\\chexpert__share__c22ef0e31ac6\\scorers\\degreepop_train.macro\\eval_test",
+          "kind": "lazy",
+          "name": "lazy_rare",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__biomedclip__share__d441a1a0a232\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.biomedclip",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__clip_vitb16__share__042c5da3a7de\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.clip_vitb16",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__dinov2_vitb14__share__33a80c086d1d\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.dinov2_vitb14",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__resnet50_in__share__77da7ba59010\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_in",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__resnet50_random__share__f198142b10c6\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.resnet50_random",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e2_eval\\chexpert__xrv_densenet__share__66e487d29dbc\\eval_test",
+          "kind": "encoder",
+          "name": "encoder.xrv_densenet",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\chexpert__head__uniform__s0__05c61d8e8e7c\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "0"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\chexpert__head__uniform__s1__0235c26aff74\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "1"
+        },
+        {
+          "dir": "C:\\Users\\hozo1\\qbc_work\\runs\\e3\\chexpert__head__uniform__s2__4a2fa89c13ca\\epochs\\ep049\\eval_test",
+          "kind": "head",
+          "name": "head",
+          "seed": "2"
+        }
+      ],
+      "rule": "share",
+      "seconds": 1.1
+    }
+  ]
+}

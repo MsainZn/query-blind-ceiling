@@ -1,0 +1,11 @@
+# E6: checks of the main comparisons from saved per-query test results (CPU only; nothing is trained or re-scored).
+#   permutation: each test query gets the top-100 list a ranker returned for another query
+#   bootstrap:   patient-level paired bootstrap of the scores, the lazy-vs-model differences and the Free ratio
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert]
+rules: {isic2019: class, breakhis: class, cbis_ddsm: jaccard0.5, rfmid: share, vindr_cxr: share, chexpert: share}
+n_perm: 20        # random derangements of the test queries
+n_boot: 2000      # bootstrap resamples (patient level and query level)
+delta: 0.05       # 95% intervals
+seed: 0
+chunk: 1024       # test queries per block in the permutation test
+boot_chunk: 200   # resamples per block in the bootstrap

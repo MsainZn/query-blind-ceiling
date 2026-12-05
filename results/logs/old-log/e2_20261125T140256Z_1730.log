@@ -1,0 +1,40 @@
+== e2 eval | Wed, Nov 25, 2026  2:02:56 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e2_20261125T140256Z_1730.log
+2026-11-25 14:03:00,315 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 14:03:00,785 WARNING qbc.exp: skipping breakhis: breakhis is not prepared (C:\Users\hozo1\qbc_work\prepared\breakhis\breakhis__165bf58322d6); run scripts/03_prepare_data.sh breakhis
+2026-11-25 14:03:00,786 WARNING qbc.exp: skipping cbis_ddsm: cbis_ddsm is not prepared (C:\Users\hozo1\qbc_work\prepared\cbis_ddsm\cbis_ddsm__7af98c2425a3); run scripts/03_prepare_data.sh cbis_ddsm
+2026-11-25 14:03:00,786 WARNING qbc.exp: skipping rfmid: rfmid is not prepared (C:\Users\hozo1\qbc_work\prepared\rfmid\rfmid__cb74e5f0e45c); run scripts/03_prepare_data.sh rfmid
+2026-11-25 14:03:00,786 WARNING qbc.exp: skipping vindr_cxr: vindr_cxr is not prepared (C:\Users\hozo1\qbc_work\prepared\vindr_cxr\vindr_cxr__fc98acee9bb4); run scripts/03_prepare_data.sh vindr_cxr
+2026-11-25 14:03:00,786 WARNING qbc.exp: skipping chexpert: chexpert is not prepared (C:\Users\hozo1\qbc_work\prepared\chexpert\chexpert__6415fd5aab3a); run scripts/03_prepare_data.sh chexpert
+2026-11-25 14:03:00,808 WARNING qbc.exp: skipping padchest: prepared label-only (no images)
+2026-11-25 14:03:02,816 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.7s
+2026-11-25 14:03:13,858 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-25 14:03:31,612 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-25 14:03:48,579 INFO qbc.e2: E2 isic2019 resnet50_in class val: {'micro.P@10': 0.505, 'micro.R@10': 0.001, 'micro.AP@10': 0.404, 'micro.NDCG@10': 0.511, 'macro.P@10': 0.271, 'macro.R@10': 0.003, 'macro.AP@10': 0.185, 'macro.NDCG@10': 0.276}
+2026-11-25 14:03:48,579 INFO qbc.e2: E2 isic2019 resnet50_in class test: {'micro.P@10': 0.524, 'micro.R@10': 0.001, 'micro.AP@10': 0.423, 'micro.NDCG@10': 0.531, 'macro.P@10': 0.27, 'macro.R@10': 0.002, 'macro.AP@10': 0.192, 'macro.NDCG@10': 0.28}
+2026-11-25 14:03:48,579 INFO qbc.e2: E2 isic2019 resnet50_in class train: {'micro.P@10': 0.572, 'micro.R@10': 0.002, 'micro.AP@10': 0.487, 'micro.NDCG@10': 0.606, 'macro.P@10': 0.339, 'macro.R@10': 0.004, 'macro.AP@10': 0.269, 'macro.NDCG@10': 0.391}
+2026-11-25 14:04:51,164 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-25 14:05:00,134 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-25 14:05:17,463 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-25 14:05:34,217 INFO qbc.e2: E2 isic2019 resnet50_random class val: {'micro.P@10': 0.451, 'micro.R@10': 0.001, 'micro.AP@10': 0.355, 'micro.NDCG@10': 0.457, 'macro.P@10': 0.199, 'macro.R@10': 0.001, 'macro.AP@10': 0.132, 'macro.NDCG@10': 0.201}
+2026-11-25 14:05:34,217 INFO qbc.e2: E2 isic2019 resnet50_random class test: {'micro.P@10': 0.479, 'micro.R@10': 0.001, 'micro.AP@10': 0.379, 'micro.NDCG@10': 0.483, 'macro.P@10': 0.206, 'macro.R@10': 0.001, 'macro.AP@10': 0.139, 'macro.NDCG@10': 0.212}
+2026-11-25 14:05:34,218 INFO qbc.e2: E2 isic2019 resnet50_random class train: {'micro.P@10': 0.502, 'micro.R@10': 0.001, 'micro.AP@10': 0.406, 'micro.NDCG@10': 0.521, 'macro.P@10': 0.244, 'macro.R@10': 0.002, 'macro.AP@10': 0.174, 'macro.NDCG@10': 0.271}
+2026-11-25 14:06:35,861 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-25 14:06:44,661 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-25 14:07:01,875 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-25 14:07:18,033 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class val: {'micro.P@10': 0.524, 'micro.R@10': 0.001, 'micro.AP@10': 0.429, 'micro.NDCG@10': 0.531, 'macro.P@10': 0.271, 'macro.R@10': 0.002, 'macro.AP@10': 0.194, 'macro.NDCG@10': 0.282}
+2026-11-25 14:07:18,033 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class test: {'micro.P@10': 0.554, 'micro.R@10': 0.001, 'micro.AP@10': 0.455, 'micro.NDCG@10': 0.56, 'macro.P@10': 0.293, 'macro.R@10': 0.003, 'macro.AP@10': 0.209, 'macro.NDCG@10': 0.306}
+2026-11-25 14:07:18,033 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class train: {'micro.P@10': 0.604, 'micro.R@10': 0.002, 'micro.AP@10': 0.524, 'micro.NDCG@10': 0.638, 'macro.P@10': 0.36, 'macro.R@10': 0.004, 'macro.AP@10': 0.29, 'macro.NDCG@10': 0.415}
+2026-11-25 14:08:18,100 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-25 14:08:26,940 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-25 14:08:43,822 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-25 14:09:00,129 INFO qbc.e2: E2 isic2019 clip_vitb16 class val: {'micro.P@10': 0.521, 'micro.R@10': 0.001, 'micro.AP@10': 0.422, 'micro.NDCG@10': 0.526, 'macro.P@10': 0.27, 'macro.R@10': 0.002, 'macro.AP@10': 0.189, 'macro.NDCG@10': 0.277}
+2026-11-25 14:09:00,130 INFO qbc.e2: E2 isic2019 clip_vitb16 class test: {'micro.P@10': 0.538, 'micro.R@10': 0.001, 'micro.AP@10': 0.436, 'micro.NDCG@10': 0.543, 'macro.P@10': 0.285, 'macro.R@10': 0.003, 'macro.AP@10': 0.199, 'macro.NDCG@10': 0.291}
+2026-11-25 14:09:00,130 INFO qbc.e2: E2 isic2019 clip_vitb16 class train: {'micro.P@10': 0.592, 'micro.R@10': 0.002, 'micro.AP@10': 0.505, 'micro.NDCG@10': 0.622, 'macro.P@10': 0.358, 'macro.R@10': 0.004, 'macro.AP@10': 0.28, 'macro.NDCG@10': 0.404}
+2026-11-25 14:10:00,021 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-25 14:10:08,710 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-25 14:10:25,911 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-25 14:10:42,148 INFO qbc.e2: E2 isic2019 biomedclip class val: {'micro.P@10': 0.543, 'micro.R@10': 0.001, 'micro.AP@10': 0.441, 'micro.NDCG@10': 0.546, 'macro.P@10': 0.306, 'macro.R@10': 0.004, 'macro.AP@10': 0.224, 'macro.NDCG@10': 0.312}
+2026-11-25 14:10:42,148 INFO qbc.e2: E2 isic2019 biomedclip class test: {'micro.P@10': 0.561, 'micro.R@10': 0.002, 'micro.AP@10': 0.458, 'micro.NDCG@10': 0.565, 'macro.P@10': 0.328, 'macro.R@10': 0.005, 'macro.AP@10': 0.243, 'macro.NDCG@10': 0.336}
+2026-11-25 14:10:42,148 INFO qbc.e2: E2 isic2019 biomedclip class train: {'micro.P@10': 0.609, 'micro.R@10': 0.002, 'micro.AP@10': 0.526, 'micro.NDCG@10': 0.64, 'macro.P@10': 0.4, 'macro.R@10': 0.006, 'macro.AP@10': 0.325, 'macro.NDCG@10': 0.449}
+2026-11-25 14:11:41,945 WARNING qbc.e2: skip isic2019/xrv_densenet: features for isic2019/xrv_densenet not extracted (C:\Users\hozo1\qbc_work\runs\e2_extract\isic2019__xrv_densenet__missing); run scripts/e2.sh extract
+2026-11-25 14:11:47,771 INFO qbc.e2: E2 summary -> C:\Users\hozo1\qbc_work\results\e2\summary_20261125T141141Z_48ee47 (9 flips, 3 resolved by bootstrap)

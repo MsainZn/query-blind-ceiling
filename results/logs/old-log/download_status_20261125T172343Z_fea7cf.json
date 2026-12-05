@@ -1,0 +1,60 @@
+[
+  {
+    "dataset": "isic2019",
+    "images": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\isic2019"
+  },
+  {
+    "dataset": "breakhis",
+    "images": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\breakhis"
+  },
+  {
+    "dataset": "cbis_ddsm",
+    "images": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\cbis_ddsm"
+  },
+  {
+    "dataset": "rfmid",
+    "images": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\rfmid"
+  },
+  {
+    "dataset": "vindr_cxr",
+    "images": "ok",
+    "labels": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\vindr_cxr"
+  },
+  {
+    "dataset": "chexpert",
+    "images": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\chexpert"
+  },
+  {
+    "dataset": "padchest",
+    "images": "manual",
+    "labels": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\padchest"
+  },
+  {
+    "dataset": "nih14",
+    "images": "manual",
+    "labels": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\nih14"
+  },
+  {
+    "dataset": "nih_google2019",
+    "images": "manual",
+    "labels": "ok",
+    "ok": true,
+    "raw": "C:\\Users\\hozo1\\qbc_work\\raw\\nih_google2019"
+  }
+]

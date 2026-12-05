@@ -1,0 +1,16 @@
+dataset,mode,anchor_law,check,status,uniform,pop,note,n_resolved
+cbis_ddsm,finetune,micro,T3b-1 beta(uniform) > beta(inbatch),held,,,,
+cbis_ddsm,finetune,micro,T3b-2 logQ correction moves beta back to uniform,failed,,,,
+cbis_ddsm,finetune,micro,"T3b-3 preferred sampler reverses (micro, K=1024)",failed,inbatch,inbatch,,
+cbis_ddsm,finetune,micro,"T3b-3 preferred sampler reverses (pair, K=1024)",failed,inbatch,inbatch,,
+cbis_ddsm,finetune,micro,"T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",unresolved,,,,
+cbis_ddsm,finetune,micro,T3b-2cf logQ moves beta_CF back to uniform (pair),failed,,,,
+cbis_ddsm,finetune,micro,CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair),failed,,,for information: with micro anchors the training popularity differs from q_pair,
+isic2019,finetune,micro,T3a no resolved sampler effect (partition),failed,,,,31
+rfmid,finetune,micro,T3b-1 beta(uniform) > beta(inbatch),held,,,,
+rfmid,finetune,micro,T3b-2 logQ correction moves beta back to uniform,held,,,,
+rfmid,finetune,micro,"T3b-3 preferred sampler reverses (micro, K=1024)",held,uniform,inbatch,,
+rfmid,finetune,micro,"T3b-3 preferred sampler reverses (pair, K=1024)",held,uniform,inbatch,,
+rfmid,finetune,micro,"T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",held,,,,
+rfmid,finetune,micro,T3b-2cf logQ moves beta_CF back to uniform (pair),held,,,,
+rfmid,finetune,micro,CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair),failed,,,for information: with micro anchors the training popularity differs from q_pair,

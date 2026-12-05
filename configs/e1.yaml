@@ -1,0 +1,19 @@
+# E1: query-blind rankers (DegreePop from train labels, oracle DegreePop, learned heads on frozen features).
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest]
+head_encoders: [resnet50_in, dinov2_vitb14, clip_vitb16, biomedclip]   # need E2 features (scripts/e2.sh extract first)
+head_targets: [pair, macro]
+folds: 5
+n_train_queries: 5000
+seed: 0
+device: auto
+convergence_Ks: [16, 64, 256, 1024, 4096, 16384]
+convergence_draws: 2
+eval: &eval
+  ks: [1, 5, 10, 20, 50, 100]
+  lk_Ks: [16, 64, 256, 1024]
+  lk_laws: [uniform, balanced, pop]
+  draws: 4
+  chunk: 256
+  seed: 0
+  n_boot: 1000
+  delta: 0.05

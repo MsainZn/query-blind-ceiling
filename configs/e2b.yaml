@@ -1,0 +1,27 @@
+# E2b: inference-time debiasing  s' = cos/tau* - alpha * [log prior(v) - log R_target(v)]
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest]
+encoders: [resnet50_in, dinov2_vitb14, clip_vitb16, biomedclip]
+rules: primary              # primary = first rule listed for the dataset | all | [list]
+priors: [degree, micro_q, implied, learned]
+learned_head_encoder: null  # null = the same encoder's E1 head
+targets: [uniform, balanced]
+alphas: [0, 0.25, 0.5, 0.75, 1.0, 1.5]
+qbnorm_betas: [10, 20, 50]
+nnn: {ks: [16, 128], alphas: [0.25, 0.5, 1.0]}
+querybank_size: 5000
+objectives: [macro.R@10, rare.macro.R@10, micro.mAP, micro.P@10, knn@10.balanced_accuracy, knn@10.macro_auroc]
+also_report: [micro.R@10, macro.mAP, pair.P@10, rare.macro_label.R@10]
+splits: [val, test]
+n_train_queries: 5000
+seed: 0
+device: auto
+eval:
+  ks: [1, 5, 10, 20, 50, 100]
+  lk_Ks: [256]
+  lk_laws: [uniform, balanced]
+  draws: 2
+  chunk: 256
+  seed: 0
+  n_boot: 500
+  delta: 0.05
+  top_save: 20

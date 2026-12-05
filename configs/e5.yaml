@@ -1,0 +1,17 @@
+# E5: P-IBISA saliency of the query-blind head vs the encoder (self mode).
+datasets: [isic2019, cbis_ddsm]
+rules: {isic2019: class, cbis_ddsm: jaccard0.5}
+encoder: resnet50_in
+image_size: 224
+n_images: 200
+n_figure: 8
+mask_res: 14
+steps: 300
+lr: 0.1
+beta: 1.0
+phi: 1.0
+n_inits: 5
+init_std: 1.0
+blur_sigma: 10.0
+seed: 0
+device: auto

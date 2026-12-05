@@ -1,0 +1,16 @@
+== 03_prepare_data chexpert | Wed, Nov 25, 2026  5:51:16 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/03_prepare_data_20261125T175116Z_1863.log
+2026-11-25 17:51:20,988 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 17:51:47,755 INFO qbc.prepare: CheXpert: flat layout (50 of 50 probe images found under C:\Users\hozo1\qbc_work\raw\chexpert\extracted)
+2026-11-25 17:51:51,529 INFO qbc.images: image cache: 0 of 20045 already present, 20045 to write
+2026-11-25 17:51:57,462 INFO qbc.images: cached 2000 / 20045
+2026-11-25 17:52:02,525 INFO qbc.images: cached 4000 / 20045
+2026-11-25 17:52:07,793 INFO qbc.images: cached 6000 / 20045
+2026-11-25 17:52:13,172 INFO qbc.images: cached 8000 / 20045
+2026-11-25 17:52:18,521 INFO qbc.images: cached 10000 / 20045
+2026-11-25 17:52:24,148 INFO qbc.images: cached 12000 / 20045
+2026-11-25 17:52:29,286 INFO qbc.images: cached 14000 / 20045
+2026-11-25 17:52:34,126 INFO qbc.images: cached 16000 / 20045
+2026-11-25 17:52:40,418 INFO qbc.images: cached 18000 / 20045
+2026-11-25 17:52:45,394 INFO qbc.images: cached 20000 / 20045
+2026-11-25 17:52:45,628 INFO qbc.prepare: chexpert: prepared 20045 images -> C:\Users\hozo1\qbc_work\prepared\chexpert\chexpert__6415fd5aab3a ({'train': 14034, 'test': 4008, 'val': 2003})
+chexpert         prepared

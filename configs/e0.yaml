@@ -1,0 +1,4 @@
+# E0: ceilings from labels only (CPU). Label-only datasets are included.
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest, nih14, nih_google2019]
+scopes: [all, test_vs_train]
+chunk: 2048

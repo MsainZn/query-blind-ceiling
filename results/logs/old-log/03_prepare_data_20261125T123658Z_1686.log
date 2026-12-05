@@ -1,0 +1,84 @@
+== 03_prepare_data  | Wed, Nov 25, 2026 12:36:58 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/03_prepare_data_20261125T123658Z_1686.log
+2026-11-25 12:37:03,544 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 12:37:07,184 INFO qbc.images: image cache: 0 of 25331 already present, 25331 to write
+2026-11-25 12:37:16,441 INFO qbc.images: cached 2000 / 25331
+2026-11-25 12:37:24,034 INFO qbc.images: cached 4000 / 25331
+2026-11-25 12:37:30,768 INFO qbc.images: cached 6000 / 25331
+2026-11-25 12:37:38,093 INFO qbc.images: cached 8000 / 25331
+2026-11-25 12:37:45,333 INFO qbc.images: cached 10000 / 25331
+2026-11-25 12:37:52,531 INFO qbc.images: cached 12000 / 25331
+2026-11-25 12:38:03,474 INFO qbc.images: cached 14000 / 25331
+2026-11-25 12:38:14,395 INFO qbc.images: cached 16000 / 25331
+2026-11-25 12:38:26,564 INFO qbc.images: cached 18000 / 25331
+2026-11-25 12:38:41,177 INFO qbc.images: cached 20000 / 25331
+2026-11-25 12:38:51,562 INFO qbc.images: cached 22000 / 25331
+2026-11-25 12:39:02,859 INFO qbc.images: cached 24000 / 25331
+2026-11-25 12:39:10,528 INFO qbc.prepare: isic2019: prepared 25331 images -> C:\Users\hozo1\qbc_work\prepared\isic2019\isic2019__838bef6a1dde ({'train': 17732, 'test': 5066, 'val': 2533})
+isic2019         prepared
+2026-11-25 12:39:10,534 ERROR qbc: prepare breakhis failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 448, in prepare
+    b = BUILDERS[name](raw, cfg)
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 145, in build_breakhis
+    raise LayoutError(f"BreakHis: no files named SOB_*.png under {raw}")
+qbc.data.prepare.LayoutError: BreakHis: no files named SOB_*.png under C:\Users\hozo1\qbc_work\raw\breakhis
+breakhis         NOT PREPARED: BreakHis: no files named SOB_*.png under C:\Users\hozo1\qbc_work\raw\breakhis
+2026-11-25 12:39:10,547 ERROR qbc: prepare cbis_ddsm failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 448, in prepare
+    b = BUILDERS[name](raw, cfg)
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 172, in build_cbis_ddsm
+    info_path = _find_one(raw, "dicom_info.csv", "CBIS-DDSM dicom_info.csv")
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 58, in _find_one
+    raise LayoutError(f"{what}: no file matching {pattern!r} under {root}. "
+                      f"Check the download, or point the loader at the right folder.")
+qbc.data.prepare.LayoutError: CBIS-DDSM dicom_info.csv: no file matching 'dicom_info.csv' under C:\Users\hozo1\qbc_work\raw\cbis_ddsm. Check the download, or point the loader at the right folder.
+cbis_ddsm        NOT PREPARED: CBIS-DDSM dicom_info.csv: no file matching 'dicom_info.csv' under C:\Users\hozo1\qbc_work\raw\cbis_ddsm. Check the download, or point the loader at the right folder.
+2026-11-25 12:39:10,549 ERROR qbc: prepare rfmid failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 448, in prepare
+    b = BUILDERS[name](raw, cfg)
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 257, in build_rfmid
+    raise LayoutError(f"RFMiD: no *Labels*.csv under {raw}")
+qbc.data.prepare.LayoutError: RFMiD: no *Labels*.csv under C:\Users\hozo1\qbc_work\raw\rfmid
+rfmid            NOT PREPARED: RFMiD: no *Labels*.csv under C:\Users\hozo1\qbc_work\raw\rfmid
+2026-11-25 12:39:10,662 ERROR qbc: prepare vindr_cxr failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 448, in prepare
+    b = BUILDERS[name](raw, cfg)
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 322, in build_vindr_cxr
+    raise LayoutError(f"VinDr-CXR: only {found.sum()} of {len(ids)} labelled images found under {raw}")
+qbc.data.prepare.LayoutError: VinDr-CXR: only 0 of 15000 labelled images found under C:\Users\hozo1\qbc_work\raw\vindr_cxr
+vindr_cxr        NOT PREPARED: VinDr-CXR: only 0 of 15000 labelled images found under C:\Users\hozo1\qbc_work\raw\vindr_cxr
+2026-11-25 12:39:10,664 ERROR qbc: prepare chexpert failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 448, in prepare
+    b = BUILDERS[name](raw, cfg)
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 349, in build_chexpert
+    tr = _find_one(raw, "train.csv", "CheXpert train.csv")
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 58, in _find_one
+    raise LayoutError(f"{what}: no file matching {pattern!r} under {root}. "
+                      f"Check the download, or point the loader at the right folder.")
+qbc.data.prepare.LayoutError: CheXpert train.csv: no file matching 'train.csv' under C:\Users\hozo1\qbc_work\raw\chexpert. Check the download, or point the loader at the right folder.
+chexpert         NOT PREPARED: CheXpert train.csv: no file matching 'train.csv' under C:\Users\hozo1\qbc_work\raw\chexpert. Check the download, or point the loader at the right folder.
+2026-11-25 12:39:12,741 INFO qbc.prepare: padchest: prepared 20000 images -> C:\Users\hozo1\qbc_work\prepared\padchest\padchest__66e80bf00cea ({'train': 14000, 'test': 4000, 'val': 2000})
+padchest         prepared
+2026-11-25 12:39:13,085 INFO qbc.prepare: nih14: prepared 20000 images -> C:\Users\hozo1\qbc_work\prepared\nih14\nih14__2207426f4168 ({'train': 14006, 'test': 4000, 'val': 1994})
+nih14            prepared
+2026-11-25 12:39:13,126 INFO qbc.prepare: nih_google2019: prepared 4376 images -> C:\Users\hozo1\qbc_work\prepared\nih_google2019\nih_google2019__923781fbe3a8 ({'train': 3066, 'test': 875, 'val': 435})
+nih_google2019   prepared

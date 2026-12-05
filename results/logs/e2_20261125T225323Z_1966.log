@@ -1,0 +1,250 @@
+== e2 extract | Wed, Nov 25, 2026 10:53:23 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e2_20261125T225323Z_1966.log
+2026-11-25 22:53:27,360 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 22:53:27,942 WARNING qbc.exp: skipping padchest: prepared label-only (no images)
+2026-11-25 22:53:55,100 INFO qbc.e2x: isic2019/resnet50_in shard 0: 4096 images in 25.8s
+2026-11-25 22:54:20,605 INFO qbc.e2x: isic2019/resnet50_in shard 1: 4096 images in 25.5s
+2026-11-25 22:54:46,130 INFO qbc.e2x: isic2019/resnet50_in shard 2: 4096 images in 25.5s
+2026-11-25 22:55:11,813 INFO qbc.e2x: isic2019/resnet50_in shard 3: 4096 images in 25.7s
+2026-11-25 22:55:38,138 INFO qbc.e2x: isic2019/resnet50_in shard 4: 4096 images in 26.3s
+2026-11-25 22:56:05,509 INFO qbc.e2x: isic2019/resnet50_in shard 5: 4096 images in 27.4s
+2026-11-25 22:56:34,187 INFO qbc.e2x: isic2019/resnet50_in shard 6: 755 images in 28.7s
+2026-11-25 22:57:02,439 INFO qbc.e2x: isic2019/resnet50_random shard 0: 4096 images in 26.4s
+2026-11-25 22:57:28,106 INFO qbc.e2x: isic2019/resnet50_random shard 1: 4096 images in 25.7s
+2026-11-25 22:57:53,452 INFO qbc.e2x: isic2019/resnet50_random shard 2: 4096 images in 25.3s
+2026-11-25 22:58:20,097 INFO qbc.e2x: isic2019/resnet50_random shard 3: 4096 images in 26.6s
+2026-11-25 22:58:46,443 INFO qbc.e2x: isic2019/resnet50_random shard 4: 4096 images in 26.3s
+2026-11-25 22:59:12,529 INFO qbc.e2x: isic2019/resnet50_random shard 5: 4096 images in 26.1s
+2026-11-25 22:59:33,661 INFO qbc.e2x: isic2019/resnet50_random shard 6: 755 images in 21.1s
+2026-11-25 22:59:49,269 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+W1125 22:59:49.476000 12672 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:00, 839.44it/s]Loading weights:  75%|███████▌  | 168/223 [00:00<00:00, 791.72it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 1052.35it/s]
+2026-11-25 23:00:24,951 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 0: 4096 images in 31.8s
+2026-11-25 23:00:55,573 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 1: 4096 images in 30.6s
+2026-11-25 23:01:25,513 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 2: 4096 images in 29.9s
+2026-11-25 23:01:55,791 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 3: 4096 images in 30.3s
+2026-11-25 23:02:25,763 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 4: 4096 images in 30.0s
+2026-11-25 23:02:56,408 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 5: 4096 images in 30.6s
+2026-11-25 23:03:16,375 INFO qbc.e2x: isic2019/dinov2_vitb14 shard 6: 755 images in 20.0s
+2026-11-25 23:03:17,956 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:03:17,957 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:03:18,133 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-25 23:03:18,134 WARNING huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-25 23:03:18,154 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\open_clip\factory.py:555: UserWarning: QuickGELU mismatch between final model config (quick_gelu=False) and pretrained tag 'openai' (quick_gelu=True).
+  warnings.warn(
+
+2026-11-25 23:03:18,155 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:03:19,458 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:03:19,702 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:03:19,703 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:03:47,102 INFO qbc.e2x: isic2019/clip_vitb16 shard 0: 4096 images in 26.8s
+2026-11-25 23:04:13,955 INFO qbc.e2x: isic2019/clip_vitb16 shard 1: 4096 images in 26.8s
+2026-11-25 23:04:40,774 INFO qbc.e2x: isic2019/clip_vitb16 shard 2: 4096 images in 26.8s
+2026-11-25 23:05:07,819 INFO qbc.e2x: isic2019/clip_vitb16 shard 3: 4096 images in 27.0s
+2026-11-25 23:05:34,642 INFO qbc.e2x: isic2019/clip_vitb16 shard 4: 4096 images in 26.8s
+2026-11-25 23:06:01,816 INFO qbc.e2x: isic2019/clip_vitb16 shard 5: 4096 images in 27.2s
+2026-11-25 23:06:21,170 INFO qbc.e2x: isic2019/clip_vitb16 shard 6: 755 images in 19.4s
+2026-11-25 23:06:21,273 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:06:21,273 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:06:21,446 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:06:21,459 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:06:21,473 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:06:21,606 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:06:21,743 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:06:21,746 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:06:21,746 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:06:22,838 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:06:24,069 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:06:24,550 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:06:24,550 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:06:51,535 INFO qbc.e2x: isic2019/biomedclip shard 0: 4096 images in 26.2s
+2026-11-25 23:07:17,861 INFO qbc.e2x: isic2019/biomedclip shard 1: 4096 images in 26.3s
+2026-11-25 23:07:44,267 INFO qbc.e2x: isic2019/biomedclip shard 2: 4096 images in 26.4s
+2026-11-25 23:08:10,603 INFO qbc.e2x: isic2019/biomedclip shard 3: 4096 images in 26.3s
+2026-11-25 23:08:37,306 INFO qbc.e2x: isic2019/biomedclip shard 4: 4096 images in 26.7s
+2026-11-25 23:09:03,938 INFO qbc.e2x: isic2019/biomedclip shard 5: 4096 images in 26.6s
+2026-11-25 23:09:23,455 INFO qbc.e2x: isic2019/biomedclip shard 6: 755 images in 19.5s
+2026-11-25 23:09:50,639 INFO qbc.e2x: breakhis/resnet50_in shard 0: 4096 images in 26.5s
+2026-11-25 23:10:16,629 INFO qbc.e2x: breakhis/resnet50_in shard 1: 3813 images in 26.0s
+2026-11-25 23:10:41,620 INFO qbc.e2x: breakhis/resnet50_random shard 0: 4096 images in 24.5s
+2026-11-25 23:11:06,999 INFO qbc.e2x: breakhis/resnet50_random shard 1: 3813 images in 25.4s
+2026-11-25 23:11:07,354 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:00, 418.68it/s]Loading weights:  41%|████▏     | 92/223 [00:00<00:00, 435.34it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 801.64it/s]
+2026-11-25 23:11:41,072 INFO qbc.e2x: breakhis/dinov2_vitb14 shard 0: 4096 images in 33.2s
+2026-11-25 23:12:15,756 INFO qbc.e2x: breakhis/dinov2_vitb14 shard 1: 3813 images in 34.7s
+2026-11-25 23:12:15,892 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:12:15,892 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:12:16,088 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+2026-11-25 23:12:16,089 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:12:17,497 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:12:17,735 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:12:17,746 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:12:48,484 INFO qbc.e2x: breakhis/clip_vitb16 shard 0: 4096 images in 30.5s
+2026-11-25 23:13:26,036 INFO qbc.e2x: breakhis/clip_vitb16 shard 1: 3813 images in 37.5s
+2026-11-25 23:13:26,199 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:13:26,199 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:13:26,385 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:13:26,399 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:13:26,401 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:13:26,537 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:13:26,680 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:13:26,682 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:13:26,682 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:13:28,131 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:13:29,901 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:13:30,553 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:13:30,553 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:14:03,200 INFO qbc.e2x: breakhis/biomedclip shard 0: 4096 images in 32.4s
+2026-11-25 23:14:35,103 INFO qbc.e2x: breakhis/biomedclip shard 1: 3813 images in 31.9s
+2026-11-25 23:15:05,874 INFO qbc.e2x: cbis_ddsm/resnet50_in shard 0: 3566 images in 30.0s
+2026-11-25 23:15:34,173 INFO qbc.e2x: cbis_ddsm/resnet50_random shard 0: 3566 images in 27.7s
+2026-11-25 23:15:34,474 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 34/223 [00:00<00:00, 331.59it/s]Loading weights:  33%|███▎      | 74/223 [00:00<00:00, 349.43it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 716.01it/s]
+2026-11-25 23:16:07,734 INFO qbc.e2x: cbis_ddsm/dinov2_vitb14 shard 0: 3566 images in 32.8s
+2026-11-25 23:16:07,852 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:16:07,852 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:16:08,022 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+2026-11-25 23:16:08,024 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:16:09,322 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:16:09,562 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:16:09,563 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:16:39,154 INFO qbc.e2x: cbis_ddsm/clip_vitb16 shard 0: 3566 images in 29.2s
+2026-11-25 23:16:39,282 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:16:39,282 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:16:39,473 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:16:39,486 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:16:39,491 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:16:39,628 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:16:39,766 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:16:39,768 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:16:39,768 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:16:40,988 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:16:42,312 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:16:42,812 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:16:42,812 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:17:12,315 INFO qbc.e2x: cbis_ddsm/biomedclip shard 0: 3566 images in 29.0s
+2026-11-25 23:17:42,769 INFO qbc.e2x: rfmid/resnet50_in shard 0: 3200 images in 29.7s
+2026-11-25 23:18:09,627 INFO qbc.e2x: rfmid/resnet50_random shard 0: 3200 images in 26.3s
+2026-11-25 23:18:09,968 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 61/223 [00:00<00:00, 590.27it/s]Loading weights:  54%|█████▍    | 121/223 [00:00<00:00, 481.05it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 894.60it/s]
+2026-11-25 23:18:40,885 INFO qbc.e2x: rfmid/dinov2_vitb14 shard 0: 3200 images in 30.5s
+2026-11-25 23:18:41,014 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:18:41,014 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:18:41,200 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+2026-11-25 23:18:41,203 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:18:42,485 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:18:42,716 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:18:42,726 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:19:11,967 INFO qbc.e2x: rfmid/clip_vitb16 shard 0: 3200 images in 29.0s
+2026-11-25 23:19:12,145 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:19:12,145 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:19:12,321 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:19:12,336 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:19:12,338 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:19:12,475 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:19:12,614 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:19:12,616 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:19:12,617 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:19:13,940 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:19:15,307 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:19:15,879 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:19:15,879 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:19:45,202 INFO qbc.e2x: rfmid/biomedclip shard 0: 3200 images in 28.7s
+2026-11-25 23:20:17,359 INFO qbc.e2x: vindr_cxr/resnet50_in shard 0: 4096 images in 31.3s
+2026-11-25 23:20:49,050 INFO qbc.e2x: vindr_cxr/resnet50_in shard 1: 4096 images in 31.7s
+2026-11-25 23:21:20,440 INFO qbc.e2x: vindr_cxr/resnet50_in shard 2: 4096 images in 31.4s
+2026-11-25 23:21:49,082 INFO qbc.e2x: vindr_cxr/resnet50_in shard 3: 2712 images in 28.6s
+2026-11-25 23:22:18,729 INFO qbc.e2x: vindr_cxr/resnet50_random shard 0: 4096 images in 28.9s
+2026-11-25 23:22:46,080 INFO qbc.e2x: vindr_cxr/resnet50_random shard 1: 4096 images in 27.3s
+2026-11-25 23:23:14,088 INFO qbc.e2x: vindr_cxr/resnet50_random shard 2: 4096 images in 28.0s
+2026-11-25 23:23:39,866 INFO qbc.e2x: vindr_cxr/resnet50_random shard 3: 2712 images in 25.8s
+2026-11-25 23:23:40,185 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  26%|██▋       | 59/223 [00:00<00:00, 532.40it/s]Loading weights:  51%|█████     | 113/223 [00:00<00:00, 430.83it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 801.79it/s]
+2026-11-25 23:24:14,172 INFO qbc.e2x: vindr_cxr/dinov2_vitb14 shard 0: 4096 images in 33.4s
+2026-11-25 23:24:48,453 INFO qbc.e2x: vindr_cxr/dinov2_vitb14 shard 1: 4096 images in 34.3s
+2026-11-25 23:25:22,770 INFO qbc.e2x: vindr_cxr/dinov2_vitb14 shard 2: 4096 images in 34.3s
+2026-11-25 23:25:52,943 INFO qbc.e2x: vindr_cxr/dinov2_vitb14 shard 3: 2712 images in 30.2s
+2026-11-25 23:25:53,063 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:25:53,064 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:25:53,266 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+2026-11-25 23:25:53,267 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:25:54,703 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:25:54,950 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:25:54,951 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:26:26,018 INFO qbc.e2x: vindr_cxr/clip_vitb16 shard 0: 4096 images in 30.6s
+2026-11-25 23:26:57,080 INFO qbc.e2x: vindr_cxr/clip_vitb16 shard 1: 4096 images in 31.1s
+2026-11-25 23:27:27,619 INFO qbc.e2x: vindr_cxr/clip_vitb16 shard 2: 4096 images in 30.5s
+2026-11-25 23:27:55,590 INFO qbc.e2x: vindr_cxr/clip_vitb16 shard 3: 2712 images in 28.0s
+2026-11-25 23:27:55,716 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:27:55,716 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:27:55,893 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:27:55,905 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:27:55,907 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:27:56,047 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:27:56,193 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:27:56,195 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:27:56,195 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:27:57,447 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:27:58,919 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:27:59,471 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:27:59,471 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:28:30,277 INFO qbc.e2x: vindr_cxr/biomedclip shard 0: 4096 images in 30.1s
+2026-11-25 23:29:00,237 INFO qbc.e2x: vindr_cxr/biomedclip shard 1: 4096 images in 30.0s
+2026-11-25 23:29:30,309 INFO qbc.e2x: vindr_cxr/biomedclip shard 2: 4096 images in 30.1s
+2026-11-25 23:29:56,729 INFO qbc.e2x: vindr_cxr/biomedclip shard 3: 2712 images in 26.4s
+2026-11-25 23:30:22,692 INFO qbc.e2x: vindr_cxr/xrv_densenet shard 0: 4096 images in 25.1s
+2026-11-25 23:30:48,141 INFO qbc.e2x: vindr_cxr/xrv_densenet shard 1: 4096 images in 25.4s
+2026-11-25 23:31:43,444 INFO qbc.e2x: vindr_cxr/xrv_densenet shard 2: 4096 images in 55.3s
+2026-11-25 23:32:25,554 INFO qbc.e2x: vindr_cxr/xrv_densenet shard 3: 2712 images in 42.1s
+2026-11-25 23:33:13,650 INFO qbc.e2x: chexpert/resnet50_in shard 0: 4096 images in 47.2s
+2026-11-25 23:34:00,805 INFO qbc.e2x: chexpert/resnet50_in shard 1: 4096 images in 47.1s
+2026-11-25 23:34:49,219 INFO qbc.e2x: chexpert/resnet50_in shard 2: 4096 images in 48.4s
+2026-11-25 23:35:37,444 INFO qbc.e2x: chexpert/resnet50_in shard 3: 4096 images in 48.2s
+2026-11-25 23:36:22,858 INFO qbc.e2x: chexpert/resnet50_in shard 4: 3661 images in 45.4s
+2026-11-25 23:37:11,533 INFO qbc.e2x: chexpert/resnet50_random shard 0: 4096 images in 47.9s
+2026-11-25 23:37:59,515 INFO qbc.e2x: chexpert/resnet50_random shard 1: 4096 images in 48.0s
+2026-11-25 23:38:47,692 INFO qbc.e2x: chexpert/resnet50_random shard 2: 4096 images in 48.2s
+2026-11-25 23:39:35,706 INFO qbc.e2x: chexpert/resnet50_random shard 3: 4096 images in 48.0s
+2026-11-25 23:40:20,398 INFO qbc.e2x: chexpert/resnet50_random shard 4: 3661 images in 44.7s
+2026-11-25 23:40:20,722 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/facebook/dinov2-base "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 36/223 [00:00<00:00, 348.12it/s]Loading weights:  32%|███▏      | 71/223 [00:00<00:00, 321.92it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 786.24it/s]
+2026-11-25 23:41:47,443 INFO qbc.e2x: chexpert/dinov2_vitb14 shard 0: 4096 images in 86.0s
+2026-11-25 23:43:13,014 INFO qbc.e2x: chexpert/dinov2_vitb14 shard 1: 4096 images in 85.6s
+2026-11-25 23:44:38,591 INFO qbc.e2x: chexpert/dinov2_vitb14 shard 2: 4096 images in 85.6s
+2026-11-25 23:46:05,746 INFO qbc.e2x: chexpert/dinov2_vitb14 shard 3: 4096 images in 87.1s
+2026-11-25 23:47:26,474 INFO qbc.e2x: chexpert/dinov2_vitb14 shard 4: 3661 images in 80.7s
+2026-11-25 23:47:26,617 INFO open_clip.factory: Parsing model identifier. Schema: None, Identifier: ViT-B-16
+2026-11-25 23:47:26,617 INFO open_clip.factory: Loaded built-in ViT-B-16 model config.
+2026-11-25 23:47:26,801 INFO httpx2: HTTP Request: HEAD https://huggingface.co/timm/vit_base_patch16_clip_224.openai/resolve/main/open_clip_model.safetensors "HTTP/1.1 302 Found"
+2026-11-25 23:47:26,803 INFO open_clip.factory: Instantiating model architecture: CLIP
+2026-11-25 23:47:28,187 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--timm--vit_base_patch16_clip_224.openai\snapshots\977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d\open_clip_model.safetensors
+2026-11-25 23:47:28,429 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': (0.48145466, 0.4578275, 0.40821073), 'std': (0.26862954, 0.26130258, 0.27577711), 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:47:28,439 INFO open_clip.factory: Model ViT-B-16 creation process complete.
+2026-11-25 23:48:37,402 INFO qbc.e2x: chexpert/clip_vitb16 shard 0: 4096 images in 68.3s
+2026-11-25 23:49:46,008 INFO qbc.e2x: chexpert/clip_vitb16 shard 1: 4096 images in 68.6s
+2026-11-25 23:50:54,670 INFO qbc.e2x: chexpert/clip_vitb16 shard 2: 4096 images in 68.7s
+2026-11-25 23:52:02,579 INFO qbc.e2x: chexpert/clip_vitb16 shard 3: 4096 images in 67.9s
+2026-11-25 23:53:06,619 INFO qbc.e2x: chexpert/clip_vitb16 shard 4: 3661 images in 64.0s
+2026-11-25 23:53:06,758 INFO open_clip.factory: Parsing model identifier. Schema: hf-hub, Identifier: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:53:06,759 INFO open_clip.factory: Attempting to load config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:53:06,928 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-25 23:53:06,940 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/9f341de24bfb00180f1b847274256e9b65a3a32e/open_clip_config.json?%2Fmicrosoft%2FBiomedCLIP-PubMedBERT_256-vit_base_patch16_224%2Fresolve%2Fmain%2Fopen_clip_config.json=&etag=%22127246c8e2bdbec4fff72874d2814f92ac77a403%22 "HTTP/1.1 200 OK"
+2026-11-25 23:53:06,942 INFO open_clip.factory: Loaded model config from HF Hub: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+2026-11-25 23:53:07,075 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-25 23:53:07,210 INFO httpx2: HTTP Request: HEAD https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/resolve/main/open_clip_pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-25 23:53:07,212 INFO open_clip.factory: Found default weights file on HF Hub: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:53:07,212 INFO open_clip.factory: Instantiating model architecture: CustomTextCLIP
+2026-11-25 23:53:08,522 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract "HTTP/1.1 200 OK"
+2026-11-25 23:53:10,141 INFO open_clip.factory: Loading full pretrained weights from: C:\Users\hozo1\qbc_work\weights\hf\hub\models--microsoft--BiomedCLIP-PubMedBERT_256-vit_base_patch16_224\snapshots\9f341de24bfb00180f1b847274256e9b65a3a32e\open_clip_pytorch_model.bin
+2026-11-25 23:53:10,681 INFO open_clip.factory: Final image preprocessing configuration set: {'size': (224, 224), 'mode': 'RGB', 'mean': [0.48145466, 0.4578275, 0.40821073], 'std': [0.26862954, 0.26130258, 0.27577711], 'interpolation': 'bicubic', 'resize_mode': 'shortest', 'fill_color': 0}
+2026-11-25 23:53:10,681 INFO open_clip.factory: Model hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224 creation process complete.
+2026-11-25 23:54:17,266 INFO qbc.e2x: chexpert/biomedclip shard 0: 4096 images in 65.9s
+2026-11-25 23:55:22,529 INFO qbc.e2x: chexpert/biomedclip shard 1: 4096 images in 65.3s
+2026-11-25 23:56:28,204 INFO qbc.e2x: chexpert/biomedclip shard 2: 4096 images in 65.7s
+2026-11-25 23:57:34,322 INFO qbc.e2x: chexpert/biomedclip shard 3: 4096 images in 66.1s
+2026-11-25 23:58:35,851 INFO qbc.e2x: chexpert/biomedclip shard 4: 3661 images in 61.5s
+2026-11-25 23:59:33,394 INFO qbc.e2x: chexpert/xrv_densenet shard 0: 4096 images in 56.9s
+2026-11-26 00:00:30,404 INFO qbc.e2x: chexpert/xrv_densenet shard 1: 4096 images in 57.0s
+2026-11-26 00:01:27,068 INFO qbc.e2x: chexpert/xrv_densenet shard 2: 4096 images in 56.7s
+2026-11-26 00:02:24,017 INFO qbc.e2x: chexpert/xrv_densenet shard 3: 4096 images in 56.9s
+2026-11-26 00:03:17,232 INFO qbc.e2x: chexpert/xrv_densenet shard 4: 3661 images in 53.2s

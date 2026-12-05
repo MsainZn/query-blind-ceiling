@@ -1,0 +1,289 @@
+== 02_download_data  | Wed, Nov 25, 2026  4:53:18 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/02_download_data_20261125T165318Z_1831.log
+2026-11-25 16:53:23,356 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 16:53:23,369 INFO qbc.download: exists, skipping: C:\Users\hozo1\qbc_work\raw\isic2019\ISIC_2019_Training_Input.zip
+2026-11-25 16:53:23,369 INFO qbc.download: already extracted: ISIC_2019_Training_Input.zip
+2026-11-25 16:53:23,370 INFO qbc.download: exists, skipping: C:\Users\hozo1\qbc_work\raw\isic2019\ISIC_2019_Training_GroundTruth.csv
+2026-11-25 16:53:23,370 INFO qbc.download: exists, skipping: C:\Users\hozo1\qbc_work\raw\isic2019\ISIC_2019_Training_Metadata.csv
+2026-11-25 16:53:31,472 INFO qbc.download: ambarish__breakhis.zip: 268.4 / 4279.0 MB (37.2 MB/s)
+2026-11-25 16:53:38,278 INFO qbc.download: ambarish__breakhis.zip: 536.9 / 4279.0 MB (38.3 MB/s)
+2026-11-25 16:53:45,039 INFO qbc.download: ambarish__breakhis.zip: 805.3 / 4279.0 MB (38.7 MB/s)
+2026-11-25 16:53:51,331 INFO qbc.download: ambarish__breakhis.zip: 1073.7 / 4279.0 MB (39.7 MB/s)
+2026-11-25 16:53:57,611 INFO qbc.download: ambarish__breakhis.zip: 1342.2 / 4279.0 MB (40.2 MB/s)
+2026-11-25 16:54:03,983 INFO qbc.download: ambarish__breakhis.zip: 1610.6 / 4279.0 MB (40.5 MB/s)
+2026-11-25 16:54:10,850 INFO qbc.download: ambarish__breakhis.zip: 1879.0 / 4279.0 MB (40.3 MB/s)
+2026-11-25 16:54:17,248 INFO qbc.download: ambarish__breakhis.zip: 2147.5 / 4279.0 MB (40.5 MB/s)
+2026-11-25 16:54:23,741 INFO qbc.download: ambarish__breakhis.zip: 2415.9 / 4279.0 MB (40.6 MB/s)
+2026-11-25 16:54:30,524 INFO qbc.download: ambarish__breakhis.zip: 2684.4 / 4279.0 MB (40.5 MB/s)
+2026-11-25 16:54:37,594 INFO qbc.download: ambarish__breakhis.zip: 2952.8 / 4279.0 MB (40.3 MB/s)
+2026-11-25 16:54:44,608 INFO qbc.download: ambarish__breakhis.zip: 3221.2 / 4279.0 MB (40.1 MB/s)
+2026-11-25 16:54:51,244 INFO qbc.download: ambarish__breakhis.zip: 3489.7 / 4279.0 MB (40.1 MB/s)
+2026-11-25 16:54:57,602 INFO qbc.download: ambarish__breakhis.zip: 3758.1 / 4279.0 MB (40.3 MB/s)
+2026-11-25 16:55:04,159 INFO qbc.download: ambarish__breakhis.zip: 4026.5 / 4279.0 MB (40.3 MB/s)
+2026-11-25 16:55:20,317 INFO qbc.download: extracted 2000 files from ambarish__breakhis.zip
+2026-11-25 16:55:30,517 INFO qbc.download: extracted 4000 files from ambarish__breakhis.zip
+2026-11-25 16:55:40,335 INFO qbc.download: extracted 6000 files from ambarish__breakhis.zip
+2026-11-25 16:55:49,338 INFO qbc.download: extracted ambarish__breakhis.zip: 7924 new, 0 already present
+2026-11-25 16:55:57,408 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 268.4 / 5319.0 MB (36.6 MB/s)
+2026-11-25 16:56:04,183 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 536.9 / 5319.0 MB (38.0 MB/s)
+2026-11-25 16:56:11,312 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 805.3 / 5319.0 MB (37.9 MB/s)
+2026-11-25 16:56:18,239 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 1073.7 / 5319.0 MB (38.1 MB/s)
+2026-11-25 16:56:24,964 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 1342.2 / 5319.0 MB (38.5 MB/s)
+2026-11-25 16:56:31,871 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 1610.6 / 5319.0 MB (38.5 MB/s)
+2026-11-25 16:56:38,766 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 1879.0 / 5319.0 MB (38.6 MB/s)
+2026-11-25 16:56:45,584 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 2147.5 / 5319.0 MB (38.7 MB/s)
+2026-11-25 16:56:52,364 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 2415.9 / 5319.0 MB (38.8 MB/s)
+2026-11-25 16:56:59,147 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 2684.4 / 5319.0 MB (38.9 MB/s)
+2026-11-25 16:57:06,068 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 2952.8 / 5319.0 MB (38.9 MB/s)
+2026-11-25 16:57:12,860 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 3221.2 / 5319.0 MB (38.9 MB/s)
+2026-11-25 16:57:19,486 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 3489.7 / 5319.0 MB (39.0 MB/s)
+2026-11-25 16:57:26,508 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 3758.1 / 5319.0 MB (39.0 MB/s)
+2026-11-25 16:57:33,304 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 4026.5 / 5319.0 MB (39.0 MB/s)
+2026-11-25 16:57:40,211 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 4295.0 / 5319.0 MB (39.0 MB/s)
+2026-11-25 16:57:47,070 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 4563.4 / 5319.0 MB (39.0 MB/s)
+2026-11-25 16:57:53,764 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 4831.8 / 5319.0 MB (39.1 MB/s)
+2026-11-25 16:58:00,430 INFO qbc.download: awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 5100.3 / 5319.0 MB (39.1 MB/s)
+2026-11-25 16:58:19,519 INFO qbc.download: extracted 2000 files from awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip
+2026-11-25 16:58:31,847 INFO qbc.download: extracted 4000 files from awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip
+2026-11-25 16:58:43,818 INFO qbc.download: extracted 6000 files from awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip
+2026-11-25 16:58:55,824 INFO qbc.download: extracted 8000 files from awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip
+2026-11-25 16:59:07,370 INFO qbc.download: extracted 10000 files from awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip
+2026-11-25 16:59:08,810 INFO qbc.download: extracted awsaf49__cbis-ddsm-breast-cancer-image-dataset.zip: 10243 new, 0 already present
+2026-11-25 16:59:16,646 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 268.4 / 7973.8 MB (37.7 MB/s)
+2026-11-25 16:59:22,841 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 536.9 / 7973.8 MB (40.3 MB/s)
+2026-11-25 16:59:29,146 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 805.3 / 7973.8 MB (41.0 MB/s)
+2026-11-25 16:59:35,546 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 1073.7 / 7973.8 MB (41.3 MB/s)
+2026-11-25 16:59:42,185 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 1342.2 / 7973.8 MB (41.1 MB/s)
+2026-11-25 16:59:48,758 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 1610.6 / 7973.8 MB (41.0 MB/s)
+2026-11-25 16:59:55,177 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 1879.0 / 7973.8 MB (41.2 MB/s)
+2026-11-25 17:00:01,707 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 2147.5 / 7973.8 MB (41.1 MB/s)
+2026-11-25 17:00:08,073 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 2415.9 / 7973.8 MB (41.3 MB/s)
+2026-11-25 17:00:15,145 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 2684.4 / 7973.8 MB (40.9 MB/s)
+2026-11-25 17:00:21,597 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 2952.8 / 7973.8 MB (41.0 MB/s)
+2026-11-25 17:00:28,270 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 3221.2 / 7973.8 MB (40.9 MB/s)
+2026-11-25 17:00:34,808 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 3489.7 / 7973.8 MB (40.9 MB/s)
+2026-11-25 17:00:41,364 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 3758.1 / 7973.8 MB (40.9 MB/s)
+2026-11-25 17:00:47,481 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 4026.5 / 7973.8 MB (41.1 MB/s)
+2026-11-25 17:00:54,243 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 4295.0 / 7973.8 MB (41.0 MB/s)
+2026-11-25 17:01:00,636 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 4563.4 / 7973.8 MB (41.1 MB/s)
+2026-11-25 17:01:06,746 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 4831.8 / 7973.8 MB (41.2 MB/s)
+2026-11-25 17:01:13,330 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 5100.3 / 7973.8 MB (41.2 MB/s)
+2026-11-25 17:01:19,714 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 5368.7 / 7973.8 MB (41.2 MB/s)
+2026-11-25 17:01:26,168 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 5637.1 / 7973.8 MB (41.3 MB/s)
+2026-11-25 17:01:32,614 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 5905.6 / 7973.8 MB (41.3 MB/s)
+2026-11-25 17:01:39,614 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 6174.0 / 7973.8 MB (41.1 MB/s)
+2026-11-25 17:01:45,905 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 6442.5 / 7973.8 MB (41.2 MB/s)
+2026-11-25 17:01:53,016 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 6710.9 / 7973.8 MB (41.0 MB/s)
+2026-11-25 17:01:59,506 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 6979.3 / 7973.8 MB (41.1 MB/s)
+2026-11-25 17:02:06,299 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 7247.8 / 7973.8 MB (41.0 MB/s)
+2026-11-25 17:02:13,491 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 7516.2 / 7973.8 MB (40.9 MB/s)
+2026-11-25 17:02:20,560 INFO qbc.download: andrewmvd__retinal-disease-classification.zip: 7784.6 / 7973.8 MB (40.7 MB/s)
+2026-11-25 17:03:01,720 INFO qbc.download: extracted 2000 files from andrewmvd__retinal-disease-classification.zip
+2026-11-25 17:03:20,815 INFO qbc.download: extracted andrewmvd__retinal-disease-classification.zip: 3203 new, 0 already present
+2026-11-25 17:03:31,518 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 268.4 / 7887.3 MB (27.2 MB/s)
+2026-11-25 17:03:38,847 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 536.9 / 7887.3 MB (31.2 MB/s)
+2026-11-25 17:03:46,522 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 805.3 / 7887.3 MB (32.4 MB/s)
+2026-11-25 17:03:53,434 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 1073.7 / 7887.3 MB (33.8 MB/s)
+2026-11-25 17:04:00,518 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 1342.2 / 7887.3 MB (34.5 MB/s)
+2026-11-25 17:04:07,885 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 1610.6 / 7887.3 MB (34.8 MB/s)
+2026-11-25 17:04:15,039 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 1879.0 / 7887.3 MB (35.2 MB/s)
+2026-11-25 17:04:22,175 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 2147.5 / 7887.3 MB (35.5 MB/s)
+2026-11-25 17:04:29,107 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 2415.9 / 7887.3 MB (35.8 MB/s)
+2026-11-25 17:04:36,414 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 2684.4 / 7887.3 MB (35.9 MB/s)
+2026-11-25 17:04:43,533 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 2952.8 / 7887.3 MB (36.1 MB/s)
+2026-11-25 17:04:50,584 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 3221.2 / 7887.3 MB (36.2 MB/s)
+2026-11-25 17:04:57,491 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 3489.7 / 7887.3 MB (36.4 MB/s)
+2026-11-25 17:05:05,346 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 3758.1 / 7887.3 MB (36.2 MB/s)
+2026-11-25 17:05:12,693 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 4026.5 / 7887.3 MB (36.3 MB/s)
+2026-11-25 17:05:20,261 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 4295.0 / 7887.3 MB (36.2 MB/s)
+2026-11-25 17:05:27,419 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 4563.4 / 7887.3 MB (36.3 MB/s)
+2026-11-25 17:05:34,538 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 4831.8 / 7887.3 MB (36.4 MB/s)
+2026-11-25 17:05:42,439 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 5100.3 / 7887.3 MB (36.2 MB/s)
+2026-11-25 17:05:49,397 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 5368.7 / 7887.3 MB (36.3 MB/s)
+2026-11-25 17:05:56,821 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 5637.1 / 7887.3 MB (36.3 MB/s)
+2026-11-25 17:06:04,107 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 5905.6 / 7887.3 MB (36.4 MB/s)
+2026-11-25 17:06:11,253 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 6174.0 / 7887.3 MB (36.4 MB/s)
+2026-11-25 17:06:18,502 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 6442.5 / 7887.3 MB (36.4 MB/s)
+2026-11-25 17:06:25,536 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 6710.9 / 7887.3 MB (36.5 MB/s)
+2026-11-25 17:06:32,622 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 6979.3 / 7887.3 MB (36.5 MB/s)
+2026-11-25 17:06:39,639 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 7247.8 / 7887.3 MB (36.6 MB/s)
+2026-11-25 17:06:46,470 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 7516.2 / 7887.3 MB (36.7 MB/s)
+2026-11-25 17:06:53,385 INFO qbc.download: xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 7784.6 / 7887.3 MB (36.8 MB/s)
+2026-11-25 17:07:02,125 INFO qbc.download: extracted 2000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:08,205 INFO qbc.download: extracted 4000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:14,179 INFO qbc.download: extracted 6000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:20,509 INFO qbc.download: extracted 8000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:26,785 INFO qbc.download: extracted 10000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:32,994 INFO qbc.download: extracted 12000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:39,124 INFO qbc.download: extracted 14000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:45,170 INFO qbc.download: extracted 16000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:51,586 INFO qbc.download: extracted 18000 files from xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip
+2026-11-25 17:07:51,593 INFO qbc.download: extracted xhlulu__vinbigdata-chest-xray-resized-png-1024x1024.zip: 18001 new, 0 already present
+2026-11-25 17:07:59,260 INFO qbc.download: ashery__chexpert.zip: 268.4 / 11496.1 MB (38.3 MB/s)
+2026-11-25 17:08:05,471 INFO qbc.download: ashery__chexpert.zip: 536.9 / 11496.1 MB (40.6 MB/s)
+2026-11-25 17:08:11,606 INFO qbc.download: ashery__chexpert.zip: 805.3 / 11496.1 MB (41.6 MB/s)
+2026-11-25 17:08:17,833 INFO qbc.download: ashery__chexpert.zip: 1073.7 / 11496.1 MB (42.0 MB/s)
+2026-11-25 17:08:24,150 INFO qbc.download: ashery__chexpert.zip: 1342.2 / 11496.1 MB (42.1 MB/s)
+2026-11-25 17:08:30,363 INFO qbc.download: ashery__chexpert.zip: 1610.6 / 11496.1 MB (42.3 MB/s)
+2026-11-25 17:08:36,552 INFO qbc.download: ashery__chexpert.zip: 1879.0 / 11496.1 MB (42.4 MB/s)
+2026-11-25 17:08:42,715 INFO qbc.download: ashery__chexpert.zip: 2147.5 / 11496.1 MB (42.5 MB/s)
+2026-11-25 17:08:49,070 INFO qbc.download: ashery__chexpert.zip: 2415.9 / 11496.1 MB (42.5 MB/s)
+2026-11-25 17:08:55,284 INFO qbc.download: ashery__chexpert.zip: 2684.4 / 11496.1 MB (42.6 MB/s)
+2026-11-25 17:09:01,463 INFO qbc.download: ashery__chexpert.zip: 2952.8 / 11496.1 MB (42.7 MB/s)
+2026-11-25 17:09:07,733 INFO qbc.download: ashery__chexpert.zip: 3221.2 / 11496.1 MB (42.7 MB/s)
+2026-11-25 17:09:14,094 INFO qbc.download: ashery__chexpert.zip: 3489.7 / 11496.1 MB (42.6 MB/s)
+2026-11-25 17:09:20,383 INFO qbc.download: ashery__chexpert.zip: 3758.1 / 11496.1 MB (42.6 MB/s)
+2026-11-25 17:09:26,886 INFO qbc.download: ashery__chexpert.zip: 4026.5 / 11496.1 MB (42.5 MB/s)
+2026-11-25 17:09:33,642 INFO qbc.download: ashery__chexpert.zip: 4295.0 / 11496.1 MB (42.4 MB/s)
+2026-11-25 17:09:40,339 INFO qbc.download: ashery__chexpert.zip: 4563.4 / 11496.1 MB (42.2 MB/s)
+2026-11-25 17:09:47,008 INFO qbc.download: ashery__chexpert.zip: 4831.8 / 11496.1 MB (42.1 MB/s)
+2026-11-25 17:09:53,852 INFO qbc.download: ashery__chexpert.zip: 5100.3 / 11496.1 MB (41.9 MB/s)
+2026-11-25 17:10:00,601 INFO qbc.download: ashery__chexpert.zip: 5368.7 / 11496.1 MB (41.8 MB/s)
+2026-11-25 17:10:08,034 INFO qbc.download: ashery__chexpert.zip: 5637.1 / 11496.1 MB (41.5 MB/s)
+2026-11-25 17:10:14,626 INFO qbc.download: ashery__chexpert.zip: 5905.6 / 11496.1 MB (41.5 MB/s)
+2026-11-25 17:10:21,417 INFO qbc.download: ashery__chexpert.zip: 6174.0 / 11496.1 MB (41.4 MB/s)
+2026-11-25 17:10:28,288 INFO qbc.download: ashery__chexpert.zip: 6442.5 / 11496.1 MB (41.3 MB/s)
+2026-11-25 17:10:35,019 INFO qbc.download: ashery__chexpert.zip: 6710.9 / 11496.1 MB (41.2 MB/s)
+2026-11-25 17:10:41,968 INFO qbc.download: ashery__chexpert.zip: 6979.3 / 11496.1 MB (41.1 MB/s)
+2026-11-25 17:10:48,877 INFO qbc.download: ashery__chexpert.zip: 7247.8 / 11496.1 MB (41.0 MB/s)
+2026-11-25 17:10:55,631 INFO qbc.download: ashery__chexpert.zip: 7516.2 / 11496.1 MB (41.0 MB/s)
+2026-11-25 17:11:02,280 INFO qbc.download: ashery__chexpert.zip: 7784.6 / 11496.1 MB (41.0 MB/s)
+2026-11-25 17:11:08,972 INFO qbc.download: ashery__chexpert.zip: 8053.1 / 11496.1 MB (40.9 MB/s)
+2026-11-25 17:11:15,715 INFO qbc.download: ashery__chexpert.zip: 8321.5 / 11496.1 MB (40.9 MB/s)
+2026-11-25 17:11:22,490 INFO qbc.download: ashery__chexpert.zip: 8589.9 / 11496.1 MB (40.9 MB/s)
+2026-11-25 17:11:29,175 INFO qbc.download: ashery__chexpert.zip: 8858.4 / 11496.1 MB (40.8 MB/s)
+2026-11-25 17:11:35,952 INFO qbc.download: ashery__chexpert.zip: 9126.8 / 11496.1 MB (40.8 MB/s)
+2026-11-25 17:11:42,638 INFO qbc.download: ashery__chexpert.zip: 9395.2 / 11496.1 MB (40.8 MB/s)
+2026-11-25 17:11:49,289 INFO qbc.download: ashery__chexpert.zip: 9663.7 / 11496.1 MB (40.8 MB/s)
+2026-11-25 17:11:55,988 INFO qbc.download: ashery__chexpert.zip: 9932.1 / 11496.1 MB (40.7 MB/s)
+2026-11-25 17:12:02,739 INFO qbc.download: ashery__chexpert.zip: 10200.5 / 11496.1 MB (40.7 MB/s)
+2026-11-25 17:12:09,494 INFO qbc.download: ashery__chexpert.zip: 10469.0 / 11496.1 MB (40.7 MB/s)
+2026-11-25 17:12:16,235 INFO qbc.download: ashery__chexpert.zip: 10737.4 / 11496.1 MB (40.7 MB/s)
+2026-11-25 17:12:22,956 INFO qbc.download: ashery__chexpert.zip: 11005.9 / 11496.1 MB (40.7 MB/s)
+2026-11-25 17:12:29,680 INFO qbc.download: ashery__chexpert.zip: 11274.3 / 11496.1 MB (40.6 MB/s)
+2026-11-25 17:12:42,175 INFO qbc.download: extracted 2000 files from ashery__chexpert.zip
+2026-11-25 17:12:48,246 INFO qbc.download: extracted 4000 files from ashery__chexpert.zip
+2026-11-25 17:12:54,148 INFO qbc.download: extracted 6000 files from ashery__chexpert.zip
+2026-11-25 17:12:59,938 INFO qbc.download: extracted 8000 files from ashery__chexpert.zip
+2026-11-25 17:13:06,170 INFO qbc.download: extracted 10000 files from ashery__chexpert.zip
+2026-11-25 17:13:11,549 INFO qbc.download: extracted 12000 files from ashery__chexpert.zip
+2026-11-25 17:13:17,164 INFO qbc.download: extracted 14000 files from ashery__chexpert.zip
+2026-11-25 17:13:23,436 INFO qbc.download: extracted 16000 files from ashery__chexpert.zip
+2026-11-25 17:13:29,082 INFO qbc.download: extracted 18000 files from ashery__chexpert.zip
+2026-11-25 17:13:35,147 INFO qbc.download: extracted 20000 files from ashery__chexpert.zip
+2026-11-25 17:13:40,971 INFO qbc.download: extracted 22000 files from ashery__chexpert.zip
+2026-11-25 17:13:46,494 INFO qbc.download: extracted 24000 files from ashery__chexpert.zip
+2026-11-25 17:13:52,638 INFO qbc.download: extracted 26000 files from ashery__chexpert.zip
+2026-11-25 17:13:58,772 INFO qbc.download: extracted 28000 files from ashery__chexpert.zip
+2026-11-25 17:14:04,833 INFO qbc.download: extracted 30000 files from ashery__chexpert.zip
+2026-11-25 17:14:10,417 INFO qbc.download: extracted 32000 files from ashery__chexpert.zip
+2026-11-25 17:14:16,130 INFO qbc.download: extracted 34000 files from ashery__chexpert.zip
+2026-11-25 17:14:21,741 INFO qbc.download: extracted 36000 files from ashery__chexpert.zip
+2026-11-25 17:14:27,714 INFO qbc.download: extracted 38000 files from ashery__chexpert.zip
+2026-11-25 17:14:33,648 INFO qbc.download: extracted 40000 files from ashery__chexpert.zip
+2026-11-25 17:14:39,396 INFO qbc.download: extracted 42000 files from ashery__chexpert.zip
+2026-11-25 17:14:45,246 INFO qbc.download: extracted 44000 files from ashery__chexpert.zip
+2026-11-25 17:14:50,503 INFO qbc.download: extracted 46000 files from ashery__chexpert.zip
+2026-11-25 17:14:56,488 INFO qbc.download: extracted 48000 files from ashery__chexpert.zip
+2026-11-25 17:15:02,928 INFO qbc.download: extracted 50000 files from ashery__chexpert.zip
+2026-11-25 17:15:08,631 INFO qbc.download: extracted 52000 files from ashery__chexpert.zip
+2026-11-25 17:15:14,392 INFO qbc.download: extracted 54000 files from ashery__chexpert.zip
+2026-11-25 17:15:20,455 INFO qbc.download: extracted 56000 files from ashery__chexpert.zip
+2026-11-25 17:15:26,378 INFO qbc.download: extracted 58000 files from ashery__chexpert.zip
+2026-11-25 17:15:32,460 INFO qbc.download: extracted 60000 files from ashery__chexpert.zip
+2026-11-25 17:15:38,413 INFO qbc.download: extracted 62000 files from ashery__chexpert.zip
+2026-11-25 17:15:43,875 INFO qbc.download: extracted 64000 files from ashery__chexpert.zip
+2026-11-25 17:15:49,994 INFO qbc.download: extracted 66000 files from ashery__chexpert.zip
+2026-11-25 17:15:56,005 INFO qbc.download: extracted 68000 files from ashery__chexpert.zip
+2026-11-25 17:16:02,100 INFO qbc.download: extracted 70000 files from ashery__chexpert.zip
+2026-11-25 17:16:07,926 INFO qbc.download: extracted 72000 files from ashery__chexpert.zip
+2026-11-25 17:16:13,672 INFO qbc.download: extracted 74000 files from ashery__chexpert.zip
+2026-11-25 17:16:19,101 INFO qbc.download: extracted 76000 files from ashery__chexpert.zip
+2026-11-25 17:16:25,000 INFO qbc.download: extracted 78000 files from ashery__chexpert.zip
+2026-11-25 17:16:31,266 INFO qbc.download: extracted 80000 files from ashery__chexpert.zip
+2026-11-25 17:16:37,250 INFO qbc.download: extracted 82000 files from ashery__chexpert.zip
+2026-11-25 17:16:43,114 INFO qbc.download: extracted 84000 files from ashery__chexpert.zip
+2026-11-25 17:16:48,577 INFO qbc.download: extracted 86000 files from ashery__chexpert.zip
+2026-11-25 17:16:54,459 INFO qbc.download: extracted 88000 files from ashery__chexpert.zip
+2026-11-25 17:17:00,546 INFO qbc.download: extracted 90000 files from ashery__chexpert.zip
+2026-11-25 17:17:06,476 INFO qbc.download: extracted 92000 files from ashery__chexpert.zip
+2026-11-25 17:17:12,197 INFO qbc.download: extracted 94000 files from ashery__chexpert.zip
+2026-11-25 17:17:18,273 INFO qbc.download: extracted 96000 files from ashery__chexpert.zip
+2026-11-25 17:17:24,155 INFO qbc.download: extracted 98000 files from ashery__chexpert.zip
+2026-11-25 17:17:30,327 INFO qbc.download: extracted 100000 files from ashery__chexpert.zip
+2026-11-25 17:17:36,319 INFO qbc.download: extracted 102000 files from ashery__chexpert.zip
+2026-11-25 17:17:42,021 INFO qbc.download: extracted 104000 files from ashery__chexpert.zip
+2026-11-25 17:17:48,094 INFO qbc.download: extracted 106000 files from ashery__chexpert.zip
+2026-11-25 17:17:54,058 INFO qbc.download: extracted 108000 files from ashery__chexpert.zip
+2026-11-25 17:18:00,162 INFO qbc.download: extracted 110000 files from ashery__chexpert.zip
+2026-11-25 17:18:06,162 INFO qbc.download: extracted 112000 files from ashery__chexpert.zip
+2026-11-25 17:18:11,858 INFO qbc.download: extracted 114000 files from ashery__chexpert.zip
+2026-11-25 17:18:17,337 INFO qbc.download: extracted 116000 files from ashery__chexpert.zip
+2026-11-25 17:18:23,076 INFO qbc.download: extracted 118000 files from ashery__chexpert.zip
+2026-11-25 17:18:29,057 INFO qbc.download: extracted 120000 files from ashery__chexpert.zip
+2026-11-25 17:18:35,192 INFO qbc.download: extracted 122000 files from ashery__chexpert.zip
+2026-11-25 17:18:40,870 INFO qbc.download: extracted 124000 files from ashery__chexpert.zip
+2026-11-25 17:18:46,284 INFO qbc.download: extracted 126000 files from ashery__chexpert.zip
+2026-11-25 17:18:52,171 INFO qbc.download: extracted 128000 files from ashery__chexpert.zip
+2026-11-25 17:18:58,130 INFO qbc.download: extracted 130000 files from ashery__chexpert.zip
+2026-11-25 17:19:04,093 INFO qbc.download: extracted 132000 files from ashery__chexpert.zip
+2026-11-25 17:19:10,054 INFO qbc.download: extracted 134000 files from ashery__chexpert.zip
+2026-11-25 17:19:15,944 INFO qbc.download: extracted 136000 files from ashery__chexpert.zip
+2026-11-25 17:19:21,768 INFO qbc.download: extracted 138000 files from ashery__chexpert.zip
+2026-11-25 17:19:27,941 INFO qbc.download: extracted 140000 files from ashery__chexpert.zip
+2026-11-25 17:19:33,836 INFO qbc.download: extracted 142000 files from ashery__chexpert.zip
+2026-11-25 17:19:39,586 INFO qbc.download: extracted 144000 files from ashery__chexpert.zip
+2026-11-25 17:19:45,482 INFO qbc.download: extracted 146000 files from ashery__chexpert.zip
+2026-11-25 17:19:51,438 INFO qbc.download: extracted 148000 files from ashery__chexpert.zip
+2026-11-25 17:19:57,439 INFO qbc.download: extracted 150000 files from ashery__chexpert.zip
+2026-11-25 17:20:03,555 INFO qbc.download: extracted 152000 files from ashery__chexpert.zip
+2026-11-25 17:20:09,411 INFO qbc.download: extracted 154000 files from ashery__chexpert.zip
+2026-11-25 17:20:14,928 INFO qbc.download: extracted 156000 files from ashery__chexpert.zip
+2026-11-25 17:20:20,651 INFO qbc.download: extracted 158000 files from ashery__chexpert.zip
+2026-11-25 17:20:26,648 INFO qbc.download: extracted 160000 files from ashery__chexpert.zip
+2026-11-25 17:20:32,759 INFO qbc.download: extracted 162000 files from ashery__chexpert.zip
+2026-11-25 17:20:38,617 INFO qbc.download: extracted 164000 files from ashery__chexpert.zip
+2026-11-25 17:20:44,175 INFO qbc.download: extracted 166000 files from ashery__chexpert.zip
+2026-11-25 17:20:50,187 INFO qbc.download: extracted 168000 files from ashery__chexpert.zip
+2026-11-25 17:20:56,147 INFO qbc.download: extracted 170000 files from ashery__chexpert.zip
+2026-11-25 17:21:02,098 INFO qbc.download: extracted 172000 files from ashery__chexpert.zip
+2026-11-25 17:21:08,279 INFO qbc.download: extracted 174000 files from ashery__chexpert.zip
+2026-11-25 17:21:14,027 INFO qbc.download: extracted 176000 files from ashery__chexpert.zip
+2026-11-25 17:21:19,946 INFO qbc.download: extracted 178000 files from ashery__chexpert.zip
+2026-11-25 17:21:26,340 INFO qbc.download: extracted 180000 files from ashery__chexpert.zip
+2026-11-25 17:21:32,492 INFO qbc.download: extracted 182000 files from ashery__chexpert.zip
+2026-11-25 17:21:38,743 INFO qbc.download: extracted 184000 files from ashery__chexpert.zip
+2026-11-25 17:21:45,177 INFO qbc.download: extracted 186000 files from ashery__chexpert.zip
+2026-11-25 17:21:51,412 INFO qbc.download: extracted 188000 files from ashery__chexpert.zip
+2026-11-25 17:21:57,829 INFO qbc.download: extracted 190000 files from ashery__chexpert.zip
+2026-11-25 17:22:04,461 INFO qbc.download: extracted 192000 files from ashery__chexpert.zip
+2026-11-25 17:22:10,361 INFO qbc.download: extracted 194000 files from ashery__chexpert.zip
+2026-11-25 17:22:16,249 INFO qbc.download: extracted 196000 files from ashery__chexpert.zip
+2026-11-25 17:22:22,222 INFO qbc.download: extracted 198000 files from ashery__chexpert.zip
+2026-11-25 17:22:28,532 INFO qbc.download: extracted 200000 files from ashery__chexpert.zip
+2026-11-25 17:22:34,958 INFO qbc.download: extracted 202000 files from ashery__chexpert.zip
+2026-11-25 17:22:40,908 INFO qbc.download: extracted 204000 files from ashery__chexpert.zip
+2026-11-25 17:22:47,156 INFO qbc.download: extracted 206000 files from ashery__chexpert.zip
+2026-11-25 17:22:53,874 INFO qbc.download: extracted 208000 files from ashery__chexpert.zip
+2026-11-25 17:23:00,093 INFO qbc.download: extracted 210000 files from ashery__chexpert.zip
+2026-11-25 17:23:06,555 INFO qbc.download: extracted 212000 files from ashery__chexpert.zip
+2026-11-25 17:23:12,744 INFO qbc.download: extracted 214000 files from ashery__chexpert.zip
+2026-11-25 17:23:18,628 INFO qbc.download: extracted 216000 files from ashery__chexpert.zip
+2026-11-25 17:23:25,124 INFO qbc.download: extracted 218000 files from ashery__chexpert.zip
+2026-11-25 17:23:31,415 INFO qbc.download: extracted 220000 files from ashery__chexpert.zip
+2026-11-25 17:23:38,007 INFO qbc.download: extracted 222000 files from ashery__chexpert.zip
+2026-11-25 17:23:43,546 INFO qbc.download: extracted ashery__chexpert.zip: 223651 new, 0 already present
+2026-11-25 17:23:43,608 WARNING qbc.registry: padchest: PadChest images are distributed by BIMCV after registration: https://bimcv.cipf.es/bimcv-projects/padchest/
+Download any subset of the image zips, unzip them into one folder, then
+  export PADCHEST_IMAGE_DIR=/path/to/padchest/pngs
+and re-run scripts/03_prepare_data.sh padchest. Without images PadChest is used label-only (E0).
+2026-11-25 17:23:43,609 WARNING qbc.registry: nih14: label-only (E0); labels come from the torchxrayvision wheel.
+2026-11-25 17:23:43,610 WARNING qbc.registry: nih_google2019: label-only (E0); labels come from the torchxrayvision wheel.
+isic2019         OK
+breakhis         OK
+cbis_ddsm        OK
+rfmid            OK
+vindr_cxr        OK
+chexpert         OK
+padchest         OK
+nih14            OK
+nih_google2019   OK

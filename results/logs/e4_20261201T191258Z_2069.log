@@ -1,0 +1,19 @@
+== e4  | Tue, Dec  1, 2026  7:12:58 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e4_20261201T191258Z_2069.log
+2026-12-01 19:13:03,036 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-12-01 19:13:16,885 INFO qbc.e4: E4 isic2019__class: minimax-regret e3.finetune.inbatch_logq.s1, VOI 0.023
+2026-12-01 19:13:19,497 INFO qbc.e4: E4 breakhis__class: minimax-regret e3.head.pairanchors.inbatch.s0, VOI 0.108
+2026-12-01 19:13:21,963 INFO qbc.e4: E4 cbis_ddsm__jaccard0.5: minimax-regret e3.finetune.balanced.s1, VOI 0.110
+2026-12-01 19:13:22,969 INFO qbc.e4: E4 cbis_ddsm__jaccard0.3: minimax-regret enc.biomedclip, VOI 0.137
+2026-12-01 19:13:23,897 INFO qbc.e4: E4 cbis_ddsm__exact: minimax-regret enc.dinov2_vitb14, VOI 0.344
+2026-12-01 19:13:26,235 INFO qbc.e4: E4 rfmid__share: minimax-regret e3.finetune.uniform.s1, VOI 0.042
+2026-12-01 19:13:27,186 INFO qbc.e4: E4 rfmid__jaccard0.5: minimax-regret blind.degreepop_oracle.macro, VOI 0.142
+2026-12-01 19:13:28,037 INFO qbc.e4: E4 rfmid__exact: minimax-regret blind.degreepop_oracle.macro, VOI 0.213
+2026-12-01 19:13:36,580 INFO qbc.e4: E4 vindr_cxr__share: minimax-regret e3.head.balanced.s1, VOI 0.079
+2026-12-01 19:13:39,713 INFO qbc.e4: E4 vindr_cxr__jaccard0.5: minimax-regret enc.xrv_densenet, VOI 0.144
+2026-12-01 19:13:42,425 INFO qbc.e4: E4 vindr_cxr__exact: minimax-regret enc.xrv_densenet, VOI 0.236
+2026-12-01 19:13:53,299 INFO qbc.e4: E4 chexpert__share: minimax-regret e3.head.pop.s0, VOI 0.234
+2026-12-01 19:13:57,440 INFO qbc.e4: E4 chexpert__jaccard0.5: minimax-regret enc.xrv_densenet, VOI 0.352
+2026-12-01 19:14:01,248 INFO qbc.e4: E4 chexpert__exact: minimax-regret blind.degreepop_oracle.macro, VOI 0.282
+2026-12-01 19:14:09,469 INFO qbc.e4: E4 padchest__share: minimax-regret blind.degreepop_oracle.macro, VOI 0.353
+2026-12-01 19:14:18,205 INFO qbc.e4: E4 padchest__jaccard0.5: minimax-regret blind.degreepop_oracle.macro, VOI 0.403
+2026-12-01 19:14:26,513 INFO qbc.e4: E4 padchest__exact: minimax-regret blind.degreepop_oracle.macro_label, VOI 0.399

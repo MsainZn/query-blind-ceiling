@@ -1,0 +1,120 @@
+== e6  | Sat, Dec  5, 2026 12:31:22 AM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e6_20261205T003122Z_2100.log
+2026-12-05 00:31:31,399 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-12-05 00:31:36,893 INFO qbc.e6: isic2019/class: 13 rankers, 20 permutations, 5066 test queries, 4s
+2026-12-05 00:31:38,115 INFO qbc.e6: breakhis/class: 11 rankers, 20 permutations, 1516 test queries, 1s
+2026-12-05 00:31:39,464 INFO qbc.e6: cbis_ddsm/jaccard0.5: 13 rankers, 20 permutations, 704 test queries, 1s
+2026-12-05 00:31:40,621 INFO qbc.e6: rfmid/share: 13 rankers, 20 permutations, 640 test queries, 1s
+2026-12-05 00:31:43,177 INFO qbc.e6: vindr_cxr/share: 12 rankers, 20 permutations, 3000 test queries, 3s
+2026-12-05 00:31:46,564 INFO qbc.e6: chexpert/share: 12 rankers, 20 permutations, 4008 test queries, 3s
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   random                   P@10 true 0.294  permuted 0.294  random 0.322  lazy 0.509  survives nan  lazy share nan
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   lazy_common              P@10 true 0.509  permuted 0.509  random 0.322  lazy 0.509  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   lazy_rare                P@10 true 0.008  permuted 0.008  random 0.322  lazy 0.509  survives nan  lazy share nan
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   encoder.biomedclip       P@10 true 0.561  permuted 0.323  random 0.322  lazy 0.509  survives 0.01  lazy share 0.78
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   encoder.clip_vitb16      P@10 true 0.538  permuted 0.319  random 0.322  lazy 0.509  survives -0.01  lazy share 0.86
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   encoder.dinov2_vitb14    P@10 true 0.554  permuted 0.332  random 0.322  lazy 0.509  survives 0.04  lazy share 0.81
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   encoder.resnet50_in      P@10 true 0.524  permuted 0.316  random 0.322  lazy 0.509  survives -0.03  lazy share 0.92
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   encoder.resnet50_random  P@10 true 0.479  permuted 0.343  random 0.322  lazy 0.509  survives 0.13  lazy share 1.19
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   finetune                 P@10 true 0.760  permuted 0.324  random 0.322  lazy 0.509  survives 0.00  lazy share 0.43
+2026-12-05 00:31:46,957 INFO qbc.e6: isic2019   head                     P@10 true 0.667  permuted 0.340  random 0.322  lazy 0.509  survives 0.05  lazy share 0.54
+2026-12-05 00:31:46,957 INFO qbc.e6: breakhis   random                   P@10 true 0.423  permuted 0.423  random 0.257  lazy 0.517  survives 1.00  lazy share 1.57
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   lazy_common              P@10 true 0.517  permuted 0.517  random 0.257  lazy 0.517  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   lazy_rare                P@10 true 0.144  permuted 0.144  random 0.257  lazy 0.517  survives nan  lazy share nan
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   encoder.biomedclip       P@10 true 0.391  permuted 0.276  random 0.257  lazy 0.517  survives 0.14  lazy share 1.94
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   encoder.clip_vitb16      P@10 true 0.389  permuted 0.281  random 0.257  lazy 0.517  survives 0.18  lazy share 1.97
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   encoder.dinov2_vitb14    P@10 true 0.353  permuted 0.271  random 0.257  lazy 0.517  survives 0.15  lazy share 2.70
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   encoder.resnet50_in      P@10 true 0.417  permuted 0.294  random 0.257  lazy 0.517  survives 0.23  lazy share 1.63
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   encoder.resnet50_random  P@10 true 0.387  permuted 0.271  random 0.257  lazy 0.517  survives 0.11  lazy share 2.00
+2026-12-05 00:31:46,958 INFO qbc.e6: breakhis   head                     P@10 true 0.529  permuted 0.312  random 0.257  lazy 0.517  survives 0.20  lazy share 0.96
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  random                   P@10 true 0.161  permuted 0.161  random 0.143  lazy 0.268  survives 1.00  lazy share 7.02
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  lazy_common              P@10 true 0.268  permuted 0.268  random 0.143  lazy 0.268  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  lazy_rare                P@10 true 0.025  permuted 0.025  random 0.143  lazy 0.268  survives nan  lazy share nan
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  encoder.biomedclip       P@10 true 0.343  permuted 0.145  random 0.143  lazy 0.268  survives 0.01  lazy share 0.62
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  encoder.clip_vitb16      P@10 true 0.311  permuted 0.149  random 0.143  lazy 0.268  survives 0.03  lazy share 0.74
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  encoder.dinov2_vitb14    P@10 true 0.336  permuted 0.147  random 0.143  lazy 0.268  survives 0.02  lazy share 0.65
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  encoder.resnet50_in      P@10 true 0.318  permuted 0.148  random 0.143  lazy 0.268  survives 0.03  lazy share 0.71
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  encoder.resnet50_random  P@10 true 0.224  permuted 0.143  random 0.143  lazy 0.268  survives -0.01  lazy share 1.54
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  finetune                 P@10 true 0.452  permuted 0.144  random 0.143  lazy 0.268  survives 0.00  lazy share 0.40
+2026-12-05 00:31:46,958 INFO qbc.e6: cbis_ddsm  head                     P@10 true 0.432  permuted 0.141  random 0.143  lazy 0.268  survives -0.01  lazy share 0.43
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      random                   P@10 true 0.134  permuted 0.134  random 0.150  lazy 0.375  survives nan  lazy share nan
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      lazy_common              P@10 true 0.375  permuted 0.375  random 0.150  lazy 0.375  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      lazy_rare                P@10 true 0.210  permuted 0.210  random 0.150  lazy 0.375  survives 1.00  lazy share 3.79
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      encoder.biomedclip       P@10 true 0.494  permuted 0.157  random 0.150  lazy 0.375  survives 0.02  lazy share 0.65
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      encoder.clip_vitb16      P@10 true 0.445  permuted 0.160  random 0.150  lazy 0.375  survives 0.03  lazy share 0.76
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      encoder.dinov2_vitb14    P@10 true 0.470  permuted 0.161  random 0.150  lazy 0.375  survives 0.03  lazy share 0.70
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      encoder.resnet50_in      P@10 true 0.454  permuted 0.164  random 0.150  lazy 0.375  survives 0.04  lazy share 0.74
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      encoder.resnet50_random  P@10 true 0.292  permuted 0.160  random 0.150  lazy 0.375  survives 0.07  lazy share 1.59
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      finetune                 P@10 true 0.716  permuted 0.161  random 0.150  lazy 0.375  survives 0.02  lazy share 0.40
+2026-12-05 00:31:46,958 INFO qbc.e6: rfmid      head                     P@10 true 0.645  permuted 0.179  random 0.150  lazy 0.375  survives 0.06  lazy share 0.45
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  random                   P@10 true 0.604  permuted 0.604  random 0.543  lazy 0.705  survives 1.00  lazy share 2.65
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  lazy_common              P@10 true 0.705  permuted 0.705  random 0.543  lazy 0.705  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  lazy_rare                P@10 true 0.253  permuted 0.253  random 0.543  lazy 0.705  survives nan  lazy share nan
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.biomedclip       P@10 true 0.783  permuted 0.573  random 0.543  lazy 0.705  survives 0.12  lazy share 0.68
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.clip_vitb16      P@10 true 0.754  permuted 0.564  random 0.543  lazy 0.705  survives 0.10  lazy share 0.77
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.dinov2_vitb14    P@10 true 0.734  permuted 0.591  random 0.543  lazy 0.705  survives 0.25  lazy share 0.85
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.resnet50_in      P@10 true 0.726  permuted 0.574  random 0.543  lazy 0.705  survives 0.17  lazy share 0.89
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.resnet50_random  P@10 true 0.717  permuted 0.573  random 0.543  lazy 0.705  survives 0.17  lazy share 0.94
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  encoder.xrv_densenet     P@10 true 0.817  permuted 0.559  random 0.543  lazy 0.705  survives 0.06  lazy share 0.59
+2026-12-05 00:31:46,958 INFO qbc.e6: vindr_cxr  head                     P@10 true 0.834  permuted 0.553  random 0.543  lazy 0.705  survives 0.03  lazy share 0.56
+2026-12-05 00:31:46,958 INFO qbc.e6: chexpert   random                   P@10 true 0.645  permuted 0.645  random 0.588  lazy 0.881  survives 1.00  lazy share 5.14
+2026-12-05 00:31:46,958 INFO qbc.e6: chexpert   lazy_common              P@10 true 0.881  permuted 0.881  random 0.588  lazy 0.881  survives 1.00  lazy share 1.00
+2026-12-05 00:31:46,958 INFO qbc.e6: chexpert   lazy_rare                P@10 true 0.080  permuted 0.080  random 0.588  lazy 0.881  survives nan  lazy share nan
+2026-12-05 00:31:46,958 INFO qbc.e6: chexpert   encoder.biomedclip       P@10 true 0.687  permuted 0.605  random 0.588  lazy 0.881  survives 0.17  lazy share 2.96
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   encoder.clip_vitb16      P@10 true 0.634  permuted 0.592  random 0.588  lazy 0.881  survives 0.09  lazy share 6.27
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   encoder.dinov2_vitb14    P@10 true 0.644  permuted 0.585  random 0.588  lazy 0.881  survives -0.04  lazy share 5.18
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   encoder.resnet50_in      P@10 true 0.655  permuted 0.601  random 0.588  lazy 0.881  survives 0.20  lazy share 4.38
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   encoder.resnet50_random  P@10 true 0.638  permuted 0.598  random 0.588  lazy 0.881  survives 0.22  lazy share 5.88
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   encoder.xrv_densenet     P@10 true 0.688  permuted 0.606  random 0.588  lazy 0.881  survives 0.18  lazy share 2.91
+2026-12-05 00:31:46,959 INFO qbc.e6: chexpert   head                     P@10 true 0.692  permuted 0.624  random 0.588  lazy 0.881  survives 0.34  lazy share 2.81
+2026-12-05 00:31:46,959 INFO qbc.e6: E6 permutation -> C:\Users\hozo1\qbc_work\results\e6\permutation_20261205T003132Z_a2b3f9
+2026-12-05 00:31:48,401 INFO qbc.e6: isic2019/class: 5066 test queries from 2755 patients (max 21 images each), 13 rankers, 1s
+2026-12-05 00:31:48,896 INFO qbc.e6: breakhis/class: 1516 test queries from 15 patients (max 178 images each), 11 rankers, 0s
+2026-12-05 00:31:49,254 INFO qbc.e6: cbis_ddsm/jaccard0.5: 704 test queries from 349 patients (max 8 images each), 13 rankers, 0s
+2026-12-05 00:31:49,559 INFO qbc.e6: rfmid/share: 640 test queries from 640 patients (max 1 images each), 13 rankers, 0s
+2026-12-05 00:31:50,523 INFO qbc.e6: vindr_cxr/share: 3000 test queries from 3000 patients (max 1 images each), 12 rankers, 1s
+2026-12-05 00:31:51,599 INFO qbc.e6: chexpert/share: 4008 test queries from 1326 patients (max 39 images each), 12 rankers, 1s
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   P@10 lazy 0.509 vs best_encoder 0.561  diff -0.052  patient CI [-0.075, -0.030]  query CI [-0.063, -0.041]
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   P@10 lazy 0.509 vs head         0.667  diff -0.158  patient CI [-0.184, -0.133]  query CI [-0.172, -0.146]
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   P@10 lazy 0.509 vs finetune     0.760  diff -0.251  patient CI [-0.278, -0.225]  query CI [-0.265, -0.237]
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   AP   lazy 0.552 vs best_encoder 0.416  diff +0.136  patient CI [+0.124, +0.147]  query CI [+0.130, +0.142]
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   AP   lazy 0.552 vs head         0.727  diff -0.175  patient CI [-0.195, -0.155]  query CI [-0.185, -0.164]
+2026-12-05 00:31:51,646 INFO qbc.e6: isic2019   AP   lazy 0.552 vs finetune     0.811  diff -0.259  patient CI [-0.281, -0.238]  query CI [-0.270, -0.247]
+2026-12-05 00:31:51,646 INFO qbc.e6: breakhis   P@10 lazy 0.517 vs best_encoder 0.417  diff +0.100  patient CI [-0.035, +0.253]  query CI [+0.084, +0.117]
+2026-12-05 00:31:51,646 INFO qbc.e6: breakhis   P@10 lazy 0.517 vs head         0.529  diff -0.012  patient CI [-0.144, +0.128]  query CI [-0.031, +0.007]
+2026-12-05 00:31:51,646 INFO qbc.e6: breakhis   AP   lazy 0.538 vs best_encoder 0.314  diff +0.223  patient CI [+0.078, +0.380]  query CI [+0.209, +0.238]
+2026-12-05 00:31:51,646 INFO qbc.e6: breakhis   AP   lazy 0.538 vs head         0.584  diff -0.047  patient CI [-0.159, +0.066]  query CI [-0.061, -0.031]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  P@10 lazy 0.268 vs best_encoder 0.343  diff -0.075  patient CI [-0.115, -0.032]  query CI [-0.104, -0.048]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  P@10 lazy 0.268 vs head         0.432  diff -0.164  patient CI [-0.207, -0.121]  query CI [-0.199, -0.132]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  P@10 lazy 0.268 vs finetune     0.452  diff -0.185  patient CI [-0.223, -0.143]  query CI [-0.213, -0.156]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  AP   lazy 0.313 vs best_encoder 0.229  diff +0.085  patient CI [+0.051, +0.119]  query CI [+0.063, +0.106]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  AP   lazy 0.313 vs head         0.471  diff -0.157  patient CI [-0.191, -0.123]  query CI [-0.182, -0.134]
+2026-12-05 00:31:51,646 INFO qbc.e6: cbis_ddsm  AP   lazy 0.313 vs finetune     0.442  diff -0.129  patient CI [-0.159, -0.097]  query CI [-0.149, -0.109]
+2026-12-05 00:31:51,646 INFO qbc.e6: rfmid      P@10 lazy 0.375 vs best_encoder 0.494  diff -0.119  patient CI [-0.160, -0.081]  query CI [-0.156, -0.078]
+2026-12-05 00:31:51,646 INFO qbc.e6: rfmid      P@10 lazy 0.375 vs head         0.645  diff -0.269  patient CI [-0.309, -0.228]  query CI [-0.309, -0.229]
+2026-12-05 00:31:51,646 INFO qbc.e6: rfmid      P@10 lazy 0.375 vs finetune     0.716  diff -0.341  patient CI [-0.379, -0.304]  query CI [-0.378, -0.302]
+2026-12-05 00:31:51,646 INFO qbc.e6: rfmid      AP   lazy 0.289 vs best_encoder 0.313  diff -0.024  patient CI [-0.036, -0.012]  query CI [-0.035, -0.012]
+2026-12-05 00:31:51,646 INFO qbc.e6: rfmid      AP   lazy 0.289 vs head         0.629  diff -0.340  patient CI [-0.363, -0.316]  query CI [-0.364, -0.315]
+2026-12-05 00:31:51,647 INFO qbc.e6: rfmid      AP   lazy 0.289 vs finetune     0.699  diff -0.410  patient CI [-0.432, -0.387]  query CI [-0.433, -0.386]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  P@10 lazy 0.705 vs best_encoder 0.817  diff -0.112  patient CI [-0.125, -0.099]  query CI [-0.125, -0.099]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  P@10 lazy 0.705 vs head         0.834  diff -0.129  patient CI [-0.143, -0.114]  query CI [-0.144, -0.114]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  AP   lazy 0.730 vs best_encoder 0.635  diff +0.095  patient CI [+0.088, +0.102]  query CI [+0.088, +0.102]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  AP   lazy 0.730 vs head         0.857  diff -0.127  patient CI [-0.137, -0.116]  query CI [-0.138, -0.116]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   P@10 lazy 0.881 vs best_encoder 0.688  diff +0.193  patient CI [+0.182, +0.204]  query CI [+0.184, +0.201]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   P@10 lazy 0.881 vs head         0.692  diff +0.189  patient CI [+0.177, +0.201]  query CI [+0.180, +0.198]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   AP   lazy 0.813 vs best_encoder 0.661  diff +0.152  patient CI [+0.146, +0.158]  query CI [+0.147, +0.156]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   AP   lazy 0.813 vs head         0.724  diff +0.089  patient CI [+0.083, +0.095]  query CI [+0.084, +0.094]
+2026-12-05 00:31:51,647 INFO qbc.e6: isic2019   Free P@10 vs head         0.54  patient CI [0.49, 0.60]
+2026-12-05 00:31:51,647 INFO qbc.e6: isic2019   Free P@10 vs finetune     0.43  patient CI [0.38, 0.47]
+2026-12-05 00:31:51,647 INFO qbc.e6: isic2019   Free P@10 vs best_encoder 0.78  patient CI [0.70, 0.87]
+2026-12-05 00:31:51,647 INFO qbc.e6: breakhis   Free P@10 vs head         0.96  patient CI [0.43, 1.56]
+2026-12-05 00:31:51,647 INFO qbc.e6: breakhis   Free P@10 vs best_encoder 1.63  patient CI [0.73, 2.90]
+2026-12-05 00:31:51,647 INFO qbc.e6: cbis_ddsm  Free P@10 vs head         0.43  patient CI [0.31, 0.57]
+2026-12-05 00:31:51,647 INFO qbc.e6: cbis_ddsm  Free P@10 vs finetune     0.40  patient CI [0.29, 0.53]
+2026-12-05 00:31:51,647 INFO qbc.e6: cbis_ddsm  Free P@10 vs best_encoder 0.62  patient CI [0.45, 0.83]
+2026-12-05 00:31:51,647 INFO qbc.e6: rfmid      Free P@10 vs head         0.45  patient CI [0.39, 0.52]
+2026-12-05 00:31:51,647 INFO qbc.e6: rfmid      Free P@10 vs finetune     0.40  patient CI [0.34, 0.45]
+2026-12-05 00:31:51,647 INFO qbc.e6: rfmid      Free P@10 vs best_encoder 0.65  patient CI [0.56, 0.75]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  Free P@10 vs head         0.56  patient CI [0.52, 0.60]
+2026-12-05 00:31:51,647 INFO qbc.e6: vindr_cxr  Free P@10 vs best_encoder 0.59  patient CI [0.56, 0.63]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   Free P@10 vs head         2.81  patient CI [2.58, 3.10]
+2026-12-05 00:31:51,647 INFO qbc.e6: chexpert   Free P@10 vs best_encoder 2.91  patient CI [2.68, 3.19]
+2026-12-05 00:31:51,647 INFO qbc.e6: E6 bootstrap -> C:\Users\hozo1\qbc_work\results\e6\bootstrap_20261205T003146Z_26ec84

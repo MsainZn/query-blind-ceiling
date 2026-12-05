@@ -1,0 +1,3450 @@
+[
+  {
+    "anchor_law": "micro",
+    "check": "T3a no resolved sampler effect (partition)",
+    "dataset": "breakhis",
+    "detail": [
+      {
+        "diff": 0.011261273369358683,
+        "hi": 0.021165667101922858,
+        "lo": 0.0013902983417858033,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.01027434547348594,
+        "hi": 0.015324035528362444,
+        "lo": 0.0051437154744551445,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.013080445280710376,
+        "hi": 0.022999564795863743,
+        "lo": 0.0022160052006984865,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": 0.013313786831047947,
+        "hi": 0.024797300809587426,
+        "lo": 0.00015672425456082198,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": 0.014247147386729159,
+        "hi": 0.024456260642391817,
+        "lo": 0.0030555067270350692,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.019063324538258576,
+        "hi": -0.010682717678100254,
+        "lo": -0.028637862796833738,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.022308157431838175,
+        "hi": -0.013055836291200728,
+        "lo": -0.03242666386585413,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.017850656502189446,
+        "hi": -0.009362727969838088,
+        "lo": -0.02735858961554448,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.0125626243287057,
+        "hi": -0.006505442771626783,
+        "lo": -0.01882759255337439,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.00013393643349059666,
+        "hi": -7.39880012046334e-05,
+        "lo": -0.00020084083078244193,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.029074401920527956,
+        "hi": -0.020385664671052635,
+        "lo": -0.0394884506019137,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.03244844390758055,
+        "hi": -0.02218380626008634,
+        "lo": -0.04368548936057952,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.026950418369841134,
+        "hi": -0.0183140109241191,
+        "lo": -0.03760662039307701,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02015035291950831,
+        "hi": -0.015303874288839359,
+        "lo": -0.02600902255601459,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.015448549608213475,
+        "hi": -0.00022802474104304167,
+        "lo": -0.033301842146804934,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.019086694485081362,
+        "hi": -0.004205124096272024,
+        "lo": -0.03810934108287091,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.01579008628799363,
+        "hi": -0.000609350567472748,
+        "lo": -0.03386843728054146,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.01126107425217409,
+        "hi": -0.0011443934794596285,
+        "lo": -0.024306808817845152,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": 0.0002837672533179237,
+        "hi": 0.0004858132373250423,
+        "lo": 7.863772715496423e-05,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.012598944591029025,
+        "hi": 0.021347295514511845,
+        "lo": 0.0027325197889182013,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.012978938937052396,
+        "hi": 0.02253444475855422,
+        "lo": 0.002593409059974029,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.012689091161486095,
+        "hi": 0.02111692314670358,
+        "lo": 0.00271164858898464,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.015293721005552267,
+        "hi": 0.022495132091289713,
+        "lo": 0.008791496244384897,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 8.851854254914866e-05,
+        "hi": 0.00015060074797749656,
+        "lo": 1.8774825251256115e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.011866350904186787,
+        "hi": 0.020464186328294786,
+        "lo": 0.0022070375371198887,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.012216541197352137,
+        "hi": 0.021002082341544867,
+        "lo": 0.0012799981696524538,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.011266830376115157,
+        "hi": 0.019991677581065254,
+        "lo": 0.0018575301857026638,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.016540220822266517,
+        "hi": 0.02154256395732707,
+        "lo": 0.012041349571328963,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.00038217807384592053,
+        "hi": 0.0007466006074134062,
+        "lo": 2.8934945215125196e-05,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.011917718934539516,
+        "hi": 0.023457837301587275,
+        "lo": 0.001289668142982784,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.018252755197567826,
+        "hi": 0.02916425651086574,
+        "lo": 0.007530181857845616,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.019831456498208517,
+        "hi": 0.03115406210779247,
+        "lo": 0.009156101958999005,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.01843843322583189,
+        "hi": 0.029035589620530926,
+        "lo": 0.007734526781770778,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.013961732912762238,
+        "hi": 0.020778213041142187,
+        "lo": 0.008728334724507732,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.014014848869650652,
+        "hi": 0.024548385962707944,
+        "lo": 0.004390526736611659,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.015333876725957098,
+        "hi": 0.02646826193641159,
+        "lo": 0.005472140903058189,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.014499280051407696,
+        "hi": 0.024470199358734776,
+        "lo": 0.0051300561573909146,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.012840008619163257,
+        "hi": 0.018613302220293934,
+        "lo": 0.008649749958927292,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": -0.014261946643213138,
+        "hi": -0.0021913249413661753,
+        "lo": -0.02566173121623317,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.014179498263520846,
+        "hi": -0.006354889733374839,
+        "lo": -0.022901837034503478,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.02192706257473097,
+        "hi": -0.010203226488094852,
+        "lo": -0.03419851326174528,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.02567460151943222,
+        "hi": -0.013000070092952502,
+        "lo": -0.038539729022538174,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.02258496843798954,
+        "hi": -0.01062157383012083,
+        "lo": -0.03488206130361944,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.0270113195004706,
+        "hi": -0.0203960265778611,
+        "lo": -0.03406295547781281,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": 0.011088378921951808,
+        "hi": 0.016845659266968765,
+        "lo": 0.005679017911550565,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 2
+      },
+      {
+        "diff": -0.013078962247536775,
+        "hi": -0.003133527277081645,
+        "lo": -0.02360549225939574,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 2
+      },
+      {
+        "diff": -0.012542388449937552,
+        "hi": -0.0015350643137721773,
+        "lo": -0.023475053613495334,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 2
+      },
+      {
+        "diff": -0.014089141906490785,
+        "hi": -0.004281799173036409,
+        "lo": -0.024420335544745334,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 2
+      },
+      {
+        "diff": -0.019129287598944594,
+        "hi": -0.007735817941952511,
+        "lo": -0.0305408970976253,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 2
+      },
+      {
+        "diff": -0.022668336683838008,
+        "hi": -0.010989086647191847,
+        "lo": -0.03444970316622689,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 2
+      }
+    ],
+    "mode": "head",
+    "n_resolved": 61,
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3a no resolved sampler effect (partition)",
+    "dataset": "breakhis",
+    "detail": [
+      {
+        "diff": 0.010410332118775392,
+        "hi": 0.019907197564601894,
+        "lo": 0.0016670344369058058,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.02202373779973491,
+        "hi": 0.03168065884828068,
+        "lo": 0.013761015226409783,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.029158501046288733,
+        "hi": 0.03966574155258924,
+        "lo": 0.019587497021027425,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.02379702112614861,
+        "hi": 0.033356329700970744,
+        "lo": 0.015768754652533554,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.008409892299682248,
+        "hi": 0.013174801003231205,
+        "lo": 0.0031268174358276527,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.00026581513135542185,
+        "hi": 0.0005267841252255793,
+        "lo": 6.328067083623432e-06,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.029617414248021112,
+        "hi": -0.01952176781002636,
+        "lo": -0.0402407651715039,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.035688109896553175,
+        "hi": -0.024777939413452278,
+        "lo": -0.04747826425535027,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.029007281438578586,
+        "hi": -0.018665580875111682,
+        "lo": -0.040396772154818024,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.008358437963128412,
+        "hi": -0.0020138953702556594,
+        "lo": -0.01528855464245754,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.0002080880921705118,
+        "hi": -0.0001358369336561371,
+        "lo": -0.00028789805998565455,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.06438959281470427,
+        "hi": -0.05376272935789635,
+        "lo": -0.07511275599284369,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.07211796548666956,
+        "hi": -0.059534018474604204,
+        "lo": -0.08351443548391407,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.06467743883980955,
+        "hi": -0.05308758503980895,
+        "lo": -0.07570466030262449,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.030954100431733595,
+        "hi": -0.025555885384988663,
+        "lo": -0.03657335842777511,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": 0.0013425975149180995,
+        "hi": 0.0019855234911041763,
+        "lo": 0.0007894217719702063,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": 0.020313936744394346,
+        "hi": 0.04003164530922038,
+        "lo": 9.857070154351561e-05,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": 0.01630868829738316,
+        "hi": 0.03182141856347514,
+        "lo": 0.003325235838444692,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.013060686015831137,
+        "hi": -0.003957783641160946,
+        "lo": -0.023222295514511854,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.012353520123968675,
+        "hi": -0.002241852122335306,
+        "lo": -0.02294514072119611,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.010742066377601979,
+        "hi": -0.001530828353352432,
+        "lo": -0.020864529623094624,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.006546607033436723,
+        "hi": -0.001510985226894397,
+        "lo": -0.013049939399091425,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -9.176267761639494e-05,
+        "hi": -2.7316597780731207e-05,
+        "lo": -0.00016251170583861702,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.01269059293520072,
+        "hi": -0.003633391437368957,
+        "lo": -0.023090622712490433,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.012328813006289211,
+        "hi": -0.002823361158943063,
+        "lo": -0.023279785240032127,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.009397897939792862,
+        "hi": -0.0005610443719848626,
+        "lo": -0.019862970960355823,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.006683898625480905,
+        "hi": -0.002775032452388757,
+        "lo": -0.011376040308880246,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.017864123190620765,
+        "hi": -0.0007199925617691737,
+        "lo": -0.037555182975065056,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.019028849460130233,
+        "hi": -0.001159062347119061,
+        "lo": -0.04057894755900085,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.029155672823219,
+        "hi": -0.01841193931398417,
+        "lo": -0.041261543535620004,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.033578731624575954,
+        "hi": -0.022608420891443628,
+        "lo": -0.0457732343102148,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02728067780131648,
+        "hi": -0.016966751884287267,
+        "lo": -0.039634244080939664,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.008471962712668967,
+        "hi": -0.0019775726533033354,
+        "lo": -0.015401666382973671,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.00020484395710326547,
+        "hi": -0.00012845372619416215,
+        "lo": -0.00029198297173640086,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.051461760916514505,
+        "hi": -0.040102246422285284,
+        "lo": -0.06336804374146005,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.05738962424456159,
+        "hi": -0.04399172402915084,
+        "lo": -0.07042059099472246,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.050700686889884876,
+        "hi": -0.039367898195832286,
+        "lo": -0.0624096923812757,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.024148527164191285,
+        "hi": -0.01925601793200679,
+        "lo": -0.03038038512031491,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": 0.000757483714324614,
+        "hi": 0.0013682612191603409,
+        "lo": 0.00023618787307161404,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": 0.010817941952506599,
+        "hi": 0.019528364116094966,
+        "lo": 9.3997361477569e-05,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.016083757381580608,
+        "hi": 0.026162050561209495,
+        "lo": 0.005331258899778023,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 7.600545014691299e-05,
+        "hi": 0.00013746414071331913,
+        "lo": 6.604566745056329e-07,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.022459703207986136,
+        "hi": 0.032070780292272845,
+        "lo": 0.012443183093417022,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.03087409820769262,
+        "hi": 0.04236609807996593,
+        "lo": 0.019151327284236536,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.021273514273415884,
+        "hi": 0.03130136067177778,
+        "lo": 0.011366433340632028,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.008957201574629101,
+        "hi": 0.0129896601628814,
+        "lo": 0.004801834177189981,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": -0.02625329815303431,
+        "hi": -0.01476912928759893,
+        "lo": -0.038601583113456406,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": -0.03528481907274784,
+        "hi": -0.023253882528165154,
+        "lo": -0.04870211134145825,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": -0.027489564241449344,
+        "hi": -0.016042288089251393,
+        "lo": -0.04034984463444695,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": -0.011426755513489015,
+        "hi": -0.004089929141650733,
+        "lo": -0.018740271026232283,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      }
+    ],
+    "mode": "head",
+    "n_resolved": 103,
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.37744424684998995,
+        0.3750998254769362,
+        0.36592207540246424
+      ],
+      "inbatch": [
+        0.22560275757922413,
+        0.21654771944711143,
+        0.20279237821055596
+      ],
+      "inbatch_logq": [
+        0.2888680886664834,
+        0.30043069016619783,
+        0.27079475229819816
+      ],
+      "pop": [
+        0.125092799917807,
+        0.11692547347442302,
+        0.11713763215240108
+      ],
+      "uniform": [
+        0.2680270755061929,
+        0.2742717966790926,
+        0.2502434471714251
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.37282204924313006,
+      "inbatch": 0.2149809517456305,
+      "inbatch_logq": 0.2866978437102931,
+      "pop": 0.1197186351815437,
+      "uniform": 0.26418077311890353
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "pop": "pop",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.490198277162783,
+      "inbatch": 0.520376283167438,
+      "inbatch_logq": 0.5124150818270263,
+      "pop": 0.5543341808811281,
+      "uniform": 0.5233682369756877
+    },
+    "values_uniform": {
+      "balanced": 0.5478528307920151,
+      "inbatch": 0.5509163659969062,
+      "inbatch_logq": 0.5610983323192956,
+      "pop": 0.5556466555166425,
+      "uniform": 0.5663212971253828
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "pop": "pop",
+    "status": "held",
+    "uniform": "balanced",
+    "values_pop": {
+      "balanced": 0.5140942668654266,
+      "inbatch": 0.49966228863214607,
+      "inbatch_logq": 0.5003980430291889,
+      "pop": 0.514367441291145,
+      "uniform": 0.5074040049424985
+    },
+    "values_uniform": {
+      "balanced": 0.6229284445475334,
+      "inbatch": 0.5842908776120029,
+      "inbatch_logq": 0.6029047109069098,
+      "pop": 0.5732984458454785,
+      "uniform": 0.6048654544945048
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 0.7769163416870087,
+        "1": 0.7744090174350091,
+        "2": 0.7607757947278536
+      },
+      "inbatch": {
+        "0": 0.6239498144776116,
+        "1": 0.6097967118303466,
+        "2": 0.5641248997117663
+      },
+      "inbatch_logq": {
+        "0": 0.719084489864054,
+        "1": 0.7600904942943632,
+        "2": 0.6985029303075042
+      },
+      "pop": {
+        "0": 0.4368799204802834,
+        "1": 0.40766718806490965,
+        "2": 0.4073982502518487
+      },
+      "uniform": {
+        "0": 0.7040753820535289,
+        "1": 0.7165887853188125,
+        "2": 0.6498318364038931
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.348852349759113,
+        "boot_hi": 0.09639070630671699,
+        "boot_lo": 0.06252863600003218,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.08012556757591734,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3440866860394444,
+        "boot_hi": 0.12622131253378202,
+        "boot_lo": 0.08616521209683262,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.10679207348846599,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.35445071022167846,
+        "boot_hi": 0.10363829820630148,
+        "boot_lo": 0.06602958325724335,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.08570693669212683,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.7707003846166237,
+      "inbatch": 0.5992904753399081,
+      "inbatch_logq": 0.7258926381553071,
+      "pop": 0.4173151195990139,
+      "uniform": 0.6901653345920783
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.7707003846166237,
+      "inbatch": 0.5992904753399081,
+      "inbatch_logq": 0.7258926381553071,
+      "pop": 0.4173151195990139,
+      "uniform": 0.6901653345920783
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.3464116190142252,
+        0.3452953243850673,
+        0.3566051955828633
+      ],
+      "inbatch": [
+        0.11208516682440534,
+        0.10644708178830856,
+        0.09056428830303984
+      ],
+      "inbatch_logq": [
+        0.21404971765100747,
+        0.20600308054921523,
+        0.18898850194163824
+      ],
+      "pop": [
+        0.11128704320489027,
+        0.10903916350681765,
+        0.10694480816096094
+      ],
+      "uniform": [
+        0.22734854874984317,
+        0.22157727432788693,
+        0.22168466744430182
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.3494373796607186,
+      "inbatch": 0.10303217897191791,
+      "inbatch_logq": 0.20301376671395363,
+      "pop": 0.10909033829088961,
+      "uniform": 0.22353683017401063
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.5034589910258848,
+      "inbatch": 0.5619960341489675,
+      "inbatch_logq": 0.5545137832787903,
+      "pop": 0.5576198895772297,
+      "uniform": 0.548705244154641
+    },
+    "values_uniform": {
+      "balanced": 0.5569037802404525,
+      "inbatch": 0.5659207597826466,
+      "inbatch_logq": 0.5857544088679733,
+      "pop": 0.5632326065590887,
+      "uniform": 0.584299614709435
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "pop": "inbatch_logq",
+    "status": "held",
+    "uniform": "balanced",
+    "values_pop": {
+      "balanced": 0.5223748280936151,
+      "inbatch": 0.521508011096739,
+      "inbatch_logq": 0.5260135799693341,
+      "pop": 0.5203744397306321,
+      "uniform": 0.5254241484403716
+    },
+    "values_uniform": {
+      "balanced": 0.6271310407893297,
+      "inbatch": 0.5761719369154323,
+      "inbatch_logq": 0.6116353484392179,
+      "pop": 0.576503383019681,
+      "uniform": 0.6147575641083126
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.7301148224656945,
+        "1": 0.7369783705104261,
+        "2": 0.75837462793364
+      },
+      "inbatch": {
+        "0": 0.3874318126615523,
+        "1": 0.4169006735935361,
+        "2": 0.35696195866213154
+      },
+      "inbatch_logq": {
+        "0": 0.5993411344166355,
+        "1": 0.6381420295696961,
+        "2": 0.5814876215707868
+      },
+      "pop": {
+        "0": 0.3943210689278002,
+        "1": 0.4072270284042373,
+        "2": 0.3908695540609411
+      },
+      "uniform": {
+        "0": 0.6366436290688325,
+        "1": 0.6429028671066441,
+        "2": 0.6182754733762361
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.33536323816473906,
+        "boot_hi": 0.2684066552007978,
+        "boot_lo": 0.23012991151055623,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.24921181640728016,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.32027892003417296,
+        "boot_hi": 0.24796758592335771,
+        "boot_lo": 0.20468363404306525,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.22600219351310794,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.33931562618935357,
+        "boot_hi": 0.2857567449578854,
+        "boot_lo": 0.23999378339836036,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.2613135147141044,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.7418226069699202,
+      "inbatch": 0.38709814830574,
+      "inbatch_logq": 0.6063235951857062,
+      "pop": 0.39747255046432617,
+      "uniform": 0.6326073231839042
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.7418226069699202,
+      "inbatch": 0.38709814830574,
+      "inbatch_logq": 0.6063235951857062,
+      "pop": 0.39747255046432617,
+      "uniform": 0.6326073231839042
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "head",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.1578350574384749,
+        0.15693958996311577,
+        0.1572825029026698
+      ],
+      "inbatch": [
+        0.14759906129332198,
+        0.14448398192927975,
+        0.14070328738379706
+      ],
+      "inbatch_logq": [
+        0.1619585647901709,
+        0.16251331347469317,
+        0.15806400874312482
+      ],
+      "pop": [
+        0.14461824932252423,
+        0.16153049670529854,
+        0.1597535573744127
+      ],
+      "uniform": [
+        0.15103053241287187,
+        0.15297279983332107,
+        0.15506519842632832
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.15735238343475347,
+      "inbatch": 0.14426211020213292,
+      "inbatch_logq": 0.16084529566932962,
+      "pop": 0.15530076780074517,
+      "uniform": 0.1530228435575071
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "pop": "pop",
+    "status": "failed",
+    "uniform": "pop",
+    "values_pop": {
+      "balanced": -0.0034033800670486714,
+      "inbatch": -0.0029758355237608017,
+      "inbatch_logq": -0.003167879805514118,
+      "pop": -9.224097370228914e-05,
+      "uniform": -0.003029440998713809
+    },
+    "values_uniform": {
+      "balanced": 0.021333800540792088,
+      "inbatch": 0.020221131459047054,
+      "inbatch_logq": 0.02395357145956969,
+      "pop": 0.028923926725041755,
+      "uniform": 0.022695215558974007
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "pop": "inbatch_logq",
+    "status": "failed",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.0024413534143065707,
+      "inbatch": 0.002599840459341434,
+      "inbatch_logq": 0.002738370278041921,
+      "pop": 0.002261320033649742,
+      "uniform": 0.0026210678003764382
+    },
+    "values_uniform": {
+      "balanced": 0.07605351085522935,
+      "inbatch": 0.0705575857639083,
+      "inbatch_logq": 0.08133648903377226,
+      "pop": 0.053558583345695306,
+      "uniform": 0.07750749108913563
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 0.6212831553678221,
+        "1": 0.6194524234081273,
+        "2": 0.6194919638615738
+      },
+      "inbatch": {
+        "0": 0.5726780895800995,
+        "1": 0.5666119624192991,
+        "2": 0.5594678484400859
+      },
+      "inbatch_logq": {
+        "0": 0.6555980739495619,
+        "1": 0.659896715396269,
+        "2": 0.6546534750954962
+      },
+      "pop": {
+        "0": 0.44818650913329117,
+        "1": 0.47374226711571743,
+        "2": 0.46793894860612106
+      },
+      "uniform": {
+        "0": 0.620526090044168,
+        "1": 0.6254150037331309,
+        "2": 0.6289912481385259
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.05241158636833679,
+        "boot_hi": 0.053114414633200636,
+        "boot_lo": 0.04284459543660075,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.04784800046406866,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.05394244508592147,
+        "boot_hi": 0.06448192707003779,
+        "boot_lo": 0.054033066965590265,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.05880304131383172,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.05163802398343329,
+        "boot_hi": 0.07499273483688489,
+        "boot_lo": 0.06425602135727361,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.0695233996984401,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.620075847545841,
+      "inbatch": 0.5662526334798281,
+      "inbatch_logq": 0.6567160881471091,
+      "pop": 0.46328924161837653,
+      "uniform": 0.6249774473052749
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.620075847545841,
+      "inbatch": 0.5662526334798281,
+      "inbatch_logq": 0.6567160881471091,
+      "pop": 0.46328924161837653,
+      "uniform": 0.6249774473052749
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.16205081022984355,
+        0.16248805402946476,
+        0.08348526444686018
+      ],
+      "inbatch": [
+        0.04575543693427268,
+        0.06249996641264752,
+        0.05173179447674311
+      ],
+      "inbatch_logq": [
+        0.20688083091152193,
+        0.21800059098716584,
+        0.21403253759018426
+      ],
+      "pop": [
+        0.03865173581213562,
+        0.043994157615634764,
+        0.020079603397688744
+      ],
+      "uniform": [
+        0.21488458970116675,
+        0.21097592225901124,
+        0.21233693187443753
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.13600804290205618,
+      "inbatch": 0.0533290659412211,
+      "inbatch_logq": 0.212971319829624,
+      "pop": 0.034241832275153046,
+      "uniform": 0.21273248127820518
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": -0.0042222623161213115,
+      "inbatch": 0.002125170694060588,
+      "inbatch_logq": -0.0008993739793876446,
+      "pop": 0.0014656916587890499,
+      "uniform": -0.0008595903575697976
+    },
+    "values_uniform": {
+      "balanced": 0.017099223391500534,
+      "inbatch": 0.015794384820573895,
+      "inbatch_logq": 0.03409510727969312,
+      "pop": 0.008517607798674701,
+      "uniform": 0.03372472423517298
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "pop": "inbatch_logq",
+    "status": "failed",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.0017343870069896957,
+      "inbatch": 0.0009902844759003848,
+      "inbatch_logq": 0.0022678116516914354,
+      "pop": 0.0004239789602726031,
+      "uniform": 0.002267343824372207
+    },
+    "values_uniform": {
+      "balanced": 0.08112173082070312,
+      "inbatch": 0.017339506162516675,
+      "inbatch_logq": 0.08771954257467336,
+      "pop": 0.008656542966579639,
+      "uniform": 0.08349144696624929
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.6666472042304369,
+        "1": 0.6703692422180003,
+        "2": 0.6729959120736643
+      },
+      "inbatch": {
+        "0": 0.13551941489905317,
+        "1": 0.17357609902888424,
+        "2": 0.14822012021075126
+      },
+      "inbatch_logq": {
+        "0": 0.7839246437520493,
+        "1": 0.7941636622514547,
+        "2": 0.7965184136954317
+      },
+      "pop": {
+        "0": 0.12418605989301203,
+        "1": 0.13781540088610947,
+        "2": 0.06983363319137156
+      },
+      "uniform": {
+        "0": 0.7566686724259457,
+        "1": 0.7511538503639634,
+        "2": 0.7672010079015573
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.10496619136141554,
+        "boot_hi": 0.6381482546786356,
+        "boot_lo": 0.6017003966023744,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.6211492575268925,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.11471307478071201,
+        "boot_hi": 0.5935600823882499,
+        "boot_lo": 0.5599521444796475,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.5775777513350793,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.09715272361367852,
+        "boot_hi": 0.6335794681242924,
+        "boot_lo": 0.6020677132491489,
+        "defined": true,
+        "denominator": 0.1274579432454958,
+        "diff": 0.618980887690806,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6700041195073672,
+      "inbatch": 0.15243854471289622,
+      "inbatch_logq": 0.7915355732329786,
+      "pop": 0.11061169799016435,
+      "uniform": 0.7583411768971554
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6700041195073672,
+      "inbatch": 0.15243854471289622,
+      "inbatch_logq": 0.7915355732329786,
+      "pop": 0.11061169799016435,
+      "uniform": 0.7583411768971554
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "chexpert",
+    "mode": "head",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3a no resolved sampler effect (partition)",
+    "dataset": "isic2019",
+    "detail": [
+      {
+        "diff": -0.005004537233903094,
+        "hi": -0.0012406066376633653,
+        "lo": -0.00887590394300555,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": -0.00920835094586515,
+        "hi": -0.0027389369725476717,
+        "lo": -0.017250902447633016,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.00927387948607783,
+        "hi": -0.0023981245158225663,
+        "lo": -0.01689765991724714,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.008968146492846496,
+        "hi": -0.0025180200641190032,
+        "lo": -0.016778994886256293,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.005113986599812788,
+        "hi": -0.0013787529014693677,
+        "lo": -0.00934882832011086,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.005490881620910739,
+        "hi": -0.0004923637361813776,
+        "lo": -0.010349946399371061,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.01228204567526767,
+        "hi": -0.0059270156086071585,
+        "lo": -0.020085530309527717,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.012976571014412523,
+        "hi": -0.0067125072584669565,
+        "lo": -0.021057437206461617,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.012517476137060526,
+        "hi": -0.0064393223506685965,
+        "lo": -0.019792261562600073,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.007639425506876645,
+        "hi": -0.004160473195734585,
+        "lo": -0.011280854545528544,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.000490729448691618,
+        "hi": -2.7064474106869626e-05,
+        "lo": -0.0010560391330462833,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.013113346494706647,
+        "hi": -0.0012729625624934727,
+        "lo": -0.025362025966182346,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.026431109356494273,
+        "hi": -0.018791946308724765,
+        "lo": -0.034864784840110415,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.03092085268111719,
+        "hi": -0.022887463850193253,
+        "lo": -0.039284402827126245,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.026532726755818636,
+        "hi": -0.01852849095842296,
+        "lo": -0.034727606164585256,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.016319586163507004,
+        "hi": -0.01138643392873861,
+        "lo": -0.021995045030124578,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -4.630584328214435e-05,
+        "hi": -3.27948298330671e-05,
+        "lo": -6.081646211646328e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.022866949340957878,
+        "hi": -0.016354726252251234,
+        "lo": -0.030654452971468914,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.024525858582213712,
+        "hi": -0.017959898010822206,
+        "lo": -0.03285414773265588,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.023075433363776265,
+        "hi": -0.01646210194222295,
+        "lo": -0.031076154334712947,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.015081571580845842,
+        "hi": -0.01105429206139346,
+        "lo": -0.019823593610831143,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02131966503655347,
+        "hi": -0.0002578045415774592,
+        "lo": -0.04270759111376452,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": 0.009020923805763918,
+        "hi": 0.017184662455586197,
+        "lo": 0.001491314646664028,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.012008660287381172,
+        "hi": 0.020015772360398223,
+        "lo": 0.004037384696607936,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.009316168190945492,
+        "hi": 0.017592438177267047,
+        "lo": 0.0018488369227391349,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 1.5804160104510802e-05,
+        "hi": 3.0289666427290452e-05,
+        "lo": 2.5844247716469273e-06,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": -0.005190076566838826,
+        "hi": -0.0008912441864832215,
+        "lo": -0.00931484021364288,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 1
+      },
+      {
+        "diff": 0.007244374259771022,
+        "hi": 0.014452230556652118,
+        "lo": 0.0002235491512041045,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.009389557836557443,
+        "hi": 0.016650025810100264,
+        "lo": 0.002169765836983555,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.008509645874797186,
+        "hi": 0.01562978523869729,
+        "lo": 0.001443506817844659,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.006035121343454609,
+        "hi": 0.011039577298837236,
+        "lo": 0.0014836128601288102,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 1.269174345373187e-05,
+        "hi": 2.5270476337219523e-05,
+        "lo": 3.852447790617027e-07,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.0074911046349899636,
+        "hi": 0.015202442433793532,
+        "lo": 0.0009370114139604721,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": 0.007855619970223153,
+        "hi": 0.015203850556058614,
+        "lo": 0.0013350685518783735,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 1
+      },
+      {
+        "diff": -0.027161468614291355,
+        "hi": -0.018699664429530135,
+        "lo": -0.03510708645874445,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.029579126952794542,
+        "hi": -0.021418598115980098,
+        "lo": -0.037766468919782546,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.027260080746771654,
+        "hi": -0.01889956874512836,
+        "lo": -0.035250423573428,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.014694702762630806,
+        "hi": -0.009222877272424126,
+        "lo": -0.019808007320342436,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -4.7585392349686797e-05,
+        "hi": -3.2910250597115516e-05,
+        "lo": -6.187267613598996e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.024813769414260826,
+        "hi": -0.01695651043433124,
+        "lo": -0.03288083060288714,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.024831293792501652,
+        "hi": -0.01697741262893082,
+        "lo": -0.03337185360721933,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.025117930687719343,
+        "hi": -0.017653756185864,
+        "lo": -0.03335703339444121,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.018584282015419056,
+        "hi": -0.014514177820857063,
+        "lo": -0.022680109146477147,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.019652737208673346,
+        "hi": -0.0016095930779735272,
+        "lo": -0.03684041487782262,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": 0.010205290169759178,
+        "hi": 0.01700059218318194,
+        "lo": 0.0025217133833399037,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 2
+      },
+      {
+        "diff": 0.013665378903239149,
+        "hi": 0.020610526761039916,
+        "lo": 0.005722229663677532,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 2
+      },
+      {
+        "diff": 0.010263120122995201,
+        "hi": 0.017285793767365124,
+        "lo": 0.0025276697931884335,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 2
+      },
+      {
+        "diff": 1.787910453836343e-05,
+        "hi": 2.976196567972745e-05,
+        "lo": 4.418462711701636e-06,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 2
+      },
+      {
+        "diff": 0.008106016455799323,
+        "hi": 0.015340814345872525,
+        "lo": 0.0007396332694151453,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 2
+      },
+      {
+        "diff": 0.004690629257165558,
+        "hi": 0.008424994962469344,
+        "lo": 0.001046736242084691,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 2
+      }
+    ],
+    "mode": "head",
+    "n_resolved": 67,
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3a no resolved sampler effect (partition)",
+    "dataset": "isic2019",
+    "detail": [
+      {
+        "diff": 0.04263718910382945,
+        "hi": 0.050476213975522904,
+        "lo": 0.03475819186735084,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.059086909931757935,
+        "hi": 0.06725015294148957,
+        "lo": 0.05057906702949619,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.044201913039537535,
+        "hi": 0.05235307220016019,
+        "lo": 0.03597877446015053,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.008636513109016194,
+        "hi": 0.012766460149552602,
+        "lo": 0.003380788963745466,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 7.469799961869439e-05,
+        "hi": 8.856950922460656e-05,
+        "lo": 6.084365861171321e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.037958891685030215,
+        "hi": 0.04523771594973186,
+        "lo": 0.030403042529009598,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.05043968621068741,
+        "hi": 0.057968913913104846,
+        "lo": 0.04202117516313014,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.03943162339741631,
+        "hi": 0.04683906969162589,
+        "lo": 0.031833357682454884,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": -0.001421416079263717,
+        "hi": -0.0007643801896515312,
+        "lo": -0.0020933434611822154,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.03016192875974614,
+        "hi": 0.04336188619987834,
+        "lo": 0.016887412590803678,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": 0.00986101914816738,
+        "hi": 0.01762992417101117,
+        "lo": 0.002098041638452033,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "balanced",
+        "seed": 0
+      },
+      {
+        "diff": -0.0002292111477082741,
+        "hi": -0.00014661422339221737,
+        "lo": -0.00031616681888786365,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.09182787208843268,
+        "hi": -0.08395825108566889,
+        "lo": -0.0992434859849977,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.09285337513081295,
+        "hi": -0.08455115138896689,
+        "lo": -0.10155375491919325,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.09134753995858327,
+        "hi": -0.08317613457272645,
+        "lo": -0.09930281867184379,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.03398050613259288,
+        "hi": -0.029379856798443287,
+        "lo": -0.03869920187520284,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.00016087735843803994,
+        "hi": -0.00014760576018816424,
+        "lo": -0.00017331986763031965,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.10691036036009555,
+        "hi": -0.09741966990324573,
+        "lo": -0.11465779115287307,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.10468924814668942,
+        "hi": -0.09524885972902683,
+        "lo": -0.11406246668773166,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.10546062185754017,
+        "hi": -0.0963038787996619,
+        "lo": -0.1137364300140341,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.032397527435554505,
+        "hi": -0.028358223130454857,
+        "lo": -0.036149960123325955,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.05055649750071034,
+        "hi": -0.03378363263771851,
+        "lo": -0.06882120679771618,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.06520271090535751,
+        "hi": -0.04960515466445747,
+        "lo": -0.07993268197295757,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.05273817133907598,
+        "hi": -0.034988057596337864,
+        "lo": -0.07134086861410154,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.024602291028432404,
+        "hi": -0.014420999032458578,
+        "lo": -0.03336407376450166,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "inbatch",
+        "seed": 0
+      },
+      {
+        "diff": -0.00016143814938170942,
+        "hi": -7.981450698670897e-05,
+        "lo": -0.00024503785672281723,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.05465850769838136,
+        "hi": -0.047509869719699796,
+        "lo": -0.060742202921436825,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.05969819023806391,
+        "hi": -0.052864517339374036,
+        "lo": -0.06586549197419438,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.053866929751451686,
+        "hi": -0.046787035456146826,
+        "lo": -0.06003364557668188,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.019293568010854693,
+        "hi": -0.014922699234779787,
+        "lo": -0.023692491338857535,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -9.575868562229848e-05,
+        "hi": -8.363879171406426e-05,
+        "lo": -0.00010657164484751018,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.06110921618731935,
+        "hi": -0.053338919182904454,
+        "lo": -0.06782423425228035,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.06395056787746212,
+        "hi": -0.05572724987357232,
+        "lo": -0.07202095058347918,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.060572840626395286,
+        "hi": -0.0525774443095233,
+        "lo": -0.06758519782096419,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.012443101697725154,
+        "hi": -0.008113362644510526,
+        "lo": -0.016108427994658715,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.03615008744701118,
+        "hi": -0.018581130232457728,
+        "lo": -0.052924517281196425,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.049146397232184266,
+        "hi": -0.0336059499382779,
+        "lo": -0.06592826573248436,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.034499221290175595,
+        "hi": -0.016286415109517116,
+        "lo": -0.052311166843215795,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.025915429477033236,
+        "hi": -0.015931401658541067,
+        "lo": -0.034332373237355225,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 0
+      },
+      {
+        "diff": -0.0003310719283113777,
+        "hi": -0.0002556646695725047,
+        "lo": -0.0004029012906592713,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.08681405448085275,
+        "hi": -0.07836557441768627,
+        "lo": -0.09335915909988127,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.08885880974313662,
+        "hi": -0.07985952803940341,
+        "lo": -0.09587565621886306,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.084268623341096,
+        "hi": -0.07641981229401569,
+        "lo": -0.09126052348056608,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.03788950234903393,
+        "hi": -0.0338893943126602,
+        "lo": -0.04216904088626792,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.00015209342700139717,
+        "hi": -0.0001380257145051399,
+        "lo": -0.00016402320427712737,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.09804427841507583,
+        "hi": -0.08902886286692589,
+        "lo": -0.10631620017026486,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.0945916410066989,
+        "hi": -0.08580571675369335,
+        "lo": -0.10359237651759111,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.09412248588884264,
+        "hi": -0.08579327190941369,
+        "lo": -0.1025131019752768,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.03193428598598505,
+        "hi": -0.028034600762879804,
+        "lo": -0.03592281632826149,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.001973171949142288,
+        "hi": -0.001229433762240543,
+        "lo": -0.0028133203701588027,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      }
+    ],
+    "mode": "head",
+    "n_resolved": 165,
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.40828189265602277,
+        0.3827775075347166,
+        0.381349281835893
+      ],
+      "inbatch": [
+        0.42486137455548934,
+        0.3779844943671472,
+        0.4073773016674485
+      ],
+      "inbatch_logq": [
+        0.43897225686200014,
+        0.4178839987446152,
+        0.4318535494418945
+      ],
+      "pop": [
+        0.26426160652297914,
+        0.2362248431387782,
+        0.2459967503896976
+      ],
+      "uniform": [
+        0.4342665478065838,
+        0.4077432140642686,
+        0.4144438985889837
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.39080289400887747,
+      "inbatch": 0.40340772353002835,
+      "inbatch_logq": 0.4295699350161699,
+      "pop": 0.248827733350485,
+      "uniform": 0.4188178868199454
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "pop": "pop",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.48648802203067465,
+      "inbatch": 0.5249187828167442,
+      "inbatch_logq": 0.5079019410447273,
+      "pop": 0.5619232481696299,
+      "uniform": 0.5210987780948574
+    },
+    "values_uniform": {
+      "balanced": 0.6255353519427758,
+      "inbatch": 0.6619613312406346,
+      "inbatch_logq": 0.6588808359052591,
+      "pop": 0.6401224422405086,
+      "uniform": 0.666956113102415
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.558543997357168,
+      "inbatch": 0.5893992560667517,
+      "inbatch_logq": 0.5788500481613024,
+      "pop": 0.5725679178661226,
+      "uniform": 0.5841455191171968
+    },
+    "values_uniform": {
+      "balanced": 0.7417352453408973,
+      "inbatch": 0.7701862886769549,
+      "inbatch_logq": 0.7723422552929288,
+      "pop": 0.7223365023650098,
+      "uniform": 0.7734657424204419
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 0.9726114336049783,
+        "1": 0.9392151353098658,
+        "2": 0.9521745162709034
+      },
+      "inbatch": {
+        "0": 0.9567934456698557,
+        "1": 0.915315533927284,
+        "2": 0.954304745304831
+      },
+      "inbatch_logq": {
+        "0": 1.008877023460207,
+        "1": 0.9929880411450224,
+        "2": 1.0231806037838143
+      },
+      "pop": {
+        "0": 0.7899876052298784,
+        "1": 0.756236323663344,
+        "2": 0.7952492214487812
+      },
+      "uniform": {
+        "0": 0.9957782115758654,
+        "1": 0.970927917763171,
+        "2": 0.9931149917893051
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.30742471073356303,
+        "boot_hi": 0.04955243279917018,
+        "boot_lo": 0.027706217844925524,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.038984765906009806,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.29629834340047917,
+        "boot_hi": 0.06617543575793718,
+        "boot_lo": 0.04549732941897463,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.055612383835886695,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.32123473230784444,
+        "boot_hi": 0.05069485662892314,
+        "boot_lo": 0.027263941227436497,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.0388102464844741,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.9546670283952491,
+      "inbatch": 0.942137908300657,
+      "inbatch_logq": 1.008348556129681,
+      "pop": 0.7804910501140011,
+      "uniform": 0.9866070403761138
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.9546670283952491,
+      "inbatch": 0.942137908300657,
+      "inbatch_logq": 1.008348556129681,
+      "pop": 0.7804910501140011,
+      "uniform": 0.9866070403761138
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.17079754900723507,
+        0.17681494324294472,
+        0.17026395688316542
+      ],
+      "inbatch": [
+        -0.003265301756861437,
+        0.003274781657640641,
+        0.00866757120341123
+      ],
+      "inbatch_logq": [
+        0.1797486495860984,
+        0.19493515426295943,
+        0.1857678391782562
+      ],
+      "pop": [
+        -0.015233221757692587,
+        -0.009731831628348966,
+        -0.001984051285912126
+      ],
+      "uniform": [
+        0.2484638928540455,
+        0.25919366982044634,
+        0.26287339874588445
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.17262548304444839,
+      "inbatch": 0.002892350368063478,
+      "inbatch_logq": 0.18681721434243803,
+      "pop": -0.008983034890651227,
+      "uniform": 0.2568436538067921
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.5216220050785899,
+      "inbatch": 0.556177908017353,
+      "inbatch_logq": 0.5313602915392236,
+      "pop": 0.5529841302146374,
+      "uniform": 0.5252227223535099
+    },
+    "values_uniform": {
+      "balanced": 0.5842501975374416,
+      "inbatch": 0.5461940572606317,
+      "inbatch_logq": 0.6043520535288469,
+      "pop": 0.5374559046516956,
+      "uniform": 0.6190176782473712
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "pop": "uniform",
+    "status": "failed",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.5476173608894972,
+      "inbatch": 0.5503359785526091,
+      "inbatch_logq": 0.5652609965364795,
+      "pop": 0.5522988927585049,
+      "uniform": 0.5731038193451642
+    },
+    "values_uniform": {
+      "balanced": 0.6657468394962719,
+      "inbatch": 0.5909499142416058,
+      "inbatch_logq": 0.6934654473593099,
+      "pop": 0.5839412130668302,
+      "uniform": 0.7185398192884994
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.6070630597059662,
+        "1": 0.6313943949795247,
+        "2": 0.6083717942329846
+      },
+      "inbatch": {
+        "0": 0.19396315112358872,
+        "1": 0.22062958238190064,
+        "2": 0.22036312365031888
+      },
+      "inbatch_logq": {
+        "0": 0.6611911711753264,
+        "1": 0.6760550250173512,
+        "2": 0.6670945696655296
+      },
+      "pop": {
+        "0": 0.14297432080379777,
+        "1": 0.16502786878182463,
+        "2": 0.18669196582996614
+      },
+      "uniform": {
+        "0": 0.7501365949812021,
+        "1": 0.7583416320761335,
+        "2": 0.7652595537987751
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3601606686548473,
+        "boot_hi": 0.5910664493148066,
+        "boot_lo": 0.5304133165794374,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.5561734438576135,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3691494818107695,
+        "boot_hi": 0.569563591548795,
+        "boot_lo": 0.5091869787338896,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.5377120496942329,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3626031197635927,
+        "boot_hi": 0.5778799267399746,
+        "boot_lo": 0.5142324774880367,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.5448964301484561,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6156097496394919,
+      "inbatch": 0.21165195238526943,
+      "inbatch_logq": 0.6681135886194024,
+      "pop": 0.1648980518051962,
+      "uniform": 0.7579125936187036
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6156097496394919,
+      "inbatch": 0.21165195238526943,
+      "inbatch_logq": 0.6681135886194024,
+      "pop": 0.1648980518051962,
+      "uniform": 0.7579125936187036
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "rfmid",
+    "mode": "head",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.2344243214697199,
+        0.22605635573478516,
+        0.24079924804641728
+      ],
+      "inbatch": [
+        0.18897991583622908,
+        0.1799155781773602,
+        0.2018682428711283
+      ],
+      "inbatch_logq": [
+        0.231863581343771,
+        0.21249514763293242,
+        0.24736632980502313
+      ],
+      "pop": [
+        0.1343201538628056,
+        0.12735781479190553,
+        0.14922785733480332
+      ],
+      "uniform": [
+        0.1997844198852682,
+        0.19815909548022434,
+        0.20795047423053195
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.23375997508364077,
+      "inbatch": 0.19025457896157252,
+      "inbatch_logq": 0.23057501959390883,
+      "pop": 0.13696860866317148,
+      "uniform": 0.20196466319867482
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "pop": "pop",
+    "status": "held",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.326750599278344,
+      "inbatch": 0.3364771569040086,
+      "inbatch_logq": 0.33515808864434554,
+      "pop": 0.3762441403600904,
+      "uniform": 0.3481210237211651
+    },
+    "values_uniform": {
+      "balanced": 0.33416238016552385,
+      "inbatch": 0.3339590176741281,
+      "inbatch_logq": 0.33469065827793537,
+      "pop": 0.32190588749779586,
+      "uniform": 0.3317239620950487
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.14319887671744835,
+      "inbatch": 0.14652240661774768,
+      "inbatch_logq": 0.1450250567359661,
+      "pop": 0.1438315112131435,
+      "uniform": 0.14497604257267396
+    },
+    "values_uniform": {
+      "balanced": 0.29393330059192513,
+      "inbatch": 0.2926535997864364,
+      "inbatch_logq": 0.29587484056707813,
+      "pop": 0.27154048152306043,
+      "uniform": 0.29045679483062187
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 1.014013898635252,
+        "1": 1.0174407380545836,
+        "2": 1.0317227029674447
+      },
+      "inbatch": {
+        "0": 0.9872704110642129,
+        "1": 0.9721529291835957,
+        "2": 1.0102085993293504
+      },
+      "inbatch_logq": {
+        "0": 1.0267420173615491,
+        "1": 1.0007075766786606,
+        "2": 1.038072054209534
+      },
+      "pop": {
+        "0": 0.8289416095619665,
+        "1": 0.8925022735443459,
+        "2": 0.8839391969764052
+      },
+      "uniform": {
+        "0": 0.9785311382969631,
+        "1": 0.980545747882647,
+        "2": 0.9973369987066943
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.11316542867243236,
+        "boot_hi": 0.007952400935131632,
+        "boot_lo": -0.023167593883834478,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": -0.008739272767249682,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.1187192803950654,
+        "boot_hi": 0.026246915574003445,
+        "boot_lo": -0.0093087915506192,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": 0.008392818699051112,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.11822544308297103,
+        "boot_hi": 0.001758292012228311,
+        "boot_lo": -0.0270395147725626,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": -0.01287160062265605,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 2
+      }
+    ],
+    "status": "unresolved"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 1.0210591132190936,
+      "inbatch": 0.9898773131923863,
+      "inbatch_logq": 1.0218405494165814,
+      "pop": 0.8684610266942392,
+      "uniform": 0.9854712949621015
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 1.0210591132190936,
+      "inbatch": 0.9898773131923863,
+      "inbatch_logq": 1.0218405494165814,
+      "pop": 0.8684610266942392,
+      "uniform": 0.9854712949621015
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.1774790614176219,
+        0.1972935910537612,
+        0.18876539465259043
+      ],
+      "inbatch": [
+        0.09425391819258283,
+        0.0948967837976153,
+        0.08496886683346408
+      ],
+      "inbatch_logq": [
+        0.1281303964798801,
+        0.13594462952918646,
+        0.12140440506098919
+      ],
+      "pop": [
+        0.09777084598174723,
+        0.0966047233395106,
+        0.09203080421349821
+      ],
+      "uniform": [
+        0.15305202687442857,
+        0.16339099172925942,
+        0.15806277053055612
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.1878460157079912,
+      "inbatch": 0.09137318960788739,
+      "inbatch_logq": 0.12849314369001857,
+      "pop": 0.09546879117825202,
+      "uniform": 0.15816859637808137
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "inbatch_logq",
+    "values_pop": {
+      "balanced": 0.3309618952274322,
+      "inbatch": 0.37042899801996015,
+      "inbatch_logq": 0.35731845561663306,
+      "pop": 0.36878412058618326,
+      "uniform": 0.33510404753684986
+    },
+    "values_uniform": {
+      "balanced": 0.3120878759755028,
+      "inbatch": 0.31770220984352954,
+      "inbatch_logq": 0.3187703737417856,
+      "pop": 0.31323233376608955,
+      "uniform": 0.3167721330854627
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "pop": "balanced",
+    "status": "failed",
+    "uniform": "balanced",
+    "values_pop": {
+      "balanced": 0.14251532512574117,
+      "inbatch": 0.1403589959028527,
+      "inbatch_logq": 0.1368797880508262,
+      "pop": 0.13634254339547594,
+      "uniform": 0.1408006373713805
+    },
+    "values_uniform": {
+      "balanced": 0.28642580972797577,
+      "inbatch": 0.2644939429192494,
+      "inbatch_logq": 0.27240119720598616,
+      "pop": 0.26171806673622844,
+      "uniform": 0.27864220775771464
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.9544304715216699,
+        "1": 0.9895365041263374,
+        "2": 0.9805364260418159
+      },
+      "inbatch": {
+        "0": 0.821933047132468,
+        "1": 0.8301242482786568,
+        "2": 0.8032493705666642
+      },
+      "inbatch_logq": {
+        "0": 0.8749152456817593,
+        "1": 0.9087729546378364,
+        "2": 0.8720353195000998
+      },
+      "pop": {
+        "0": 0.8278409818586302,
+        "1": 0.8321589525066692,
+        "2": 0.8125484800180288
+      },
+      "uniform": {
+        "0": 0.924290222606364,
+        "1": 0.9374690522017818,
+        "2": 0.9394135695701578
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.112316977977994,
+        "boot_hi": 0.12094070411875105,
+        "boot_lo": 0.08562806323511951,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": 0.10235717547389572,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.11328679137111633,
+        "boot_hi": 0.12484419533208102,
+        "boot_lo": 0.09068045738355285,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": 0.10734480392312491,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.11549690834510569,
+        "boot_hi": 0.15440043675754075,
+        "boot_lo": 0.1176762065901754,
+        "defined": true,
+        "denominator": 0.14762556048224895,
+        "diff": 0.13616419900349358,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 2
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.974834467229941,
+      "inbatch": 0.8184355553259297,
+      "inbatch_logq": 0.8852411732732319,
+      "pop": 0.8241828047944427,
+      "uniform": 0.9337242814594345
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.974834467229941,
+      "inbatch": 0.8184355553259297,
+      "inbatch_logq": 0.8852411732732319,
+      "pop": 0.8241828047944427,
+      "uniform": 0.9337242814594345
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "vindr_cxr",
+    "mode": "head",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  }
+]

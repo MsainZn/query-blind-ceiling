@@ -1,0 +1,20 @@
+# E4: payoff tables and regret across protocols (test split).
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest]
+include: [e1, e2, e2b, e3]
+n_boot: 500
+seed: 0
+protocols:
+  - {metric: R@10, weighting: micro}
+  - {metric: R@10, weighting: macro}
+  - {metric: R@10, weighting: rare}
+  - {metric: P@10, weighting: micro}
+  - {metric: P@10, weighting: macro}
+  - {metric: AP@10, weighting: micro}
+  - {metric: AP@10, weighting: macro}
+  - {metric: AP, weighting: micro}
+  - {metric: AP, weighting: macro}
+  - {metric: NDCG@10, weighting: pair}
+  - {metric: AP, weighting: macro_label}
+  - {metric: LK, weighting: micro, law: uniform, K: 256}
+  - {metric: LK, weighting: macro, law: uniform, K: 256}
+  - {metric: LK, weighting: micro, law: balanced, K: 256}

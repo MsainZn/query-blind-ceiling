@@ -1,0 +1,51 @@
+# E3: sampled-softmax training, fine-tuning ResNet-50 end to end.
+datasets: [isic2019, cbis_ddsm, rfmid]
+rules: {isic2019: class, cbis_ddsm: jaccard0.5, rfmid: share, breakhis: class, vindr_cxr: share, chexpert: share}
+samplers: [uniform, inbatch, inbatch_logq, balanced, pop]
+seeds: [0, 1]
+anchor_law: micro          # micro = every anchor once per epoch | pair = anchors drawn proportional to degree (see e3_train.py)
+mode: finetune              # finetune | head (frozen cached features, see e3_head.yaml)
+backbone: resnet50_in
+head_features: resnet50_in
+proj_dim: 128
+hidden_dim: 512
+tau: 0.07
+# Sized for a 6 GB GPU: 24 anchors + 24 positives + 23 negatives = 71 images per step, an estimated
+# 4-5 GB peak for ResNet-50 at 224 px with AMP. With 12 GB or more, 64 / 63 is the usual choice.
+# batch_size must equal n_neg + 1, so every sampler sees the same number of candidates per anchor.
+batch_size: 24              # anchors per step = in-batch candidates per anchor
+n_neg: 23                   # shared sampled negatives; candidates per anchor = n_neg + 1 = batch_size
+epochs: 20
+lr: 1.0e-4                  # backbone
+head_lr: 1.0e-3             # projection
+weight_decay: 1.0e-4
+warmup_epochs: 1
+grad_clip: 5.0
+image_size: 224
+amp: auto
+compile: false
+channels_last: true
+num_workers: 8
+eval_batch_size: 128         # inference only (embedding every image for evaluation)
+ckpt_every_epochs: 5        # full-state checkpoint every N epochs and after the last (~300 MB each for ResNet-50 + AdamW).
+                            # Not in the run hash: change it any time. 1 = ~320 GB for all fine-tuning runs; 5 = ~75 GB,
+                            # and a crash then resumes from at most 5 epochs back (bit-identical either way).
+ckpt_every_iters: 0         # >0 adds mid-epoch checkpoints every N steps (finer resume, more disk)
+eval_every_epochs: 1        # full evaluation every N epochs (always after the last epoch)
+save_embeddings: true       # float16 embeddings of every image at every epoch
+eval_init: true             # also evaluate the untrained model (epoch -1)
+n_train_queries: 2000
+eval_loss_queries: 1024
+beta_cf_n_boot: 200         # bootstrap resamples for the per-epoch beta_CF interval (logging only; not in the run hash)
+select_metric: micro.mAP    # val metric for the reported epoch
+print_every: 50
+device: auto
+eval:
+  ks: [1, 5, 10, 20, 50, 100]
+  lk_Ks: [16, 64, 256, 1024]
+  lk_laws: [uniform, balanced, pop]
+  draws: 4
+  chunk: 256
+  seed: 0
+  n_boot: 300
+  delta: 0.05

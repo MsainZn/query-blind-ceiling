@@ -1,0 +1,999 @@
+[
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.2247675136891295,
+        0.24166773326802957
+      ],
+      "inbatch": [
+        0.13844938502403878,
+        0.15601459637065526
+      ],
+      "inbatch_logq": [
+        0.15090165971753144,
+        0.17064062754987278
+      ],
+      "pop": [
+        0.13295219123370128,
+        0.12748164014876942
+      ],
+      "uniform": [
+        0.15013869356992085,
+        0.15712882964015826
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.23321762347857955,
+      "inbatch": 0.14723199069734702,
+      "inbatch_logq": 0.1607711436337021,
+      "pop": 0.13021691569123534,
+      "uniform": 0.15363376160503955
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "failed",
+    "uniform": "inbatch",
+    "values_pop": {
+      "balanced": 0.6678583840416236,
+      "inbatch": 0.7153781491585752,
+      "inbatch_logq": 0.6956202037293802,
+      "pop": 0.6791753489524126,
+      "uniform": 0.6934628859162331
+    },
+    "values_uniform": {
+      "balanced": 0.6931719473478468,
+      "inbatch": 0.7217346758327701,
+      "inbatch_logq": 0.704748925668272,
+      "pop": 0.6759438838132403,
+      "uniform": 0.7006589065898547
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "failed",
+    "uniform": "inbatch",
+    "values_pop": {
+      "balanced": 0.6286411674508408,
+      "inbatch": 0.6699938340195161,
+      "inbatch_logq": 0.6473911438935713,
+      "pop": 0.6221842748514842,
+      "uniform": 0.6437478874029714
+    },
+    "values_uniform": {
+      "balanced": 0.710631584244829,
+      "inbatch": 0.7367557499018053,
+      "inbatch_logq": 0.7156859009896728,
+      "pop": 0.6790212955507281,
+      "uniform": 0.7112587348679973
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 0.5596153013354279,
+        "1": 0.6016016454691961
+      },
+      "inbatch": {
+        "0": 0.4605745185541008,
+        "1": 0.48496364499068056
+      },
+      "inbatch_logq": {
+        "0": 0.4604783091752571,
+        "1": 0.5067692353415949
+      },
+      "pop": {
+        "0": 0.40132541804251515,
+        "1": 0.4036480681599171
+      },
+      "uniform": {
+        "0": 0.4514248714351166,
+        "1": 0.5047202883889521
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.40298122451812807,
+        "boot_hi": 0.04893235652286622,
+        "boot_lo": -0.07650439062150245,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": -0.009149647118984035,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.37729837570995645,
+        "boot_hi": 0.0593343931616522,
+        "boot_lo": -0.028087911290234416,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.01975664339827156,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 1
+      }
+    ],
+    "status": "unresolved"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.580608473402312,
+      "inbatch": 0.4727690817723907,
+      "inbatch_logq": 0.483623772258426,
+      "pop": 0.4024867431012161,
+      "uniform": 0.47807257991203433
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.580608473402312,
+      "inbatch": 0.4727690817723907,
+      "inbatch_logq": 0.483623772258426,
+      "pop": 0.4024867431012161,
+      "uniform": 0.47807257991203433
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.26516100091760225,
+        0.24635901133558516
+      ],
+      "inbatch": [
+        0.1115190241955797,
+        0.12928790356989636
+      ],
+      "inbatch_logq": [
+        0.15973298177390122,
+        0.14087901154937127
+      ],
+      "pop": [
+        0.1527766569967477,
+        0.1315116714721411
+      ],
+      "uniform": [
+        0.1615662870960075,
+        0.13771613045752987
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.2557600061265937,
+      "inbatch": 0.12040346388273804,
+      "inbatch_logq": 0.15030599666163624,
+      "pop": 0.1421441642344444,
+      "uniform": 0.14964120877676867
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "failed",
+    "uniform": "inbatch",
+    "values_pop": {
+      "balanced": 0.6401179019700396,
+      "inbatch": 0.700927473604679,
+      "inbatch_logq": 0.6736306861381638,
+      "pop": 0.6779148624363269,
+      "uniform": 0.6947282432493838
+    },
+    "values_uniform": {
+      "balanced": 0.665097199041735,
+      "inbatch": 0.6995141512968323,
+      "inbatch_logq": 0.6830743026327002,
+      "pop": 0.6818925889039581,
+      "uniform": 0.6991979188539765
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.6288004891284293,
+      "inbatch": 0.6538291493197788,
+      "inbatch_logq": 0.6375289096329748,
+      "pop": 0.6402163656485493,
+      "uniform": 0.6512778576221769
+    },
+    "values_uniform": {
+      "balanced": 0.7142619153182553,
+      "inbatch": 0.711331207091193,
+      "inbatch_logq": 0.7063931358791047,
+      "pop": 0.7030911524302509,
+      "uniform": 0.7182288042943191
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.6132323924891733,
+        "1": 0.5971438962308888
+      },
+      "inbatch": {
+        "0": 0.38280801747241866,
+        "1": 0.43158428069188054
+      },
+      "inbatch_logq": {
+        "0": 0.5029022801828433,
+        "1": 0.4724105633476344
+      },
+      "pop": {
+        "0": 0.46765984172665587,
+        "1": 0.42282554415800977
+      },
+      "uniform": {
+        "0": 0.5006081881384205,
+        "1": 0.4476071877590778
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3853055696892888,
+        "boot_hi": 0.16466995205517207,
+        "boot_lo": 0.07078751865823137,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.11780017066600176,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.3896242645951215,
+        "boot_hi": 0.06419197654015416,
+        "boot_lo": -0.03530840021849303,
+        "defined": true,
+        "denominator": 0.1412146404159967,
+        "diff": 0.016022907067197265,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": false,
+        "seed": 1
+      }
+    ],
+    "status": "unresolved"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6051881443600311,
+      "inbatch": 0.4071961490821496,
+      "inbatch_logq": 0.4876564217652389,
+      "pop": 0.4452426929423328,
+      "uniform": 0.47410768794874913
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.6051881443600311,
+      "inbatch": 0.4071961490821496,
+      "inbatch_logq": 0.4876564217652389,
+      "pop": 0.4452426929423328,
+      "uniform": 0.47410768794874913
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "cbis_ddsm",
+    "mode": "finetune",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3a no resolved sampler effect (partition)",
+    "dataset": "isic2019",
+    "detail": [
+      {
+        "diff": -0.0001144993420423292,
+        "hi": -4.2599542737493866e-05,
+        "lo": -0.00019378511779737095,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.013106987761547572,
+        "hi": -0.005694334780892203,
+        "lo": -0.021351164626924518,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02030660362579036,
+        "hi": -0.012303693625101012,
+        "lo": -0.02869604063661249,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.013093572372428617,
+        "hi": -0.005357116164690523,
+        "lo": -0.021265536290081256,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.0180025489517011,
+        "hi": -0.012603594677778569,
+        "lo": -0.024487027153911076,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -2.2962718401302346e-05,
+        "hi": -9.990621433251636e-06,
+        "lo": -3.742620797675929e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.008816789322148869,
+        "hi": -0.0007071484762711135,
+        "lo": -0.01752149955347636,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.013887307621810148,
+        "hi": -0.008595067273841685,
+        "lo": -0.019095667221916322,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02341983182648129,
+        "hi": -0.008046809874949141,
+        "lo": -0.041593714453620825,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.042517816630762525,
+        "hi": -0.026864490546525885,
+        "lo": -0.06078836180475581,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.02443901639466903,
+        "hi": -0.008328388165916018,
+        "lo": -0.04258996322952041,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": -0.03573358248899378,
+        "hi": -0.02003956914834978,
+        "lo": -0.05171192860126436,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 0
+      },
+      {
+        "diff": 0.00016525891328456185,
+        "hi": 0.0002577489984918904,
+        "lo": 7.398615570067751e-05,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.0012827338193867027,
+        "hi": 0.002204289646832373,
+        "lo": 0.00022700269750073877,
+        "metric": "R@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.034036180992857545,
+        "hi": 0.05323682327046496,
+        "lo": 0.01400417147131617,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.03952311834382864,
+        "hi": 0.06084952667577341,
+        "lo": 0.017839181153971442,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.0334362117618154,
+        "hi": 0.05191118973854955,
+        "lo": 0.013403631568188256,
+        "metric": "NDCG@10",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": 0.032244840167704306,
+        "hi": 0.05119799856336979,
+        "lo": 0.011344433531463341,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "inbatch_logq",
+        "seed": 1
+      },
+      {
+        "diff": -8.383177410903661e-05,
+        "hi": -2.066633666047826e-06,
+        "lo": -0.0001794040679216883,
+        "metric": "R@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.019088037899723645,
+        "hi": -0.011260363205684928,
+        "lo": -0.027868634030793423,
+        "metric": "P@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.023754002719656095,
+        "hi": -0.0151208357224321,
+        "lo": -0.0329877069116236,
+        "metric": "AP@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.019481956098052727,
+        "hi": -0.011483774029918585,
+        "lo": -0.02800689304126043,
+        "metric": "NDCG@10",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.02171728414662788,
+        "hi": -0.01481295454033324,
+        "lo": -0.027959362493200007,
+        "metric": "AP",
+        "protocol": "micro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -3.344118779225808e-05,
+        "hi": -1.97481835561856e-05,
+        "lo": -4.8738971301977264e-05,
+        "metric": "R@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.012452585358286018,
+        "hi": -0.004180169185774845,
+        "lo": -0.021042907100762575,
+        "metric": "P@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.012658858169901943,
+        "hi": -0.003980938468525808,
+        "lo": -0.021941125456396763,
+        "metric": "AP@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.012229501423483393,
+        "hi": -0.003933182198169291,
+        "lo": -0.020940428536021655,
+        "metric": "NDCG@10",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.011221965798536033,
+        "hi": -0.006217560351923285,
+        "lo": -0.016241662546859992,
+        "metric": "AP",
+        "protocol": "pair",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.018167827374822768,
+        "hi": -3.0184085425509813e-05,
+        "lo": -0.0395479540961884,
+        "metric": "P@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.03379968727543779,
+        "hi": -0.016857035333983594,
+        "lo": -0.05509629998900541,
+        "metric": "AP@10",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 1
+      },
+      {
+        "diff": -0.035866180766023215,
+        "hi": -0.020166081781094646,
+        "lo": -0.054508060628371935,
+        "metric": "AP",
+        "protocol": "macro",
+        "sampler": "pop",
+        "seed": 1
+      }
+    ],
+    "mode": "finetune",
+    "n_resolved": 31,
+    "status": "failed"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": [
+        0.19857718568956886,
+        0.23026599221422323
+      ],
+      "inbatch": [
+        0.22396359413655792,
+        0.21913391076155675
+      ],
+      "inbatch_logq": [
+        0.23458292282715176,
+        0.2606446517781453
+      ],
+      "pop": [
+        0.1325775408094707,
+        0.13371065920650088
+      ],
+      "uniform": [
+        0.25302882722656317,
+        0.23716901097809504
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.21442158895189606,
+      "inbatch": 0.22154875244905733,
+      "inbatch_logq": 0.24761378730264852,
+      "pop": 0.1331441000079858,
+      "uniform": 0.24509891910232912
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.8055335863468607,
+      "inbatch": 0.896758882652426,
+      "inbatch_logq": 0.8778394949454843,
+      "pop": 0.8840665863899744,
+      "uniform": 0.8897040002222911
+    },
+    "values_uniform": {
+      "balanced": 0.8449610990351167,
+      "inbatch": 0.9423024370823294,
+      "inbatch_logq": 0.9395623466405137,
+      "pop": 0.8777560644866156,
+      "uniform": 0.950855595591669
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "pop": "inbatch",
+    "status": "held",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.6815780794294313,
+      "inbatch": 0.7586544727749439,
+      "inbatch_logq": 0.7539301570880966,
+      "pop": 0.7469661779062629,
+      "uniform": 0.7547753560985535
+    },
+    "values_uniform": {
+      "balanced": 0.8670563634654366,
+      "inbatch": 0.9351765064985182,
+      "inbatch_logq": 0.9400108433041074,
+      "pop": 0.8999603609662818,
+      "uniform": 0.9445214327206557
+    }
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": {
+        "0": 0.9091301473125568,
+        "1": 0.9458380605960405
+      },
+      "inbatch": {
+        "0": 0.9169936414761684,
+        "1": 0.922829682355745
+      },
+      "inbatch_logq": {
+        "0": 0.940395123634261,
+        "1": 0.9990544702389764
+      },
+      "pop": {
+        "0": 0.8041498748657018,
+        "1": 0.7904514361820796
+      },
+      "uniform": {
+        "0": 0.9874522408576625,
+        "1": 0.9902003502155581
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.56503804408784,
+        "boot_hi": 0.09727785604119049,
+        "boot_lo": 0.04150218444701302,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.07045859938149399,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.5691861905078308,
+        "boot_hi": 0.10973941278799289,
+        "boot_lo": 0.018435696867168533,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.06737066785981277,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.9274841039542987,
+      "inbatch": 0.9199116619159566,
+      "inbatch_logq": 0.9697247969366187,
+      "pop": 0.7973006555238906,
+      "uniform": 0.9888262955366103
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "micro",
+    "betas": {
+      "balanced": 0.9274841039542987,
+      "inbatch": 0.9199116619159566,
+      "inbatch_logq": 0.9697247969366187,
+      "pop": 0.7973006555238906,
+      "uniform": 0.9888262955366103
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "note": "for information: with micro anchors the training popularity differs from q_pair",
+    "status": "failed"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": [
+        0.1521856144265772,
+        0.13925398762570054
+      ],
+      "inbatch": [
+        0.03573369016551695,
+        0.013220778717326805
+      ],
+      "inbatch_logq": [
+        0.13398563940196598,
+        0.13151136454966064
+      ],
+      "pop": [
+        0.00820699231959258,
+        0.032419964284138146
+      ],
+      "uniform": [
+        0.21430920395048053,
+        0.15534198530225118
+      ]
+    },
+    "check": "T3b-1 beta(uniform) > beta(inbatch)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.14571980102613885,
+      "inbatch": 0.02447723444142188,
+      "inbatch_logq": 0.1327485019758133,
+      "pop": 0.020313478301865362,
+      "uniform": 0.18482559462636586
+    },
+    "check": "T3b-2 logQ correction moves beta back to uniform",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (micro, K=1024)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "pop": "uniform",
+    "status": "failed",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.7853256499450159,
+      "inbatch": 0.7510263951544843,
+      "inbatch_logq": 0.7722665369977041,
+      "pop": 0.7434204260881332,
+      "uniform": 0.8226397669930974
+    },
+    "values_uniform": {
+      "balanced": 0.8174883692477231,
+      "inbatch": 0.7403410956706613,
+      "inbatch_logq": 0.8005538309497267,
+      "pop": 0.7268125902692291,
+      "uniform": 0.8670681683297076
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "check": "T3b-3 preferred sampler reverses (pair, K=1024)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "pop": "uniform",
+    "status": "failed",
+    "uniform": "uniform",
+    "values_pop": {
+      "balanced": 0.7449188181721593,
+      "inbatch": 0.7416432345614334,
+      "inbatch_logq": 0.743540273649329,
+      "pop": 0.7241580506980791,
+      "uniform": 0.7533931764972401
+    },
+    "values_uniform": {
+      "balanced": 0.8932513280542715,
+      "inbatch": 0.8219270840824151,
+      "inbatch_logq": 0.8939495679389751,
+      "pop": 0.8054809329458705,
+      "uniform": 0.920712965150346
+    }
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": {
+        "0": 0.7762871678799459,
+        "1": 0.7697272621996213
+      },
+      "inbatch": {
+        "0": 0.44202623777994626,
+        "1": 0.39474238401725137
+      },
+      "inbatch_logq": {
+        "0": 0.7876573273410337,
+        "1": 0.7800026520841435
+      },
+      "pop": {
+        "0": 0.3958466043537167,
+        "1": 0.4517514680490797
+      },
+      "uniform": {
+        "0": 0.9084036131822212,
+        "1": 0.8355081422458421
+      }
+    },
+    "check": "T3b-1cf beta_CF(uniform) > beta_CF(inbatch) (pair, paired per seed)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "per_seed": [
+      {
+        "K": 1024,
+        "bernstein_hw": 0.42484389446420406,
+        "boot_hi": 0.506960244568772,
+        "boot_lo": 0.41792735067459846,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.46637737540227503,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": true,
+        "resolved_bootstrap": true,
+        "seed": 0
+      },
+      {
+        "K": 1024,
+        "bernstein_hw": 0.5279854503767135,
+        "boot_hi": 0.48433287957417803,
+        "boot_lo": 0.39855542402419775,
+        "defined": true,
+        "denominator": 0.19189020101769452,
+        "diff": 0.44076575822859076,
+        "paired_candidates": true,
+        "protocol": "pair",
+        "resolved_bernstein": false,
+        "resolved_bootstrap": true,
+        "seed": 1
+      }
+    ],
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.7730072150397835,
+      "inbatch": 0.41838431089859884,
+      "inbatch_logq": 0.7838299897125887,
+      "pop": 0.4237990362013982,
+      "uniform": 0.8719558777140317
+    },
+    "check": "T3b-2cf logQ moves beta_CF back to uniform (pair)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "status": "held"
+  },
+  {
+    "anchor_law": "pair",
+    "betas": {
+      "balanced": 0.7730072150397835,
+      "inbatch": 0.41838431089859884,
+      "inbatch_logq": 0.7838299897125887,
+      "pop": 0.4237990362013982,
+      "uniform": 0.8719558777140317
+    },
+    "check": "CF-thresholds beta_CF(uniform) > 1 > beta_CF(inbatch) (pair)",
+    "dataset": "rfmid",
+    "mode": "finetune",
+    "note": "matched setting (CF Proposition 2)",
+    "status": "failed"
+  }
+]

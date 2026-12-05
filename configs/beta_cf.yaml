@@ -1,0 +1,12 @@
+# beta_CF: the CF paper's popularity sensitivity (Eq. 7) from saved evaluations; no model is re-run.
+#   beta = [L_K(R0) - L_K(R1)] / [Lambda(R0) - Lambda(R1)]
+include: [e1, e2, e2b, e3]   # e2b rows are skipped unless its evaluation included both laws
+protocols: [pair, micro]     # pair: Lambda(pair, pop) = 0, the denominator is the pair ceiling (clean case)
+K: null                      # null = the largest evaluated K
+R0: uniform
+R1: pop
+min_denominator: 0.01        # nats; beta is reported as undefined when |Lambda(R0) - Lambda(R1)| is smaller
+split: test
+delta: 0.05
+n_boot: 500
+seed: 0

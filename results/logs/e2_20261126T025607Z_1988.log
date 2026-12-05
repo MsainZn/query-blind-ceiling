@@ -1,0 +1,580 @@
+== e2 eval | Thu, Nov 26, 2026  2:56:07 AM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e2_20261126T025607Z_1988.log
+2026-11-26 02:56:15,270 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-26 02:56:16,600 WARNING qbc.exp: skipping padchest: prepared label-only (no images)
+2026-11-26 02:56:18,798 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.7s
+2026-11-26 02:56:33,343 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-26 02:56:51,662 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 02:57:08,515 INFO qbc.e2: E2 isic2019 resnet50_in class val: {'micro.P@10': 0.505, 'micro.R@10': 0.001, 'micro.AP@10': 0.404, 'micro.NDCG@10': 0.511, 'macro.P@10': 0.271, 'macro.R@10': 0.003, 'macro.AP@10': 0.185, 'macro.NDCG@10': 0.276}
+2026-11-26 02:57:08,515 INFO qbc.e2: E2 isic2019 resnet50_in class test: {'micro.P@10': 0.524, 'micro.R@10': 0.001, 'micro.AP@10': 0.423, 'micro.NDCG@10': 0.531, 'macro.P@10': 0.27, 'macro.R@10': 0.002, 'macro.AP@10': 0.192, 'macro.NDCG@10': 0.28}
+2026-11-26 02:57:08,515 INFO qbc.e2: E2 isic2019 resnet50_in class train: {'micro.P@10': 0.572, 'micro.R@10': 0.002, 'micro.AP@10': 0.487, 'micro.NDCG@10': 0.606, 'macro.P@10': 0.339, 'macro.R@10': 0.004, 'macro.AP@10': 0.269, 'macro.NDCG@10': 0.391}
+2026-11-26 02:58:12,243 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-26 02:58:21,435 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-26 02:58:39,016 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 02:58:55,890 INFO qbc.e2: E2 isic2019 resnet50_random class val: {'micro.P@10': 0.451, 'micro.R@10': 0.001, 'micro.AP@10': 0.355, 'micro.NDCG@10': 0.457, 'macro.P@10': 0.199, 'macro.R@10': 0.001, 'macro.AP@10': 0.132, 'macro.NDCG@10': 0.201}
+2026-11-26 02:58:55,891 INFO qbc.e2: E2 isic2019 resnet50_random class test: {'micro.P@10': 0.479, 'micro.R@10': 0.001, 'micro.AP@10': 0.379, 'micro.NDCG@10': 0.483, 'macro.P@10': 0.206, 'macro.R@10': 0.001, 'macro.AP@10': 0.139, 'macro.NDCG@10': 0.212}
+2026-11-26 02:58:55,891 INFO qbc.e2: E2 isic2019 resnet50_random class train: {'micro.P@10': 0.502, 'micro.R@10': 0.001, 'micro.AP@10': 0.406, 'micro.NDCG@10': 0.521, 'macro.P@10': 0.244, 'macro.R@10': 0.002, 'macro.AP@10': 0.174, 'macro.NDCG@10': 0.271}
+2026-11-26 02:59:58,508 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-26 03:00:07,646 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-26 03:00:25,022 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:00:41,758 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class val: {'micro.P@10': 0.524, 'micro.R@10': 0.001, 'micro.AP@10': 0.429, 'micro.NDCG@10': 0.531, 'macro.P@10': 0.271, 'macro.R@10': 0.002, 'macro.AP@10': 0.194, 'macro.NDCG@10': 0.282}
+2026-11-26 03:00:41,758 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class test: {'micro.P@10': 0.554, 'micro.R@10': 0.001, 'micro.AP@10': 0.455, 'micro.NDCG@10': 0.56, 'macro.P@10': 0.293, 'macro.R@10': 0.003, 'macro.AP@10': 0.209, 'macro.NDCG@10': 0.306}
+2026-11-26 03:00:41,758 INFO qbc.e2: E2 isic2019 dinov2_vitb14 class train: {'micro.P@10': 0.604, 'micro.R@10': 0.002, 'micro.AP@10': 0.524, 'micro.NDCG@10': 0.638, 'macro.P@10': 0.36, 'macro.R@10': 0.004, 'macro.AP@10': 0.29, 'macro.NDCG@10': 0.415}
+2026-11-26 03:01:44,437 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-26 03:01:53,466 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-26 03:02:10,655 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:02:27,253 INFO qbc.e2: E2 isic2019 clip_vitb16 class val: {'micro.P@10': 0.521, 'micro.R@10': 0.001, 'micro.AP@10': 0.422, 'micro.NDCG@10': 0.526, 'macro.P@10': 0.27, 'macro.R@10': 0.002, 'macro.AP@10': 0.189, 'macro.NDCG@10': 0.277}
+2026-11-26 03:02:27,253 INFO qbc.e2: E2 isic2019 clip_vitb16 class test: {'micro.P@10': 0.538, 'micro.R@10': 0.001, 'micro.AP@10': 0.436, 'micro.NDCG@10': 0.543, 'macro.P@10': 0.285, 'macro.R@10': 0.003, 'macro.AP@10': 0.199, 'macro.NDCG@10': 0.291}
+2026-11-26 03:02:27,253 INFO qbc.e2: E2 isic2019 clip_vitb16 class train: {'micro.P@10': 0.592, 'micro.R@10': 0.002, 'micro.AP@10': 0.505, 'micro.NDCG@10': 0.622, 'macro.P@10': 0.358, 'macro.R@10': 0.004, 'macro.AP@10': 0.28, 'macro.NDCG@10': 0.404}
+2026-11-26 03:03:29,745 INFO qbc.eval: eval chunk 0 (256/2533 queries) 0.5s
+2026-11-26 03:03:38,777 INFO qbc.eval: eval chunk 0 (256/5066 queries) 0.5s
+2026-11-26 03:03:55,877 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:04:12,519 INFO qbc.e2: E2 isic2019 biomedclip class val: {'micro.P@10': 0.543, 'micro.R@10': 0.001, 'micro.AP@10': 0.441, 'micro.NDCG@10': 0.546, 'macro.P@10': 0.306, 'macro.R@10': 0.004, 'macro.AP@10': 0.224, 'macro.NDCG@10': 0.312}
+2026-11-26 03:04:12,519 INFO qbc.e2: E2 isic2019 biomedclip class test: {'micro.P@10': 0.561, 'micro.R@10': 0.002, 'micro.AP@10': 0.458, 'micro.NDCG@10': 0.565, 'macro.P@10': 0.328, 'macro.R@10': 0.005, 'macro.AP@10': 0.243, 'macro.NDCG@10': 0.336}
+2026-11-26 03:04:12,519 INFO qbc.e2: E2 isic2019 biomedclip class train: {'micro.P@10': 0.609, 'micro.R@10': 0.002, 'micro.AP@10': 0.526, 'micro.NDCG@10': 0.64, 'macro.P@10': 0.4, 'macro.R@10': 0.006, 'macro.AP@10': 0.325, 'macro.NDCG@10': 0.449}
+2026-11-26 03:05:15,048 INFO qbc.eval: eval chunk 0 (256/854 queries) 0.4s
+2026-11-26 03:05:16,160 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:16,164 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:16,167 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:16,170 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:17,345 INFO qbc.eval: eval chunk 0 (256/1516 queries) 0.3s
+2026-11-26 03:05:19,410 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:19,413 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:19,417 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:19,420 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:22,290 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:05:36,553 INFO qbc.e2: E2 breakhis resnet50_in class val: {'micro.P@10': 0.386, 'micro.R@10': 0.004, 'micro.AP@10': 0.3, 'micro.NDCG@10': 0.396, 'macro.P@10': 0.354, 'macro.R@10': 0.004, 'macro.AP@10': 0.261, 'macro.NDCG@10': 0.364}
+2026-11-26 03:05:36,553 INFO qbc.e2: E2 breakhis resnet50_in class test: {'micro.P@10': 0.417, 'micro.R@10': 0.003, 'micro.AP@10': 0.329, 'micro.NDCG@10': 0.424, 'macro.P@10': 0.255, 'macro.R@10': 0.004, 'macro.AP@10': 0.182, 'macro.NDCG@10': 0.266}
+2026-11-26 03:05:36,554 INFO qbc.e2: E2 breakhis resnet50_in class train: {'micro.P@10': 0.604, 'micro.R@10': 0.007, 'micro.AP@10': 0.511, 'micro.NDCG@10': 0.632, 'macro.P@10': 0.505, 'macro.R@10': 0.011, 'macro.AP@10': 0.41, 'macro.NDCG@10': 0.542}
+2026-11-26 03:05:54,862 INFO qbc.eval: eval chunk 0 (256/854 queries) 0.4s
+2026-11-26 03:05:55,983 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:55,987 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:55,990 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:55,994 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:57,048 INFO qbc.eval: eval chunk 0 (256/1516 queries) 0.3s
+2026-11-26 03:05:59,205 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:59,210 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:59,213 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:05:59,217 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:01,899 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:06:16,310 INFO qbc.e2: E2 breakhis resnet50_random class val: {'micro.P@10': 0.322, 'micro.R@10': 0.003, 'micro.AP@10': 0.241, 'micro.NDCG@10': 0.323, 'macro.P@10': 0.279, 'macro.R@10': 0.003, 'macro.AP@10': 0.198, 'macro.NDCG@10': 0.279}
+2026-11-26 03:06:16,310 INFO qbc.e2: E2 breakhis resnet50_random class test: {'micro.P@10': 0.387, 'micro.R@10': 0.003, 'micro.AP@10': 0.306, 'micro.NDCG@10': 0.391, 'macro.P@10': 0.224, 'macro.R@10': 0.003, 'macro.AP@10': 0.149, 'macro.NDCG@10': 0.226}
+2026-11-26 03:06:16,310 INFO qbc.e2: E2 breakhis resnet50_random class train: {'micro.P@10': 0.51, 'micro.R@10': 0.005, 'micro.AP@10': 0.4, 'micro.NDCG@10': 0.521, 'macro.P@10': 0.378, 'macro.R@10': 0.007, 'macro.AP@10': 0.272, 'macro.NDCG@10': 0.39}
+2026-11-26 03:06:34,509 INFO qbc.eval: eval chunk 0 (256/854 queries) 0.4s
+2026-11-26 03:06:35,592 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:35,595 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:35,598 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:35,602 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:36,676 INFO qbc.eval: eval chunk 0 (256/1516 queries) 0.3s
+2026-11-26 03:06:38,775 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:38,778 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:38,781 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:38,785 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:06:41,401 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:06:55,523 INFO qbc.e2: E2 breakhis dinov2_vitb14 class val: {'micro.P@10': 0.323, 'micro.R@10': 0.003, 'micro.AP@10': 0.224, 'micro.NDCG@10': 0.332, 'macro.P@10': 0.301, 'macro.R@10': 0.004, 'macro.AP@10': 0.199, 'macro.NDCG@10': 0.31}
+2026-11-26 03:06:55,523 INFO qbc.e2: E2 breakhis dinov2_vitb14 class test: {'micro.P@10': 0.353, 'micro.R@10': 0.003, 'micro.AP@10': 0.25, 'micro.NDCG@10': 0.357, 'macro.P@10': 0.219, 'macro.R@10': 0.003, 'macro.AP@10': 0.141, 'macro.NDCG@10': 0.224}
+2026-11-26 03:06:55,524 INFO qbc.e2: E2 breakhis dinov2_vitb14 class train: {'micro.P@10': 0.575, 'micro.R@10': 0.007, 'micro.AP@10': 0.474, 'micro.NDCG@10': 0.604, 'macro.P@10': 0.475, 'macro.R@10': 0.01, 'macro.AP@10': 0.378, 'macro.NDCG@10': 0.513}
+2026-11-26 03:07:13,390 INFO qbc.eval: eval chunk 0 (256/854 queries) 0.4s
+2026-11-26 03:07:14,455 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:14,460 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:14,463 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:14,468 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:15,578 INFO qbc.eval: eval chunk 0 (256/1516 queries) 0.3s
+2026-11-26 03:07:17,650 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:17,655 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:17,659 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:17,663 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:20,309 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:07:34,653 INFO qbc.e2: E2 breakhis clip_vitb16 class val: {'micro.P@10': 0.357, 'micro.R@10': 0.003, 'micro.AP@10': 0.259, 'micro.NDCG@10': 0.358, 'macro.P@10': 0.33, 'macro.R@10': 0.004, 'macro.AP@10': 0.225, 'macro.NDCG@10': 0.33}
+2026-11-26 03:07:34,653 INFO qbc.e2: E2 breakhis clip_vitb16 class test: {'micro.P@10': 0.389, 'micro.R@10': 0.003, 'micro.AP@10': 0.297, 'micro.NDCG@10': 0.396, 'macro.P@10': 0.231, 'macro.R@10': 0.004, 'macro.AP@10': 0.153, 'macro.NDCG@10': 0.237}
+2026-11-26 03:07:34,653 INFO qbc.e2: E2 breakhis clip_vitb16 class train: {'micro.P@10': 0.589, 'micro.R@10': 0.007, 'micro.AP@10': 0.49, 'micro.NDCG@10': 0.619, 'macro.P@10': 0.488, 'macro.R@10': 0.01, 'macro.AP@10': 0.39, 'macro.NDCG@10': 0.527}
+2026-11-26 03:07:53,235 INFO qbc.eval: eval chunk 0 (256/854 queries) 0.4s
+2026-11-26 03:07:54,315 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:54,318 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:54,321 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:54,326 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:55,529 INFO qbc.eval: eval chunk 0 (256/1516 queries) 0.3s
+2026-11-26 03:07:57,599 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:57,603 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:57,606 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:07:57,609 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+2026-11-26 03:08:00,279 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:08:14,517 INFO qbc.e2: E2 breakhis biomedclip class val: {'micro.P@10': 0.396, 'micro.R@10': 0.005, 'micro.AP@10': 0.297, 'micro.NDCG@10': 0.405, 'macro.P@10': 0.368, 'macro.R@10': 0.005, 'macro.AP@10': 0.267, 'macro.NDCG@10': 0.378}
+2026-11-26 03:08:14,517 INFO qbc.e2: E2 breakhis biomedclip class test: {'micro.P@10': 0.391, 'micro.R@10': 0.003, 'micro.AP@10': 0.295, 'micro.NDCG@10': 0.396, 'macro.P@10': 0.261, 'macro.R@10': 0.004, 'macro.AP@10': 0.182, 'macro.NDCG@10': 0.268}
+2026-11-26 03:08:14,518 INFO qbc.e2: E2 breakhis biomedclip class train: {'micro.P@10': 0.633, 'micro.R@10': 0.008, 'micro.AP@10': 0.541, 'micro.NDCG@10': 0.661, 'macro.P@10': 0.549, 'macro.R@10': 0.012, 'macro.AP@10': 0.456, 'macro.NDCG@10': 0.585}
+2026-11-26 03:08:32,461 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:08:33,939 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:08:36,391 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:08:45,207 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.5 val: {'micro.P@10': 0.304, 'micro.R@10': 0.011, 'micro.AP@10': 0.193, 'micro.NDCG@10': 0.309, 'macro.P@10': 0.284, 'macro.R@10': 0.011, 'macro.AP@10': 0.178, 'macro.NDCG@10': 0.288}
+2026-11-26 03:08:45,208 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.5 test: {'micro.P@10': 0.318, 'micro.R@10': 0.009, 'micro.AP@10': 0.204, 'micro.NDCG@10': 0.323, 'macro.P@10': 0.301, 'macro.R@10': 0.009, 'macro.AP@10': 0.2, 'macro.NDCG@10': 0.307}
+2026-11-26 03:08:45,208 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.5 train: {'micro.P@10': 0.348, 'micro.R@10': 0.011, 'micro.AP@10': 0.231, 'micro.NDCG@10': 0.361, 'macro.P@10': 0.316, 'macro.R@10': 0.012, 'macro.AP@10': 0.21, 'macro.NDCG@10': 0.33}
+2026-11-26 03:08:57,792 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:08:59,189 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:09:01,708 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:09:10,372 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.3 val: {'micro.P@10': 0.495, 'micro.R@10': 0.01, 'micro.AP@10': 0.377, 'micro.NDCG@10': 0.502, 'macro.P@10': 0.469, 'macro.R@10': 0.009, 'macro.AP@10': 0.35, 'macro.NDCG@10': 0.475}
+2026-11-26 03:09:10,372 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.3 test: {'micro.P@10': 0.511, 'micro.R@10': 0.008, 'micro.AP@10': 0.38, 'micro.NDCG@10': 0.517, 'macro.P@10': 0.485, 'macro.R@10': 0.008, 'macro.AP@10': 0.363, 'macro.NDCG@10': 0.488}
+2026-11-26 03:09:10,373 INFO qbc.e2: E2 cbis_ddsm resnet50_in jaccard0.3 train: {'micro.P@10': 0.545, 'micro.R@10': 0.009, 'micro.AP@10': 0.42, 'micro.NDCG@10': 0.557, 'macro.P@10': 0.504, 'macro.R@10': 0.009, 'macro.AP@10': 0.385, 'macro.NDCG@10': 0.518}
+2026-11-26 03:09:22,679 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:09:24,141 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:09:26,535 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:09:35,287 INFO qbc.e2: E2 cbis_ddsm resnet50_in exact val: {'micro.P@10': 0.069, 'micro.R@10': 0.013, 'micro.AP@10': 0.033, 'micro.NDCG@10': 0.073, 'macro.P@10': 0.065, 'macro.R@10': 0.014, 'macro.AP@10': 0.031, 'macro.NDCG@10': 0.069}
+2026-11-26 03:09:35,287 INFO qbc.e2: E2 cbis_ddsm resnet50_in exact test: {'micro.P@10': 0.086, 'micro.R@10': 0.012, 'micro.AP@10': 0.041, 'micro.NDCG@10': 0.089, 'macro.P@10': 0.08, 'macro.R@10': 0.012, 'macro.AP@10': 0.039, 'macro.NDCG@10': 0.082}
+2026-11-26 03:09:35,287 INFO qbc.e2: E2 cbis_ddsm resnet50_in exact train: {'micro.P@10': 0.107, 'micro.R@10': 0.042, 'micro.AP@10': 0.064, 'micro.NDCG@10': 0.125, 'macro.P@10': 0.098, 'macro.R@10': 0.046, 'macro.AP@10': 0.062, 'macro.NDCG@10': 0.119}
+2026-11-26 03:09:47,621 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:09:49,084 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:09:51,407 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:09:59,956 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.5 val: {'micro.P@10': 0.201, 'micro.R@10': 0.007, 'micro.AP@10': 0.097, 'micro.NDCG@10': 0.2, 'macro.P@10': 0.189, 'macro.R@10': 0.008, 'macro.AP@10': 0.091, 'macro.NDCG@10': 0.189}
+2026-11-26 03:09:59,956 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.5 test: {'micro.P@10': 0.224, 'micro.R@10': 0.006, 'micro.AP@10': 0.116, 'micro.NDCG@10': 0.228, 'macro.P@10': 0.205, 'macro.R@10': 0.006, 'macro.AP@10': 0.109, 'macro.NDCG@10': 0.21}
+2026-11-26 03:09:59,957 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.5 train: {'micro.P@10': 0.223, 'micro.R@10': 0.007, 'micro.AP@10': 0.116, 'micro.NDCG@10': 0.227, 'macro.P@10': 0.199, 'macro.R@10': 0.007, 'macro.AP@10': 0.104, 'macro.NDCG@10': 0.203}
+2026-11-26 03:10:12,524 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:10:14,028 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:10:16,405 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:10:25,371 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.3 val: {'micro.P@10': 0.347, 'micro.R@10': 0.007, 'micro.AP@10': 0.208, 'micro.NDCG@10': 0.35, 'macro.P@10': 0.328, 'macro.R@10': 0.006, 'macro.AP@10': 0.195, 'macro.NDCG@10': 0.332}
+2026-11-26 03:10:25,371 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.3 test: {'micro.P@10': 0.392, 'micro.R@10': 0.006, 'micro.AP@10': 0.245, 'micro.NDCG@10': 0.395, 'macro.P@10': 0.364, 'macro.R@10': 0.006, 'macro.AP@10': 0.228, 'macro.NDCG@10': 0.369}
+2026-11-26 03:10:25,372 INFO qbc.e2: E2 cbis_ddsm resnet50_random jaccard0.3 train: {'micro.P@10': 0.393, 'micro.R@10': 0.006, 'micro.AP@10': 0.252, 'micro.NDCG@10': 0.399, 'macro.P@10': 0.358, 'macro.R@10': 0.006, 'macro.AP@10': 0.227, 'macro.NDCG@10': 0.364}
+2026-11-26 03:10:38,144 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:10:39,553 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:10:41,888 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:10:50,493 INFO qbc.e2: E2 cbis_ddsm resnet50_random exact val: {'micro.P@10': 0.043, 'micro.R@10': 0.011, 'micro.AP@10': 0.017, 'micro.NDCG@10': 0.045, 'macro.P@10': 0.041, 'macro.R@10': 0.016, 'macro.AP@10': 0.017, 'macro.NDCG@10': 0.044}
+2026-11-26 03:10:50,493 INFO qbc.e2: E2 cbis_ddsm resnet50_random exact test: {'micro.P@10': 0.048, 'micro.R@10': 0.006, 'micro.AP@10': 0.018, 'micro.NDCG@10': 0.049, 'macro.P@10': 0.045, 'macro.R@10': 0.005, 'macro.AP@10': 0.017, 'macro.NDCG@10': 0.045}
+2026-11-26 03:10:50,494 INFO qbc.e2: E2 cbis_ddsm resnet50_random exact train: {'micro.P@10': 0.048, 'micro.R@10': 0.013, 'micro.AP@10': 0.02, 'micro.NDCG@10': 0.052, 'macro.P@10': 0.042, 'macro.R@10': 0.011, 'macro.AP@10': 0.017, 'macro.NDCG@10': 0.045}
+2026-11-26 03:11:02,940 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:11:04,291 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:11:06,587 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:11:15,361 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.5 val: {'micro.P@10': 0.329, 'micro.R@10': 0.012, 'micro.AP@10': 0.212, 'micro.NDCG@10': 0.334, 'macro.P@10': 0.309, 'macro.R@10': 0.013, 'macro.AP@10': 0.198, 'macro.NDCG@10': 0.314}
+2026-11-26 03:11:15,361 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.5 test: {'micro.P@10': 0.336, 'micro.R@10': 0.01, 'micro.AP@10': 0.223, 'micro.NDCG@10': 0.348, 'macro.P@10': 0.315, 'macro.R@10': 0.01, 'macro.AP@10': 0.213, 'macro.NDCG@10': 0.325}
+2026-11-26 03:11:15,362 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.5 train: {'micro.P@10': 0.352, 'micro.R@10': 0.011, 'micro.AP@10': 0.233, 'micro.NDCG@10': 0.362, 'macro.P@10': 0.32, 'macro.R@10': 0.012, 'macro.AP@10': 0.212, 'macro.NDCG@10': 0.331}
+2026-11-26 03:11:27,580 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:11:28,938 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:11:31,163 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:11:39,957 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.3 val: {'micro.P@10': 0.515, 'micro.R@10': 0.01, 'micro.AP@10': 0.395, 'micro.NDCG@10': 0.525, 'macro.P@10': 0.494, 'macro.R@10': 0.01, 'macro.AP@10': 0.372, 'macro.NDCG@10': 0.504}
+2026-11-26 03:11:39,957 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.3 test: {'micro.P@10': 0.541, 'micro.R@10': 0.009, 'micro.AP@10': 0.414, 'micro.NDCG@10': 0.554, 'macro.P@10': 0.512, 'macro.R@10': 0.009, 'macro.AP@10': 0.392, 'macro.NDCG@10': 0.525}
+2026-11-26 03:11:39,958 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 jaccard0.3 train: {'micro.P@10': 0.555, 'micro.R@10': 0.009, 'micro.AP@10': 0.426, 'micro.NDCG@10': 0.566, 'macro.P@10': 0.519, 'macro.R@10': 0.01, 'macro.AP@10': 0.397, 'macro.NDCG@10': 0.532}
+2026-11-26 03:11:52,829 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:11:54,258 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:11:56,513 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:12:05,025 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 exact val: {'micro.P@10': 0.082, 'micro.R@10': 0.015, 'micro.AP@10': 0.037, 'micro.NDCG@10': 0.085, 'macro.P@10': 0.077, 'macro.R@10': 0.017, 'macro.AP@10': 0.035, 'macro.NDCG@10': 0.082}
+2026-11-26 03:12:05,025 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 exact test: {'micro.P@10': 0.088, 'micro.R@10': 0.015, 'micro.AP@10': 0.045, 'micro.NDCG@10': 0.094, 'macro.P@10': 0.083, 'macro.R@10': 0.017, 'macro.AP@10': 0.044, 'macro.NDCG@10': 0.09}
+2026-11-26 03:12:05,025 INFO qbc.e2: E2 cbis_ddsm dinov2_vitb14 exact train: {'micro.P@10': 0.107, 'micro.R@10': 0.035, 'micro.AP@10': 0.06, 'micro.NDCG@10': 0.122, 'macro.P@10': 0.097, 'macro.R@10': 0.038, 'macro.AP@10': 0.058, 'macro.NDCG@10': 0.114}
+2026-11-26 03:12:17,128 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:12:18,593 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:12:20,892 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:12:29,545 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.5 val: {'micro.P@10': 0.317, 'micro.R@10': 0.013, 'micro.AP@10': 0.208, 'micro.NDCG@10': 0.32, 'macro.P@10': 0.288, 'macro.R@10': 0.012, 'macro.AP@10': 0.184, 'macro.NDCG@10': 0.292}
+2026-11-26 03:12:29,545 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.5 test: {'micro.P@10': 0.311, 'micro.R@10': 0.01, 'micro.AP@10': 0.194, 'micro.NDCG@10': 0.318, 'macro.P@10': 0.302, 'macro.R@10': 0.011, 'macro.AP@10': 0.193, 'macro.NDCG@10': 0.308}
+2026-11-26 03:12:29,546 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.5 train: {'micro.P@10': 0.331, 'micro.R@10': 0.011, 'micro.AP@10': 0.214, 'micro.NDCG@10': 0.341, 'macro.P@10': 0.302, 'macro.R@10': 0.012, 'macro.AP@10': 0.197, 'macro.NDCG@10': 0.313}
+2026-11-26 03:12:41,636 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:12:43,092 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:12:45,330 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:12:54,051 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.3 val: {'micro.P@10': 0.494, 'micro.R@10': 0.01, 'micro.AP@10': 0.369, 'micro.NDCG@10': 0.502, 'macro.P@10': 0.466, 'macro.R@10': 0.01, 'macro.AP@10': 0.342, 'macro.NDCG@10': 0.477}
+2026-11-26 03:12:54,051 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.3 test: {'micro.P@10': 0.495, 'micro.R@10': 0.008, 'micro.AP@10': 0.362, 'micro.NDCG@10': 0.508, 'macro.P@10': 0.48, 'macro.R@10': 0.009, 'macro.AP@10': 0.356, 'macro.NDCG@10': 0.493}
+2026-11-26 03:12:54,051 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 jaccard0.3 train: {'micro.P@10': 0.517, 'micro.R@10': 0.009, 'micro.AP@10': 0.387, 'micro.NDCG@10': 0.529, 'macro.P@10': 0.488, 'macro.R@10': 0.009, 'macro.AP@10': 0.365, 'macro.NDCG@10': 0.502}
+2026-11-26 03:13:05,955 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:13:07,503 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:13:10,063 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:13:18,805 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 exact val: {'micro.P@10': 0.083, 'micro.R@10': 0.021, 'micro.AP@10': 0.041, 'micro.NDCG@10': 0.085, 'macro.P@10': 0.078, 'macro.R@10': 0.023, 'macro.AP@10': 0.039, 'macro.NDCG@10': 0.082}
+2026-11-26 03:13:18,805 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 exact test: {'micro.P@10': 0.087, 'micro.R@10': 0.014, 'micro.AP@10': 0.038, 'micro.NDCG@10': 0.087, 'macro.P@10': 0.082, 'macro.R@10': 0.016, 'macro.AP@10': 0.037, 'macro.NDCG@10': 0.083}
+2026-11-26 03:13:18,805 INFO qbc.e2: E2 cbis_ddsm clip_vitb16 exact train: {'micro.P@10': 0.101, 'micro.R@10': 0.036, 'micro.AP@10': 0.059, 'micro.NDCG@10': 0.118, 'macro.P@10': 0.093, 'macro.R@10': 0.038, 'macro.AP@10': 0.057, 'macro.NDCG@10': 0.111}
+2026-11-26 03:13:31,155 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:13:32,599 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:13:34,901 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:13:43,519 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.5 val: {'micro.P@10': 0.345, 'micro.R@10': 0.012, 'micro.AP@10': 0.232, 'micro.NDCG@10': 0.347, 'macro.P@10': 0.317, 'macro.R@10': 0.012, 'macro.AP@10': 0.211, 'macro.NDCG@10': 0.319}
+2026-11-26 03:13:43,519 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.5 test: {'micro.P@10': 0.343, 'micro.R@10': 0.01, 'micro.AP@10': 0.232, 'micro.NDCG@10': 0.352, 'macro.P@10': 0.331, 'macro.R@10': 0.011, 'macro.AP@10': 0.229, 'macro.NDCG@10': 0.339}
+2026-11-26 03:13:43,520 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.5 train: {'micro.P@10': 0.371, 'micro.R@10': 0.013, 'micro.AP@10': 0.251, 'micro.NDCG@10': 0.38, 'macro.P@10': 0.34, 'macro.R@10': 0.013, 'macro.AP@10': 0.23, 'macro.NDCG@10': 0.348}
+2026-11-26 03:13:56,020 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:13:57,398 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:13:59,667 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:14:08,343 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.3 val: {'micro.P@10': 0.561, 'micro.R@10': 0.011, 'micro.AP@10': 0.446, 'micro.NDCG@10': 0.566, 'macro.P@10': 0.532, 'macro.R@10': 0.011, 'macro.AP@10': 0.414, 'macro.NDCG@10': 0.537}
+2026-11-26 03:14:08,344 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.3 test: {'micro.P@10': 0.552, 'micro.R@10': 0.009, 'micro.AP@10': 0.425, 'micro.NDCG@10': 0.561, 'macro.P@10': 0.531, 'macro.R@10': 0.01, 'macro.AP@10': 0.412, 'macro.NDCG@10': 0.538}
+2026-11-26 03:14:08,344 INFO qbc.e2: E2 cbis_ddsm biomedclip jaccard0.3 train: {'micro.P@10': 0.577, 'micro.R@10': 0.01, 'micro.AP@10': 0.456, 'micro.NDCG@10': 0.587, 'macro.P@10': 0.539, 'macro.R@10': 0.01, 'macro.AP@10': 0.424, 'macro.NDCG@10': 0.549}
+2026-11-26 03:14:20,792 INFO qbc.eval: eval chunk 0 (256/388 queries) 0.3s
+2026-11-26 03:14:22,236 INFO qbc.eval: eval chunk 0 (256/704 queries) 0.3s
+2026-11-26 03:14:24,415 INFO qbc.eval: eval chunk 0 (256/2474 queries) 0.3s
+2026-11-26 03:14:33,019 INFO qbc.e2: E2 cbis_ddsm biomedclip exact val: {'micro.P@10': 0.085, 'micro.R@10': 0.016, 'micro.AP@10': 0.04, 'micro.NDCG@10': 0.088, 'macro.P@10': 0.08, 'macro.R@10': 0.018, 'macro.AP@10': 0.039, 'macro.NDCG@10': 0.085}
+2026-11-26 03:14:33,019 INFO qbc.e2: E2 cbis_ddsm biomedclip exact test: {'micro.P@10': 0.095, 'micro.R@10': 0.013, 'micro.AP@10': 0.047, 'micro.NDCG@10': 0.098, 'macro.P@10': 0.09, 'macro.R@10': 0.015, 'macro.AP@10': 0.045, 'macro.NDCG@10': 0.094}
+2026-11-26 03:14:33,019 INFO qbc.e2: E2 cbis_ddsm biomedclip exact train: {'micro.P@10': 0.11, 'micro.R@10': 0.042, 'micro.AP@10': 0.067, 'micro.NDCG@10': 0.129, 'macro.P@10': 0.101, 'macro.R@10': 0.045, 'macro.AP@10': 0.065, 'macro.NDCG@10': 0.122}
+2026-11-26 03:14:45,517 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:14:47,633 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:14:49,771 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:14:56,439 INFO qbc.e2: E2 rfmid resnet50_in share val: {'micro.P@10': 0.43, 'micro.R@10': 0.019, 'micro.AP@10': 0.331, 'micro.NDCG@10': 0.444, 'macro.P@10': 0.5, 'macro.R@10': 0.018, 'macro.AP@10': 0.392, 'macro.NDCG@10': 0.514}
+2026-11-26 03:14:56,439 INFO qbc.e2: E2 rfmid resnet50_in share test: {'micro.P@10': 0.454, 'micro.R@10': 0.019, 'micro.AP@10': 0.365, 'micro.NDCG@10': 0.466, 'macro.P@10': 0.559, 'macro.R@10': 0.019, 'macro.AP@10': 0.471, 'macro.NDCG@10': 0.571}
+2026-11-26 03:14:56,440 INFO qbc.e2: E2 rfmid resnet50_in share train: {'micro.P@10': 0.447, 'micro.R@10': 0.02, 'micro.AP@10': 0.346, 'micro.NDCG@10': 0.464, 'macro.P@10': 0.501, 'macro.R@10': 0.018, 'macro.AP@10': 0.391, 'macro.NDCG@10': 0.516}
+2026-11-26 03:15:10,358 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:15:12,435 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:15:14,548 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:15:21,028 INFO qbc.e2: E2 rfmid resnet50_in jaccard0.5 val: {'micro.P@10': 0.367, 'micro.R@10': 0.021, 'micro.AP@10': 0.274, 'micro.NDCG@10': 0.38, 'macro.P@10': 0.46, 'macro.R@10': 0.019, 'macro.AP@10': 0.356, 'macro.NDCG@10': 0.473}
+2026-11-26 03:15:21,028 INFO qbc.e2: E2 rfmid resnet50_in jaccard0.5 test: {'micro.P@10': 0.402, 'micro.R@10': 0.02, 'micro.AP@10': 0.314, 'micro.NDCG@10': 0.413, 'macro.P@10': 0.525, 'macro.R@10': 0.019, 'macro.AP@10': 0.439, 'macro.NDCG@10': 0.537}
+2026-11-26 03:15:21,028 INFO qbc.e2: E2 rfmid resnet50_in jaccard0.5 train: {'micro.P@10': 0.384, 'micro.R@10': 0.023, 'micro.AP@10': 0.286, 'micro.NDCG@10': 0.402, 'macro.P@10': 0.461, 'macro.R@10': 0.02, 'macro.AP@10': 0.354, 'macro.NDCG@10': 0.477}
+2026-11-26 03:15:35,352 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:15:37,400 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:15:39,481 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:15:46,192 INFO qbc.e2: E2 rfmid resnet50_in exact val: {'micro.P@10': 0.285, 'micro.R@10': 0.029, 'micro.AP@10': 0.209, 'micro.NDCG@10': 0.299, 'macro.P@10': 0.405, 'macro.R@10': 0.024, 'macro.AP@10': 0.312, 'macro.NDCG@10': 0.419}
+2026-11-26 03:15:46,192 INFO qbc.e2: E2 rfmid resnet50_in exact test: {'micro.P@10': 0.319, 'micro.R@10': 0.028, 'micro.AP@10': 0.249, 'micro.NDCG@10': 0.331, 'macro.P@10': 0.47, 'macro.R@10': 0.025, 'macro.AP@10': 0.394, 'macro.NDCG@10': 0.482}
+2026-11-26 03:15:46,192 INFO qbc.e2: E2 rfmid resnet50_in exact train: {'micro.P@10': 0.301, 'micro.R@10': 0.037, 'micro.AP@10': 0.221, 'micro.NDCG@10': 0.322, 'macro.P@10': 0.406, 'macro.R@10': 0.029, 'macro.AP@10': 0.31, 'macro.NDCG@10': 0.424}
+2026-11-26 03:16:00,750 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:16:02,864 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:16:04,858 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:16:11,381 INFO qbc.e2: E2 rfmid resnet50_random share val: {'micro.P@10': 0.275, 'micro.R@10': 0.01, 'micro.AP@10': 0.181, 'micro.NDCG@10': 0.285, 'macro.P@10': 0.334, 'macro.R@10': 0.01, 'macro.AP@10': 0.228, 'macro.NDCG@10': 0.349}
+2026-11-26 03:16:11,381 INFO qbc.e2: E2 rfmid resnet50_random share test: {'micro.P@10': 0.292, 'micro.R@10': 0.01, 'micro.AP@10': 0.199, 'micro.NDCG@10': 0.303, 'macro.P@10': 0.39, 'macro.R@10': 0.011, 'macro.AP@10': 0.283, 'macro.NDCG@10': 0.405}
+2026-11-26 03:16:11,381 INFO qbc.e2: E2 rfmid resnet50_random share train: {'micro.P@10': 0.291, 'micro.R@10': 0.011, 'micro.AP@10': 0.189, 'micro.NDCG@10': 0.301, 'macro.P@10': 0.336, 'macro.R@10': 0.011, 'macro.AP@10': 0.225, 'macro.NDCG@10': 0.349}
+2026-11-26 03:16:25,585 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:16:27,691 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:16:29,700 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:16:36,368 INFO qbc.e2: E2 rfmid resnet50_random jaccard0.5 val: {'micro.P@10': 0.228, 'micro.R@10': 0.011, 'micro.AP@10': 0.144, 'micro.NDCG@10': 0.237, 'macro.P@10': 0.305, 'macro.R@10': 0.011, 'macro.AP@10': 0.205, 'macro.NDCG@10': 0.318}
+2026-11-26 03:16:36,368 INFO qbc.e2: E2 rfmid resnet50_random jaccard0.5 test: {'micro.P@10': 0.262, 'micro.R@10': 0.011, 'micro.AP@10': 0.177, 'micro.NDCG@10': 0.272, 'macro.P@10': 0.372, 'macro.R@10': 0.012, 'macro.AP@10': 0.269, 'macro.NDCG@10': 0.386}
+2026-11-26 03:16:36,369 INFO qbc.e2: E2 rfmid resnet50_random jaccard0.5 train: {'micro.P@10': 0.246, 'micro.R@10': 0.012, 'micro.AP@10': 0.155, 'micro.NDCG@10': 0.257, 'macro.P@10': 0.308, 'macro.R@10': 0.011, 'macro.AP@10': 0.203, 'macro.NDCG@10': 0.321}
+2026-11-26 03:16:50,576 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:16:52,642 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:16:54,680 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:17:01,252 INFO qbc.e2: E2 rfmid resnet50_random exact val: {'micro.P@10': 0.174, 'micro.R@10': 0.012, 'micro.AP@10': 0.109, 'micro.NDCG@10': 0.182, 'macro.P@10': 0.268, 'macro.R@10': 0.011, 'macro.AP@10': 0.181, 'macro.NDCG@10': 0.281}
+2026-11-26 03:17:01,252 INFO qbc.e2: E2 rfmid resnet50_random exact test: {'micro.P@10': 0.212, 'micro.R@10': 0.012, 'micro.AP@10': 0.144, 'micro.NDCG@10': 0.22, 'macro.P@10': 0.337, 'macro.R@10': 0.013, 'macro.AP@10': 0.246, 'macro.NDCG@10': 0.349}
+2026-11-26 03:17:01,252 INFO qbc.e2: E2 rfmid resnet50_random exact train: {'micro.P@10': 0.184, 'micro.R@10': 0.016, 'micro.AP@10': 0.113, 'micro.NDCG@10': 0.193, 'macro.P@10': 0.266, 'macro.R@10': 0.014, 'macro.AP@10': 0.176, 'macro.NDCG@10': 0.279}
+2026-11-26 03:17:15,442 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:17:17,539 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:17:19,548 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:17:26,187 INFO qbc.e2: E2 rfmid dinov2_vitb14 share val: {'micro.P@10': 0.446, 'micro.R@10': 0.021, 'micro.AP@10': 0.348, 'micro.NDCG@10': 0.458, 'macro.P@10': 0.512, 'macro.R@10': 0.019, 'macro.AP@10': 0.403, 'macro.NDCG@10': 0.521}
+2026-11-26 03:17:26,187 INFO qbc.e2: E2 rfmid dinov2_vitb14 share test: {'micro.P@10': 0.47, 'micro.R@10': 0.022, 'micro.AP@10': 0.374, 'micro.NDCG@10': 0.481, 'macro.P@10': 0.572, 'macro.R@10': 0.021, 'macro.AP@10': 0.476, 'macro.NDCG@10': 0.582}
+2026-11-26 03:17:26,188 INFO qbc.e2: E2 rfmid dinov2_vitb14 share train: {'micro.P@10': 0.449, 'micro.R@10': 0.022, 'micro.AP@10': 0.347, 'micro.NDCG@10': 0.465, 'macro.P@10': 0.51, 'macro.R@10': 0.019, 'macro.AP@10': 0.398, 'macro.NDCG@10': 0.524}
+2026-11-26 03:17:40,710 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:17:42,828 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:17:44,764 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:17:51,403 INFO qbc.e2: E2 rfmid dinov2_vitb14 jaccard0.5 val: {'micro.P@10': 0.383, 'micro.R@10': 0.023, 'micro.AP@10': 0.284, 'micro.NDCG@10': 0.394, 'macro.P@10': 0.472, 'macro.R@10': 0.02, 'macro.AP@10': 0.363, 'macro.NDCG@10': 0.48}
+2026-11-26 03:17:51,403 INFO qbc.e2: E2 rfmid dinov2_vitb14 jaccard0.5 test: {'micro.P@10': 0.416, 'micro.R@10': 0.024, 'micro.AP@10': 0.325, 'micro.NDCG@10': 0.428, 'macro.P@10': 0.538, 'macro.R@10': 0.022, 'macro.AP@10': 0.445, 'macro.NDCG@10': 0.549}
+2026-11-26 03:17:51,404 INFO qbc.e2: E2 rfmid dinov2_vitb14 jaccard0.5 train: {'micro.P@10': 0.393, 'micro.R@10': 0.025, 'micro.AP@10': 0.297, 'micro.NDCG@10': 0.412, 'macro.P@10': 0.475, 'macro.R@10': 0.021, 'macro.AP@10': 0.367, 'macro.NDCG@10': 0.49}
+2026-11-26 03:18:05,550 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:18:07,487 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:18:09,506 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:18:16,034 INFO qbc.e2: E2 rfmid dinov2_vitb14 exact val: {'micro.P@10': 0.298, 'micro.R@10': 0.032, 'micro.AP@10': 0.221, 'micro.NDCG@10': 0.309, 'macro.P@10': 0.415, 'macro.R@10': 0.026, 'macro.AP@10': 0.32, 'macro.NDCG@10': 0.424}
+2026-11-26 03:18:16,034 INFO qbc.e2: E2 rfmid dinov2_vitb14 exact test: {'micro.P@10': 0.326, 'micro.R@10': 0.03, 'micro.AP@10': 0.255, 'micro.NDCG@10': 0.342, 'macro.P@10': 0.478, 'macro.R@10': 0.026, 'macro.AP@10': 0.398, 'macro.NDCG@10': 0.491}
+2026-11-26 03:18:16,034 INFO qbc.e2: E2 rfmid dinov2_vitb14 exact train: {'micro.P@10': 0.312, 'micro.R@10': 0.041, 'micro.AP@10': 0.233, 'micro.NDCG@10': 0.334, 'macro.P@10': 0.421, 'macro.R@10': 0.032, 'macro.AP@10': 0.324, 'macro.NDCG@10': 0.439}
+2026-11-26 03:18:30,499 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:18:32,466 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:18:34,596 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:18:41,221 INFO qbc.e2: E2 rfmid clip_vitb16 share val: {'micro.P@10': 0.416, 'micro.R@10': 0.019, 'micro.AP@10': 0.307, 'micro.NDCG@10': 0.428, 'macro.P@10': 0.49, 'macro.R@10': 0.018, 'macro.AP@10': 0.373, 'macro.NDCG@10': 0.498}
+2026-11-26 03:18:41,221 INFO qbc.e2: E2 rfmid clip_vitb16 share test: {'micro.P@10': 0.445, 'micro.R@10': 0.02, 'micro.AP@10': 0.347, 'micro.NDCG@10': 0.457, 'macro.P@10': 0.554, 'macro.R@10': 0.019, 'macro.AP@10': 0.455, 'macro.NDCG@10': 0.564}
+2026-11-26 03:18:41,221 INFO qbc.e2: E2 rfmid clip_vitb16 share train: {'micro.P@10': 0.449, 'micro.R@10': 0.021, 'micro.AP@10': 0.343, 'micro.NDCG@10': 0.464, 'macro.P@10': 0.505, 'macro.R@10': 0.018, 'macro.AP@10': 0.39, 'macro.NDCG@10': 0.519}
+2026-11-26 03:18:55,792 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:18:57,902 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:18:59,945 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:19:06,567 INFO qbc.e2: E2 rfmid clip_vitb16 jaccard0.5 val: {'micro.P@10': 0.353, 'micro.R@10': 0.02, 'micro.AP@10': 0.253, 'micro.NDCG@10': 0.366, 'macro.P@10': 0.45, 'macro.R@10': 0.019, 'macro.AP@10': 0.338, 'macro.NDCG@10': 0.459}
+2026-11-26 03:19:06,568 INFO qbc.e2: E2 rfmid clip_vitb16 jaccard0.5 test: {'micro.P@10': 0.396, 'micro.R@10': 0.021, 'micro.AP@10': 0.306, 'micro.NDCG@10': 0.408, 'macro.P@10': 0.523, 'macro.R@10': 0.02, 'macro.AP@10': 0.429, 'macro.NDCG@10': 0.533}
+2026-11-26 03:19:06,568 INFO qbc.e2: E2 rfmid clip_vitb16 jaccard0.5 train: {'micro.P@10': 0.387, 'micro.R@10': 0.023, 'micro.AP@10': 0.286, 'micro.NDCG@10': 0.404, 'macro.P@10': 0.466, 'macro.R@10': 0.02, 'macro.AP@10': 0.354, 'macro.NDCG@10': 0.481}
+2026-11-26 03:19:21,030 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:19:23,076 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:19:25,117 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:19:31,659 INFO qbc.e2: E2 rfmid clip_vitb16 exact val: {'micro.P@10': 0.28, 'micro.R@10': 0.032, 'micro.AP@10': 0.204, 'micro.NDCG@10': 0.295, 'macro.P@10': 0.4, 'macro.R@10': 0.026, 'macro.AP@10': 0.304, 'macro.NDCG@10': 0.411}
+2026-11-26 03:19:31,660 INFO qbc.e2: E2 rfmid clip_vitb16 exact test: {'micro.P@10': 0.319, 'micro.R@10': 0.028, 'micro.AP@10': 0.247, 'micro.NDCG@10': 0.333, 'macro.P@10': 0.471, 'macro.R@10': 0.025, 'macro.AP@10': 0.389, 'macro.NDCG@10': 0.482}
+2026-11-26 03:19:31,660 INFO qbc.e2: E2 rfmid clip_vitb16 exact train: {'micro.P@10': 0.305, 'micro.R@10': 0.037, 'micro.AP@10': 0.224, 'micro.NDCG@10': 0.325, 'macro.P@10': 0.411, 'macro.R@10': 0.029, 'macro.AP@10': 0.313, 'macro.NDCG@10': 0.429}
+2026-11-26 03:19:46,114 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:19:48,169 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:19:50,196 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:19:56,729 INFO qbc.e2: E2 rfmid biomedclip share val: {'micro.P@10': 0.465, 'micro.R@10': 0.021, 'micro.AP@10': 0.37, 'micro.NDCG@10': 0.475, 'macro.P@10': 0.524, 'macro.R@10': 0.019, 'macro.AP@10': 0.417, 'macro.NDCG@10': 0.534}
+2026-11-26 03:19:56,730 INFO qbc.e2: E2 rfmid biomedclip share test: {'micro.P@10': 0.494, 'micro.R@10': 0.022, 'micro.AP@10': 0.407, 'micro.NDCG@10': 0.504, 'macro.P@10': 0.589, 'macro.R@10': 0.021, 'macro.AP@10': 0.501, 'macro.NDCG@10': 0.599}
+2026-11-26 03:19:56,730 INFO qbc.e2: E2 rfmid biomedclip share train: {'micro.P@10': 0.488, 'micro.R@10': 0.023, 'micro.AP@10': 0.388, 'micro.NDCG@10': 0.502, 'macro.P@10': 0.534, 'macro.R@10': 0.02, 'macro.AP@10': 0.424, 'macro.NDCG@10': 0.548}
+2026-11-26 03:20:11,206 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:20:13,172 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.2s
+2026-11-26 03:20:15,148 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.3s
+2026-11-26 03:20:21,693 INFO qbc.e2: E2 rfmid biomedclip jaccard0.5 val: {'micro.P@10': 0.403, 'micro.R@10': 0.024, 'micro.AP@10': 0.306, 'micro.NDCG@10': 0.412, 'macro.P@10': 0.484, 'macro.R@10': 0.021, 'macro.AP@10': 0.376, 'macro.NDCG@10': 0.494}
+2026-11-26 03:20:21,693 INFO qbc.e2: E2 rfmid biomedclip jaccard0.5 test: {'micro.P@10': 0.444, 'micro.R@10': 0.023, 'micro.AP@10': 0.36, 'micro.NDCG@10': 0.455, 'macro.P@10': 0.557, 'macro.R@10': 0.022, 'macro.AP@10': 0.471, 'macro.NDCG@10': 0.568}
+2026-11-26 03:20:21,693 INFO qbc.e2: E2 rfmid biomedclip jaccard0.5 train: {'micro.P@10': 0.423, 'micro.R@10': 0.027, 'micro.AP@10': 0.323, 'micro.NDCG@10': 0.438, 'macro.P@10': 0.493, 'macro.R@10': 0.022, 'macro.AP@10': 0.383, 'macro.NDCG@10': 0.507}
+2026-11-26 03:20:36,154 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:20:38,279 INFO qbc.eval: eval chunk 0 (256/640 queries) 0.3s
+2026-11-26 03:20:40,378 INFO qbc.eval: eval chunk 0 (256/1920 queries) 0.2s
+2026-11-26 03:20:46,768 INFO qbc.e2: E2 rfmid biomedclip exact val: {'micro.P@10': 0.308, 'micro.R@10': 0.029, 'micro.AP@10': 0.227, 'micro.NDCG@10': 0.318, 'macro.P@10': 0.421, 'macro.R@10': 0.024, 'macro.AP@10': 0.324, 'macro.NDCG@10': 0.431}
+2026-11-26 03:20:46,768 INFO qbc.e2: E2 rfmid biomedclip exact test: {'micro.P@10': 0.341, 'micro.R@10': 0.03, 'micro.AP@10': 0.273, 'micro.NDCG@10': 0.355, 'macro.P@10': 0.489, 'macro.R@10': 0.026, 'macro.AP@10': 0.413, 'macro.NDCG@10': 0.501}
+2026-11-26 03:20:46,768 INFO qbc.e2: E2 rfmid biomedclip exact train: {'micro.P@10': 0.331, 'micro.R@10': 0.041, 'micro.AP@10': 0.247, 'micro.NDCG@10': 0.35, 'macro.P@10': 0.432, 'macro.R@10': 0.032, 'macro.AP@10': 0.333, 'macro.NDCG@10': 0.449}
+2026-11-26 03:21:01,897 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.4s
+2026-11-26 03:21:08,693 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:21:21,114 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:21:39,587 INFO qbc.e2: E2 vindr_cxr resnet50_in share val: {'micro.P@10': 0.73, 'micro.R@10': 0.002, 'micro.AP@10': 0.661, 'micro.NDCG@10': 0.737, 'macro.P@10': 0.613, 'macro.R@10': 0.002, 'macro.AP@10': 0.533, 'macro.NDCG@10': 0.62}
+2026-11-26 03:21:39,587 INFO qbc.e2: E2 vindr_cxr resnet50_in share test: {'micro.P@10': 0.726, 'micro.R@10': 0.001, 'micro.AP@10': 0.654, 'micro.NDCG@10': 0.732, 'macro.P@10': 0.616, 'macro.R@10': 0.002, 'macro.AP@10': 0.534, 'macro.NDCG@10': 0.624}
+2026-11-26 03:21:39,588 INFO qbc.e2: E2 vindr_cxr resnet50_in share train: {'micro.P@10': 0.73, 'micro.R@10': 0.001, 'micro.AP@10': 0.657, 'micro.NDCG@10': 0.735, 'macro.P@10': 0.613, 'macro.R@10': 0.002, 'macro.AP@10': 0.529, 'macro.NDCG@10': 0.619}
+2026-11-26 03:22:45,791 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:22:52,769 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:23:06,196 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:23:24,864 INFO qbc.e2: E2 vindr_cxr resnet50_in jaccard0.5 val: {'micro.P@10': 0.69, 'micro.R@10': 0.002, 'micro.AP@10': 0.63, 'micro.NDCG@10': 0.696, 'macro.P@10': 0.542, 'macro.R@10': 0.002, 'macro.AP@10': 0.478, 'macro.NDCG@10': 0.549}
+2026-11-26 03:23:24,864 INFO qbc.e2: E2 vindr_cxr resnet50_in jaccard0.5 test: {'micro.P@10': 0.683, 'micro.R@10': 0.002, 'micro.AP@10': 0.62, 'micro.NDCG@10': 0.688, 'macro.P@10': 0.543, 'macro.R@10': 0.002, 'macro.AP@10': 0.476, 'macro.NDCG@10': 0.549}
+2026-11-26 03:23:24,864 INFO qbc.e2: E2 vindr_cxr resnet50_in jaccard0.5 train: {'micro.P@10': 0.692, 'micro.R@10': 0.002, 'micro.AP@10': 0.626, 'micro.NDCG@10': 0.696, 'macro.P@10': 0.546, 'macro.R@10': 0.002, 'macro.AP@10': 0.475, 'macro.NDCG@10': 0.55}
+2026-11-26 03:24:30,274 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.4s
+2026-11-26 03:24:36,843 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:24:49,633 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:25:08,066 INFO qbc.e2: E2 vindr_cxr resnet50_in exact val: {'micro.P@10': 0.666, 'micro.R@10': 0.002, 'micro.AP@10': 0.616, 'micro.NDCG@10': 0.671, 'macro.P@10': 0.483, 'macro.R@10': 0.003, 'macro.AP@10': 0.437, 'macro.NDCG@10': 0.488}
+2026-11-26 03:25:08,067 INFO qbc.e2: E2 vindr_cxr resnet50_in exact test: {'micro.P@10': 0.658, 'micro.R@10': 0.002, 'micro.AP@10': 0.606, 'micro.NDCG@10': 0.662, 'macro.P@10': 0.483, 'macro.R@10': 0.002, 'macro.AP@10': 0.435, 'macro.NDCG@10': 0.487}
+2026-11-26 03:25:08,067 INFO qbc.e2: E2 vindr_cxr resnet50_in exact train: {'micro.P@10': 0.667, 'micro.R@10': 0.002, 'micro.AP@10': 0.613, 'micro.NDCG@10': 0.67, 'macro.P@10': 0.483, 'macro.R@10': 0.003, 'macro.AP@10': 0.434, 'macro.NDCG@10': 0.486}
+2026-11-26 03:26:14,359 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:26:20,523 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:26:32,385 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:26:51,386 INFO qbc.e2: E2 vindr_cxr resnet50_random share val: {'micro.P@10': 0.721, 'micro.R@10': 0.001, 'micro.AP@10': 0.653, 'micro.NDCG@10': 0.728, 'macro.P@10': 0.6, 'macro.R@10': 0.002, 'macro.AP@10': 0.521, 'macro.NDCG@10': 0.609}
+2026-11-26 03:26:51,386 INFO qbc.e2: E2 vindr_cxr resnet50_random share test: {'micro.P@10': 0.717, 'micro.R@10': 0.001, 'micro.AP@10': 0.646, 'micro.NDCG@10': 0.722, 'macro.P@10': 0.602, 'macro.R@10': 0.002, 'macro.AP@10': 0.522, 'macro.NDCG@10': 0.609}
+2026-11-26 03:26:51,386 INFO qbc.e2: E2 vindr_cxr resnet50_random share train: {'micro.P@10': 0.72, 'micro.R@10': 0.001, 'micro.AP@10': 0.651, 'micro.NDCG@10': 0.726, 'macro.P@10': 0.6, 'macro.R@10': 0.002, 'macro.AP@10': 0.52, 'macro.NDCG@10': 0.607}
+2026-11-26 03:27:56,991 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:28:03,403 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:28:15,063 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.4s
+2026-11-26 03:28:33,782 INFO qbc.e2: E2 vindr_cxr resnet50_random jaccard0.5 val: {'micro.P@10': 0.682, 'micro.R@10': 0.002, 'micro.AP@10': 0.624, 'micro.NDCG@10': 0.688, 'macro.P@10': 0.532, 'macro.R@10': 0.002, 'macro.AP@10': 0.469, 'macro.NDCG@10': 0.538}
+2026-11-26 03:28:33,782 INFO qbc.e2: E2 vindr_cxr resnet50_random jaccard0.5 test: {'micro.P@10': 0.676, 'micro.R@10': 0.002, 'micro.AP@10': 0.615, 'micro.NDCG@10': 0.681, 'macro.P@10': 0.534, 'macro.R@10': 0.002, 'macro.AP@10': 0.47, 'macro.NDCG@10': 0.539}
+2026-11-26 03:28:33,783 INFO qbc.e2: E2 vindr_cxr resnet50_random jaccard0.5 train: {'micro.P@10': 0.684, 'micro.R@10': 0.002, 'micro.AP@10': 0.623, 'micro.NDCG@10': 0.688, 'macro.P@10': 0.535, 'macro.R@10': 0.002, 'macro.AP@10': 0.47, 'macro.NDCG@10': 0.541}
+2026-11-26 03:29:38,952 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:29:45,368 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:29:57,044 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:30:15,582 INFO qbc.e2: E2 vindr_cxr resnet50_random exact val: {'micro.P@10': 0.661, 'micro.R@10': 0.002, 'micro.AP@10': 0.613, 'micro.NDCG@10': 0.665, 'macro.P@10': 0.477, 'macro.R@10': 0.002, 'macro.AP@10': 0.433, 'macro.NDCG@10': 0.481}
+2026-11-26 03:30:15,582 INFO qbc.e2: E2 vindr_cxr resnet50_random exact test: {'micro.P@10': 0.653, 'micro.R@10': 0.002, 'micro.AP@10': 0.603, 'micro.NDCG@10': 0.657, 'macro.P@10': 0.477, 'macro.R@10': 0.002, 'macro.AP@10': 0.431, 'macro.NDCG@10': 0.481}
+2026-11-26 03:30:15,583 INFO qbc.e2: E2 vindr_cxr resnet50_random exact train: {'micro.P@10': 0.661, 'micro.R@10': 0.002, 'micro.AP@10': 0.611, 'micro.NDCG@10': 0.665, 'macro.P@10': 0.478, 'macro.R@10': 0.002, 'macro.AP@10': 0.431, 'macro.NDCG@10': 0.481}
+2026-11-26 03:31:21,192 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:31:27,437 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:31:39,258 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:31:57,800 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 share val: {'micro.P@10': 0.737, 'micro.R@10': 0.002, 'micro.AP@10': 0.675, 'micro.NDCG@10': 0.743, 'macro.P@10': 0.607, 'macro.R@10': 0.002, 'macro.AP@10': 0.532, 'macro.NDCG@10': 0.614}
+2026-11-26 03:31:57,800 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 share test: {'micro.P@10': 0.734, 'micro.R@10': 0.001, 'micro.AP@10': 0.673, 'micro.NDCG@10': 0.74, 'macro.P@10': 0.609, 'macro.R@10': 0.002, 'macro.AP@10': 0.536, 'macro.NDCG@10': 0.617}
+2026-11-26 03:31:57,801 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 share train: {'micro.P@10': 0.744, 'micro.R@10': 0.001, 'micro.AP@10': 0.682, 'micro.NDCG@10': 0.749, 'macro.P@10': 0.615, 'macro.R@10': 0.002, 'macro.AP@10': 0.539, 'macro.NDCG@10': 0.622}
+2026-11-26 03:33:03,087 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:33:09,512 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:33:21,127 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:33:39,500 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 jaccard0.5 val: {'micro.P@10': 0.702, 'micro.R@10': 0.002, 'micro.AP@10': 0.65, 'micro.NDCG@10': 0.707, 'macro.P@10': 0.546, 'macro.R@10': 0.002, 'macro.AP@10': 0.487, 'macro.NDCG@10': 0.552}
+2026-11-26 03:33:39,500 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 jaccard0.5 test: {'micro.P@10': 0.695, 'micro.R@10': 0.002, 'micro.AP@10': 0.643, 'micro.NDCG@10': 0.7, 'macro.P@10': 0.543, 'macro.R@10': 0.002, 'macro.AP@10': 0.486, 'macro.NDCG@10': 0.549}
+2026-11-26 03:33:39,500 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 jaccard0.5 train: {'micro.P@10': 0.708, 'micro.R@10': 0.002, 'micro.AP@10': 0.654, 'micro.NDCG@10': 0.712, 'macro.P@10': 0.553, 'macro.R@10': 0.002, 'macro.AP@10': 0.491, 'macro.NDCG@10': 0.558}
+2026-11-26 03:34:44,391 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.4s
+2026-11-26 03:34:50,634 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:35:02,281 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:35:20,742 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 exact val: {'micro.P@10': 0.682, 'micro.R@10': 0.002, 'micro.AP@10': 0.64, 'micro.NDCG@10': 0.685, 'macro.P@10': 0.491, 'macro.R@10': 0.002, 'macro.AP@10': 0.452, 'macro.NDCG@10': 0.495}
+2026-11-26 03:35:20,742 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 exact test: {'micro.P@10': 0.675, 'micro.R@10': 0.002, 'micro.AP@10': 0.634, 'micro.NDCG@10': 0.679, 'macro.P@10': 0.49, 'macro.R@10': 0.002, 'macro.AP@10': 0.451, 'macro.NDCG@10': 0.494}
+2026-11-26 03:35:20,742 INFO qbc.e2: E2 vindr_cxr dinov2_vitb14 exact train: {'micro.P@10': 0.687, 'micro.R@10': 0.002, 'micro.AP@10': 0.645, 'micro.NDCG@10': 0.69, 'macro.P@10': 0.496, 'macro.R@10': 0.003, 'macro.AP@10': 0.455, 'macro.NDCG@10': 0.5}
+2026-11-26 03:36:25,972 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:36:32,250 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:36:43,996 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:37:02,534 INFO qbc.e2: E2 vindr_cxr clip_vitb16 share val: {'micro.P@10': 0.752, 'micro.R@10': 0.002, 'micro.AP@10': 0.691, 'micro.NDCG@10': 0.757, 'macro.P@10': 0.637, 'macro.R@10': 0.002, 'macro.AP@10': 0.559, 'macro.NDCG@10': 0.644}
+2026-11-26 03:37:02,534 INFO qbc.e2: E2 vindr_cxr clip_vitb16 share test: {'micro.P@10': 0.754, 'micro.R@10': 0.002, 'micro.AP@10': 0.692, 'micro.NDCG@10': 0.758, 'macro.P@10': 0.645, 'macro.R@10': 0.002, 'macro.AP@10': 0.566, 'macro.NDCG@10': 0.65}
+2026-11-26 03:37:02,534 INFO qbc.e2: E2 vindr_cxr clip_vitb16 share train: {'micro.P@10': 0.757, 'micro.R@10': 0.002, 'micro.AP@10': 0.697, 'micro.NDCG@10': 0.762, 'macro.P@10': 0.641, 'macro.R@10': 0.002, 'macro.AP@10': 0.565, 'macro.NDCG@10': 0.648}
+2026-11-26 03:38:07,833 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:38:14,059 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:38:25,864 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:38:44,385 INFO qbc.e2: E2 vindr_cxr clip_vitb16 jaccard0.5 val: {'micro.P@10': 0.708, 'micro.R@10': 0.002, 'micro.AP@10': 0.656, 'micro.NDCG@10': 0.712, 'macro.P@10': 0.56, 'macro.R@10': 0.002, 'macro.AP@10': 0.497, 'macro.NDCG@10': 0.565}
+2026-11-26 03:38:44,385 INFO qbc.e2: E2 vindr_cxr clip_vitb16 jaccard0.5 test: {'micro.P@10': 0.706, 'micro.R@10': 0.002, 'micro.AP@10': 0.652, 'micro.NDCG@10': 0.709, 'macro.P@10': 0.563, 'macro.R@10': 0.002, 'macro.AP@10': 0.5, 'macro.NDCG@10': 0.567}
+2026-11-26 03:38:44,385 INFO qbc.e2: E2 vindr_cxr clip_vitb16 jaccard0.5 train: {'micro.P@10': 0.712, 'micro.R@10': 0.002, 'micro.AP@10': 0.66, 'micro.NDCG@10': 0.716, 'macro.P@10': 0.562, 'macro.R@10': 0.002, 'macro.AP@10': 0.5, 'macro.NDCG@10': 0.567}
+2026-11-26 03:39:49,425 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:39:55,722 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:40:07,489 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:40:26,132 INFO qbc.e2: E2 vindr_cxr clip_vitb16 exact val: {'micro.P@10': 0.68, 'micro.R@10': 0.002, 'micro.AP@10': 0.641, 'micro.NDCG@10': 0.683, 'macro.P@10': 0.492, 'macro.R@10': 0.002, 'macro.AP@10': 0.453, 'macro.NDCG@10': 0.496}
+2026-11-26 03:40:26,132 INFO qbc.e2: E2 vindr_cxr clip_vitb16 exact test: {'micro.P@10': 0.678, 'micro.R@10': 0.002, 'micro.AP@10': 0.638, 'micro.NDCG@10': 0.681, 'macro.P@10': 0.498, 'macro.R@10': 0.003, 'macro.AP@10': 0.457, 'macro.NDCG@10': 0.501}
+2026-11-26 03:40:26,132 INFO qbc.e2: E2 vindr_cxr clip_vitb16 exact train: {'micro.P@10': 0.687, 'micro.R@10': 0.002, 'micro.AP@10': 0.647, 'micro.NDCG@10': 0.689, 'macro.P@10': 0.498, 'macro.R@10': 0.003, 'macro.AP@10': 0.457, 'macro.NDCG@10': 0.501}
+2026-11-26 03:41:31,491 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:41:37,782 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:41:49,560 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:42:08,242 INFO qbc.e2: E2 vindr_cxr biomedclip share val: {'micro.P@10': 0.781, 'micro.R@10': 0.002, 'micro.AP@10': 0.724, 'micro.NDCG@10': 0.788, 'macro.P@10': 0.682, 'macro.R@10': 0.003, 'macro.AP@10': 0.613, 'macro.NDCG@10': 0.692}
+2026-11-26 03:42:08,242 INFO qbc.e2: E2 vindr_cxr biomedclip share test: {'micro.P@10': 0.783, 'micro.R@10': 0.002, 'micro.AP@10': 0.724, 'micro.NDCG@10': 0.788, 'macro.P@10': 0.688, 'macro.R@10': 0.002, 'macro.AP@10': 0.618, 'macro.NDCG@10': 0.696}
+2026-11-26 03:42:08,242 INFO qbc.e2: E2 vindr_cxr biomedclip share train: {'micro.P@10': 0.785, 'micro.R@10': 0.002, 'micro.AP@10': 0.728, 'micro.NDCG@10': 0.791, 'macro.P@10': 0.687, 'macro.R@10': 0.002, 'macro.AP@10': 0.618, 'macro.NDCG@10': 0.695}
+2026-11-26 03:43:14,211 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:43:20,485 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:43:32,264 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:43:50,794 INFO qbc.e2: E2 vindr_cxr biomedclip jaccard0.5 val: {'micro.P@10': 0.729, 'micro.R@10': 0.003, 'micro.AP@10': 0.675, 'micro.NDCG@10': 0.734, 'macro.P@10': 0.591, 'macro.R@10': 0.004, 'macro.AP@10': 0.528, 'macro.NDCG@10': 0.598}
+2026-11-26 03:43:50,794 INFO qbc.e2: E2 vindr_cxr biomedclip jaccard0.5 test: {'micro.P@10': 0.729, 'micro.R@10': 0.003, 'micro.AP@10': 0.673, 'micro.NDCG@10': 0.733, 'macro.P@10': 0.598, 'macro.R@10': 0.003, 'macro.AP@10': 0.531, 'macro.NDCG@10': 0.603}
+2026-11-26 03:43:50,795 INFO qbc.e2: E2 vindr_cxr biomedclip jaccard0.5 train: {'micro.P@10': 0.737, 'micro.R@10': 0.003, 'micro.AP@10': 0.682, 'micro.NDCG@10': 0.742, 'macro.P@10': 0.602, 'macro.R@10': 0.004, 'macro.AP@10': 0.536, 'macro.NDCG@10': 0.609}
+2026-11-26 03:44:56,298 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.4s
+2026-11-26 03:45:02,733 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:45:14,380 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:45:32,877 INFO qbc.e2: E2 vindr_cxr biomedclip exact val: {'micro.P@10': 0.694, 'micro.R@10': 0.004, 'micro.AP@10': 0.65, 'micro.NDCG@10': 0.698, 'macro.P@10': 0.513, 'macro.R@10': 0.006, 'macro.AP@10': 0.467, 'macro.NDCG@10': 0.517}
+2026-11-26 03:45:32,878 INFO qbc.e2: E2 vindr_cxr biomedclip exact test: {'micro.P@10': 0.69, 'micro.R@10': 0.003, 'micro.AP@10': 0.647, 'micro.NDCG@10': 0.693, 'macro.P@10': 0.514, 'macro.R@10': 0.005, 'macro.AP@10': 0.47, 'macro.NDCG@10': 0.518}
+2026-11-26 03:45:32,878 INFO qbc.e2: E2 vindr_cxr biomedclip exact train: {'micro.P@10': 0.699, 'micro.R@10': 0.004, 'micro.AP@10': 0.656, 'micro.NDCG@10': 0.703, 'macro.P@10': 0.516, 'macro.R@10': 0.006, 'macro.AP@10': 0.472, 'macro.NDCG@10': 0.522}
+2026-11-26 03:46:38,701 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:46:44,952 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.5s
+2026-11-26 03:46:56,571 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:47:14,919 INFO qbc.e2: E2 vindr_cxr xrv_densenet share val: {'micro.P@10': 0.815, 'micro.R@10': 0.002, 'micro.AP@10': 0.767, 'micro.NDCG@10': 0.819, 'macro.P@10': 0.73, 'macro.R@10': 0.003, 'macro.AP@10': 0.67, 'macro.NDCG@10': 0.736}
+2026-11-26 03:47:14,919 INFO qbc.e2: E2 vindr_cxr xrv_densenet share test: {'micro.P@10': 0.817, 'micro.R@10': 0.002, 'micro.AP@10': 0.767, 'micro.NDCG@10': 0.822, 'macro.P@10': 0.74, 'macro.R@10': 0.003, 'macro.AP@10': 0.677, 'macro.NDCG@10': 0.746}
+2026-11-26 03:47:14,919 INFO qbc.e2: E2 vindr_cxr xrv_densenet share train: {'micro.P@10': 0.824, 'micro.R@10': 0.002, 'micro.AP@10': 0.776, 'micro.NDCG@10': 0.828, 'macro.P@10': 0.739, 'macro.R@10': 0.003, 'macro.AP@10': 0.676, 'macro.NDCG@10': 0.743}
+2026-11-26 03:48:20,577 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.4s
+2026-11-26 03:48:26,695 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:48:38,256 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:48:56,634 INFO qbc.e2: E2 vindr_cxr xrv_densenet jaccard0.5 val: {'micro.P@10': 0.757, 'micro.R@10': 0.003, 'micro.AP@10': 0.708, 'micro.NDCG@10': 0.761, 'macro.P@10': 0.628, 'macro.R@10': 0.004, 'macro.AP@10': 0.568, 'macro.NDCG@10': 0.634}
+2026-11-26 03:48:56,634 INFO qbc.e2: E2 vindr_cxr xrv_densenet jaccard0.5 test: {'micro.P@10': 0.756, 'micro.R@10': 0.003, 'micro.AP@10': 0.705, 'micro.NDCG@10': 0.759, 'macro.P@10': 0.635, 'macro.R@10': 0.004, 'macro.AP@10': 0.572, 'macro.NDCG@10': 0.64}
+2026-11-26 03:48:56,635 INFO qbc.e2: E2 vindr_cxr xrv_densenet jaccard0.5 train: {'micro.P@10': 0.767, 'micro.R@10': 0.003, 'micro.AP@10': 0.72, 'micro.NDCG@10': 0.771, 'macro.P@10': 0.638, 'macro.R@10': 0.004, 'macro.AP@10': 0.578, 'macro.NDCG@10': 0.643}
+2026-11-26 03:50:02,719 INFO qbc.eval: eval chunk 0 (256/1500 queries) 0.5s
+2026-11-26 03:50:09,006 INFO qbc.eval: eval chunk 0 (256/3000 queries) 0.4s
+2026-11-26 03:50:20,762 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:50:39,061 INFO qbc.e2: E2 vindr_cxr xrv_densenet exact val: {'micro.P@10': 0.714, 'micro.R@10': 0.004, 'micro.AP@10': 0.674, 'micro.NDCG@10': 0.715, 'macro.P@10': 0.535, 'macro.R@10': 0.006, 'macro.AP@10': 0.491, 'macro.NDCG@10': 0.537}
+2026-11-26 03:50:39,061 INFO qbc.e2: E2 vindr_cxr xrv_densenet exact test: {'micro.P@10': 0.709, 'micro.R@10': 0.005, 'micro.AP@10': 0.67, 'micro.NDCG@10': 0.713, 'macro.P@10': 0.539, 'macro.R@10': 0.008, 'macro.AP@10': 0.494, 'macro.NDCG@10': 0.544}
+2026-11-26 03:50:39,061 INFO qbc.e2: E2 vindr_cxr xrv_densenet exact train: {'micro.P@10': 0.723, 'micro.R@10': 0.004, 'micro.AP@10': 0.687, 'micro.NDCG@10': 0.726, 'macro.P@10': 0.542, 'macro.R@10': 0.007, 'macro.AP@10': 0.5, 'macro.NDCG@10': 0.547}
+2026-11-26 03:51:45,294 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 03:51:54,661 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 03:52:12,077 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:52:31,414 INFO qbc.e2: E2 chexpert resnet50_in share val: {'micro.P@10': 0.65, 'micro.R@10': 0.001, 'micro.AP@10': 0.551, 'micro.NDCG@10': 0.651, 'macro.P@10': 0.452, 'macro.R@10': 0.001, 'macro.AP@10': 0.354, 'macro.NDCG@10': 0.456}
+2026-11-26 03:52:31,414 INFO qbc.e2: E2 chexpert resnet50_in share test: {'micro.P@10': 0.655, 'micro.R@10': 0.001, 'micro.AP@10': 0.553, 'micro.NDCG@10': 0.657, 'macro.P@10': 0.467, 'macro.R@10': 0.001, 'macro.AP@10': 0.363, 'macro.NDCG@10': 0.469}
+2026-11-26 03:52:31,414 INFO qbc.e2: E2 chexpert resnet50_in share train: {'micro.P@10': 0.64, 'micro.R@10': 0.001, 'micro.AP@10': 0.538, 'micro.NDCG@10': 0.644, 'macro.P@10': 0.46, 'macro.R@10': 0.001, 'macro.AP@10': 0.358, 'macro.NDCG@10': 0.467}
+2026-11-26 03:54:05,971 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 03:54:15,771 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 03:54:34,394 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:54:54,474 INFO qbc.e2: E2 chexpert resnet50_in jaccard0.5 val: {'micro.P@10': 0.259, 'micro.R@10': 0.001, 'micro.AP@10': 0.148, 'micro.NDCG@10': 0.261, 'macro.P@10': 0.235, 'macro.R@10': 0.001, 'macro.AP@10': 0.13, 'macro.NDCG@10': 0.24}
+2026-11-26 03:54:54,474 INFO qbc.e2: E2 chexpert resnet50_in jaccard0.5 test: {'micro.P@10': 0.27, 'micro.R@10': 0.001, 'micro.AP@10': 0.155, 'micro.NDCG@10': 0.273, 'macro.P@10': 0.258, 'macro.R@10': 0.001, 'macro.AP@10': 0.146, 'macro.NDCG@10': 0.261}
+2026-11-26 03:54:54,474 INFO qbc.e2: E2 chexpert resnet50_in jaccard0.5 train: {'micro.P@10': 0.268, 'micro.R@10': 0.001, 'micro.AP@10': 0.155, 'micro.NDCG@10': 0.274, 'macro.P@10': 0.256, 'macro.R@10': 0.001, 'macro.AP@10': 0.148, 'macro.NDCG@10': 0.264}
+2026-11-26 03:56:29,807 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 03:56:39,413 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.4s
+2026-11-26 03:56:58,638 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:57:18,739 INFO qbc.e2: E2 chexpert resnet50_in exact val: {'micro.P@10': 0.049, 'micro.R@10': 0.001, 'micro.AP@10': 0.021, 'micro.NDCG@10': 0.05, 'macro.P@10': 0.119, 'macro.R@10': 0.001, 'macro.AP@10': 0.06, 'macro.NDCG@10': 0.122}
+2026-11-26 03:57:18,740 INFO qbc.e2: E2 chexpert resnet50_in exact test: {'micro.P@10': 0.05, 'micro.R@10': 0.001, 'micro.AP@10': 0.022, 'micro.NDCG@10': 0.051, 'macro.P@10': 0.138, 'macro.R@10': 0.002, 'macro.AP@10': 0.074, 'macro.NDCG@10': 0.14}
+2026-11-26 03:57:18,740 INFO qbc.e2: E2 chexpert resnet50_in exact train: {'micro.P@10': 0.058, 'micro.R@10': 0.003, 'micro.AP@10': 0.028, 'micro.NDCG@10': 0.062, 'macro.P@10': 0.14, 'macro.R@10': 0.003, 'macro.AP@10': 0.078, 'macro.NDCG@10': 0.147}
+2026-11-26 03:58:55,219 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 03:59:03,593 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 03:59:19,725 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 03:59:38,920 INFO qbc.e2: E2 chexpert resnet50_random share val: {'micro.P@10': 0.626, 'micro.R@10': 0.001, 'micro.AP@10': 0.517, 'micro.NDCG@10': 0.628, 'macro.P@10': 0.435, 'macro.R@10': 0.001, 'macro.AP@10': 0.332, 'macro.NDCG@10': 0.438}
+2026-11-26 03:59:38,920 INFO qbc.e2: E2 chexpert resnet50_random share test: {'micro.P@10': 0.638, 'micro.R@10': 0.001, 'micro.AP@10': 0.528, 'micro.NDCG@10': 0.638, 'macro.P@10': 0.439, 'macro.R@10': 0.001, 'macro.AP@10': 0.336, 'macro.NDCG@10': 0.44}
+2026-11-26 03:59:38,920 INFO qbc.e2: E2 chexpert resnet50_random share train: {'micro.P@10': 0.619, 'micro.R@10': 0.001, 'micro.AP@10': 0.505, 'micro.NDCG@10': 0.621, 'macro.P@10': 0.44, 'macro.R@10': 0.001, 'macro.AP@10': 0.331, 'macro.NDCG@10': 0.446}
+2026-11-26 04:01:06,244 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:01:14,640 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:01:30,608 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:01:49,830 INFO qbc.e2: E2 chexpert resnet50_random jaccard0.5 val: {'micro.P@10': 0.235, 'micro.R@10': 0.001, 'micro.AP@10': 0.127, 'micro.NDCG@10': 0.237, 'macro.P@10': 0.218, 'macro.R@10': 0.001, 'macro.AP@10': 0.116, 'macro.NDCG@10': 0.221}
+2026-11-26 04:01:49,830 INFO qbc.e2: E2 chexpert resnet50_random jaccard0.5 test: {'micro.P@10': 0.25, 'micro.R@10': 0.001, 'micro.AP@10': 0.136, 'micro.NDCG@10': 0.251, 'macro.P@10': 0.228, 'macro.R@10': 0.001, 'macro.AP@10': 0.124, 'macro.NDCG@10': 0.23}
+2026-11-26 04:01:49,830 INFO qbc.e2: E2 chexpert resnet50_random jaccard0.5 train: {'micro.P@10': 0.247, 'micro.R@10': 0.001, 'micro.AP@10': 0.136, 'micro.NDCG@10': 0.25, 'macro.P@10': 0.236, 'macro.R@10': 0.001, 'macro.AP@10': 0.128, 'macro.NDCG@10': 0.242}
+2026-11-26 04:03:18,931 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:03:27,352 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:03:43,471 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:04:02,454 INFO qbc.e2: E2 chexpert resnet50_random exact val: {'micro.P@10': 0.044, 'micro.R@10': 0.001, 'micro.AP@10': 0.018, 'micro.NDCG@10': 0.044, 'macro.P@10': 0.111, 'macro.R@10': 0.001, 'macro.AP@10': 0.055, 'macro.NDCG@10': 0.114}
+2026-11-26 04:04:02,454 INFO qbc.e2: E2 chexpert resnet50_random exact test: {'micro.P@10': 0.045, 'micro.R@10': 0.001, 'micro.AP@10': 0.019, 'micro.NDCG@10': 0.046, 'macro.P@10': 0.117, 'macro.R@10': 0.001, 'macro.AP@10': 0.06, 'macro.NDCG@10': 0.118}
+2026-11-26 04:04:02,454 INFO qbc.e2: E2 chexpert resnet50_random exact train: {'micro.P@10': 0.05, 'micro.R@10': 0.002, 'micro.AP@10': 0.022, 'micro.NDCG@10': 0.053, 'macro.P@10': 0.128, 'macro.R@10': 0.002, 'macro.AP@10': 0.066, 'macro.NDCG@10': 0.134}
+2026-11-26 04:05:29,811 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:05:38,031 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:05:53,720 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:06:12,589 INFO qbc.e2: E2 chexpert dinov2_vitb14 share val: {'micro.P@10': 0.635, 'micro.R@10': 0.001, 'micro.AP@10': 0.532, 'micro.NDCG@10': 0.638, 'macro.P@10': 0.462, 'macro.R@10': 0.001, 'macro.AP@10': 0.355, 'macro.NDCG@10': 0.465}
+2026-11-26 04:06:12,589 INFO qbc.e2: E2 chexpert dinov2_vitb14 share test: {'micro.P@10': 0.644, 'micro.R@10': 0.001, 'micro.AP@10': 0.541, 'micro.NDCG@10': 0.647, 'macro.P@10': 0.468, 'macro.R@10': 0.001, 'macro.AP@10': 0.361, 'macro.NDCG@10': 0.472}
+2026-11-26 04:06:12,589 INFO qbc.e2: E2 chexpert dinov2_vitb14 share train: {'micro.P@10': 0.628, 'micro.R@10': 0.001, 'micro.AP@10': 0.523, 'micro.NDCG@10': 0.632, 'macro.P@10': 0.464, 'macro.R@10': 0.001, 'macro.AP@10': 0.352, 'macro.NDCG@10': 0.466}
+2026-11-26 04:07:39,580 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:07:47,933 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:08:03,998 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:08:22,952 INFO qbc.e2: E2 chexpert dinov2_vitb14 jaccard0.5 val: {'micro.P@10': 0.263, 'micro.R@10': 0.001, 'micro.AP@10': 0.148, 'micro.NDCG@10': 0.266, 'macro.P@10': 0.256, 'macro.R@10': 0.001, 'macro.AP@10': 0.142, 'macro.NDCG@10': 0.258}
+2026-11-26 04:08:22,953 INFO qbc.e2: E2 chexpert dinov2_vitb14 jaccard0.5 test: {'micro.P@10': 0.267, 'micro.R@10': 0.001, 'micro.AP@10': 0.151, 'micro.NDCG@10': 0.269, 'macro.P@10': 0.263, 'macro.R@10': 0.002, 'macro.AP@10': 0.149, 'macro.NDCG@10': 0.266}
+2026-11-26 04:08:22,953 INFO qbc.e2: E2 chexpert dinov2_vitb14 jaccard0.5 train: {'micro.P@10': 0.267, 'micro.R@10': 0.001, 'micro.AP@10': 0.155, 'micro.NDCG@10': 0.273, 'macro.P@10': 0.266, 'macro.R@10': 0.002, 'macro.AP@10': 0.151, 'macro.NDCG@10': 0.269}
+2026-11-26 04:09:49,455 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:09:57,868 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:10:13,599 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:10:32,577 INFO qbc.e2: E2 chexpert dinov2_vitb14 exact val: {'micro.P@10': 0.058, 'micro.R@10': 0.001, 'micro.AP@10': 0.025, 'micro.NDCG@10': 0.058, 'macro.P@10': 0.141, 'macro.R@10': 0.002, 'macro.AP@10': 0.073, 'macro.NDCG@10': 0.143}
+2026-11-26 04:10:32,578 INFO qbc.e2: E2 chexpert dinov2_vitb14 exact test: {'micro.P@10': 0.051, 'micro.R@10': 0.001, 'micro.AP@10': 0.023, 'micro.NDCG@10': 0.053, 'macro.P@10': 0.145, 'macro.R@10': 0.002, 'macro.AP@10': 0.079, 'macro.NDCG@10': 0.149}
+2026-11-26 04:10:32,578 INFO qbc.e2: E2 chexpert dinov2_vitb14 exact train: {'micro.P@10': 0.06, 'micro.R@10': 0.003, 'micro.AP@10': 0.029, 'micro.NDCG@10': 0.064, 'macro.P@10': 0.152, 'macro.R@10': 0.003, 'macro.AP@10': 0.081, 'macro.NDCG@10': 0.154}
+2026-11-26 04:12:00,430 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:12:08,675 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:12:24,685 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:12:43,726 INFO qbc.e2: E2 chexpert clip_vitb16 share val: {'micro.P@10': 0.624, 'micro.R@10': 0.001, 'micro.AP@10': 0.518, 'micro.NDCG@10': 0.624, 'macro.P@10': 0.425, 'macro.R@10': 0.001, 'macro.AP@10': 0.324, 'macro.NDCG@10': 0.426}
+2026-11-26 04:12:43,727 INFO qbc.e2: E2 chexpert clip_vitb16 share test: {'micro.P@10': 0.634, 'micro.R@10': 0.001, 'micro.AP@10': 0.525, 'micro.NDCG@10': 0.635, 'macro.P@10': 0.437, 'macro.R@10': 0.001, 'macro.AP@10': 0.332, 'macro.NDCG@10': 0.439}
+2026-11-26 04:12:43,727 INFO qbc.e2: E2 chexpert clip_vitb16 share train: {'micro.P@10': 0.615, 'micro.R@10': 0.001, 'micro.AP@10': 0.503, 'micro.NDCG@10': 0.615, 'macro.P@10': 0.433, 'macro.R@10': 0.001, 'macro.AP@10': 0.325, 'macro.NDCG@10': 0.436}
+2026-11-26 04:14:11,255 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:14:19,530 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:14:35,520 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:14:54,749 INFO qbc.e2: E2 chexpert clip_vitb16 jaccard0.5 val: {'micro.P@10': 0.245, 'micro.R@10': 0.001, 'micro.AP@10': 0.133, 'micro.NDCG@10': 0.246, 'macro.P@10': 0.214, 'macro.R@10': 0.001, 'macro.AP@10': 0.111, 'macro.NDCG@10': 0.216}
+2026-11-26 04:14:54,749 INFO qbc.e2: E2 chexpert clip_vitb16 jaccard0.5 test: {'micro.P@10': 0.251, 'micro.R@10': 0.001, 'micro.AP@10': 0.138, 'micro.NDCG@10': 0.253, 'macro.P@10': 0.229, 'macro.R@10': 0.001, 'macro.AP@10': 0.122, 'macro.NDCG@10': 0.231}
+2026-11-26 04:14:54,749 INFO qbc.e2: E2 chexpert clip_vitb16 jaccard0.5 train: {'micro.P@10': 0.243, 'micro.R@10': 0.001, 'micro.AP@10': 0.132, 'micro.NDCG@10': 0.245, 'macro.P@10': 0.23, 'macro.R@10': 0.001, 'macro.AP@10': 0.121, 'macro.NDCG@10': 0.233}
+2026-11-26 04:16:21,139 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:16:29,188 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:16:45,079 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:17:04,951 INFO qbc.e2: E2 chexpert clip_vitb16 exact val: {'micro.P@10': 0.045, 'micro.R@10': 0.001, 'micro.AP@10': 0.018, 'micro.NDCG@10': 0.045, 'macro.P@10': 0.103, 'macro.R@10': 0.001, 'macro.AP@10': 0.047, 'macro.NDCG@10': 0.105}
+2026-11-26 04:17:04,951 INFO qbc.e2: E2 chexpert clip_vitb16 exact test: {'micro.P@10': 0.044, 'micro.R@10': 0.001, 'micro.AP@10': 0.018, 'micro.NDCG@10': 0.045, 'macro.P@10': 0.116, 'macro.R@10': 0.001, 'macro.AP@10': 0.056, 'macro.NDCG@10': 0.118}
+2026-11-26 04:17:04,951 INFO qbc.e2: E2 chexpert clip_vitb16 exact train: {'micro.P@10': 0.048, 'micro.R@10': 0.002, 'micro.AP@10': 0.021, 'micro.NDCG@10': 0.05, 'macro.P@10': 0.122, 'macro.R@10': 0.002, 'macro.AP@10': 0.06, 'macro.NDCG@10': 0.126}
+2026-11-26 04:18:35,146 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:18:43,606 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:19:01,079 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:19:21,174 INFO qbc.e2: E2 chexpert biomedclip share val: {'micro.P@10': 0.68, 'micro.R@10': 0.001, 'micro.AP@10': 0.59, 'micro.NDCG@10': 0.681, 'macro.P@10': 0.491, 'macro.R@10': 0.001, 'macro.AP@10': 0.389, 'macro.NDCG@10': 0.49}
+2026-11-26 04:19:21,174 INFO qbc.e2: E2 chexpert biomedclip share test: {'micro.P@10': 0.687, 'micro.R@10': 0.001, 'micro.AP@10': 0.596, 'micro.NDCG@10': 0.687, 'macro.P@10': 0.502, 'macro.R@10': 0.002, 'macro.AP@10': 0.399, 'macro.NDCG@10': 0.502}
+2026-11-26 04:19:21,175 INFO qbc.e2: E2 chexpert biomedclip share train: {'micro.P@10': 0.674, 'micro.R@10': 0.001, 'micro.AP@10': 0.582, 'micro.NDCG@10': 0.678, 'macro.P@10': 0.501, 'macro.R@10': 0.002, 'macro.AP@10': 0.396, 'macro.NDCG@10': 0.504}
+2026-11-26 04:20:54,893 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:21:03,158 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:21:19,707 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:21:39,364 INFO qbc.e2: E2 chexpert biomedclip jaccard0.5 val: {'micro.P@10': 0.298, 'micro.R@10': 0.001, 'micro.AP@10': 0.177, 'micro.NDCG@10': 0.3, 'macro.P@10': 0.279, 'macro.R@10': 0.002, 'macro.AP@10': 0.16, 'macro.NDCG@10': 0.278}
+2026-11-26 04:21:39,364 INFO qbc.e2: E2 chexpert biomedclip jaccard0.5 test: {'micro.P@10': 0.313, 'micro.R@10': 0.001, 'micro.AP@10': 0.191, 'micro.NDCG@10': 0.314, 'macro.P@10': 0.299, 'macro.R@10': 0.002, 'macro.AP@10': 0.179, 'macro.NDCG@10': 0.299}
+2026-11-26 04:21:39,365 INFO qbc.e2: E2 chexpert biomedclip jaccard0.5 train: {'micro.P@10': 0.305, 'micro.R@10': 0.001, 'micro.AP@10': 0.187, 'micro.NDCG@10': 0.31, 'macro.P@10': 0.299, 'macro.R@10': 0.002, 'macro.AP@10': 0.18, 'macro.NDCG@10': 0.302}
+2026-11-26 04:23:12,556 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:23:21,198 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:23:38,700 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:23:58,860 INFO qbc.e2: E2 chexpert biomedclip exact val: {'micro.P@10': 0.062, 'micro.R@10': 0.002, 'micro.AP@10': 0.028, 'micro.NDCG@10': 0.062, 'macro.P@10': 0.147, 'macro.R@10': 0.002, 'macro.AP@10': 0.077, 'macro.NDCG@10': 0.146}
+2026-11-26 04:23:58,860 INFO qbc.e2: E2 chexpert biomedclip exact test: {'micro.P@10': 0.062, 'micro.R@10': 0.002, 'micro.AP@10': 0.028, 'micro.NDCG@10': 0.063, 'macro.P@10': 0.163, 'macro.R@10': 0.002, 'macro.AP@10': 0.091, 'macro.NDCG@10': 0.162}
+2026-11-26 04:23:58,860 INFO qbc.e2: E2 chexpert biomedclip exact train: {'micro.P@10': 0.073, 'micro.R@10': 0.004, 'micro.AP@10': 0.035, 'micro.NDCG@10': 0.076, 'macro.P@10': 0.171, 'macro.R@10': 0.003, 'macro.AP@10': 0.096, 'macro.NDCG@10': 0.174}
+2026-11-26 04:25:33,969 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:25:42,775 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:25:59,823 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:26:20,043 INFO qbc.e2: E2 chexpert xrv_densenet share val: {'micro.P@10': 0.677, 'micro.R@10': 0.001, 'micro.AP@10': 0.585, 'micro.NDCG@10': 0.679, 'macro.P@10': 0.506, 'macro.R@10': 0.002, 'macro.AP@10': 0.405, 'macro.NDCG@10': 0.508}
+2026-11-26 04:26:20,043 INFO qbc.e2: E2 chexpert xrv_densenet share test: {'micro.P@10': 0.688, 'micro.R@10': 0.001, 'micro.AP@10': 0.594, 'micro.NDCG@10': 0.689, 'macro.P@10': 0.519, 'macro.R@10': 0.002, 'macro.AP@10': 0.418, 'macro.NDCG@10': 0.522}
+2026-11-26 04:26:20,043 INFO qbc.e2: E2 chexpert xrv_densenet share train: {'micro.P@10': 0.674, 'micro.R@10': 0.001, 'micro.AP@10': 0.579, 'micro.NDCG@10': 0.677, 'macro.P@10': 0.514, 'macro.R@10': 0.002, 'macro.AP@10': 0.408, 'macro.NDCG@10': 0.517}
+2026-11-26 04:27:56,297 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:28:05,302 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:28:23,273 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:28:42,402 INFO qbc.e2: E2 chexpert xrv_densenet jaccard0.5 val: {'micro.P@10': 0.305, 'micro.R@10': 0.001, 'micro.AP@10': 0.186, 'micro.NDCG@10': 0.306, 'macro.P@10': 0.299, 'macro.R@10': 0.002, 'macro.AP@10': 0.183, 'macro.NDCG@10': 0.302}
+2026-11-26 04:28:42,402 INFO qbc.e2: E2 chexpert xrv_densenet jaccard0.5 test: {'micro.P@10': 0.314, 'micro.R@10': 0.001, 'micro.AP@10': 0.192, 'micro.NDCG@10': 0.315, 'macro.P@10': 0.316, 'macro.R@10': 0.002, 'macro.AP@10': 0.199, 'macro.NDCG@10': 0.319}
+2026-11-26 04:28:42,402 INFO qbc.e2: E2 chexpert xrv_densenet jaccard0.5 train: {'micro.P@10': 0.311, 'micro.R@10': 0.001, 'micro.AP@10': 0.191, 'micro.NDCG@10': 0.317, 'macro.P@10': 0.315, 'macro.R@10': 0.002, 'macro.AP@10': 0.195, 'macro.NDCG@10': 0.32}
+2026-11-26 04:30:09,054 INFO qbc.eval: eval chunk 0 (256/2003 queries) 0.5s
+2026-11-26 04:30:17,249 INFO qbc.eval: eval chunk 0 (256/4008 queries) 0.5s
+2026-11-26 04:30:32,990 INFO qbc.eval: eval chunk 0 (256/5000 queries) 0.5s
+2026-11-26 04:30:51,827 INFO qbc.e2: E2 chexpert xrv_densenet exact val: {'micro.P@10': 0.067, 'micro.R@10': 0.002, 'micro.AP@10': 0.033, 'micro.NDCG@10': 0.068, 'macro.P@10': 0.167, 'macro.R@10': 0.002, 'macro.AP@10': 0.099, 'macro.NDCG@10': 0.169}
+2026-11-26 04:30:51,828 INFO qbc.e2: E2 chexpert xrv_densenet exact test: {'micro.P@10': 0.065, 'micro.R@10': 0.002, 'micro.AP@10': 0.032, 'micro.NDCG@10': 0.065, 'macro.P@10': 0.18, 'macro.R@10': 0.002, 'macro.AP@10': 0.112, 'macro.NDCG@10': 0.183}
+2026-11-26 04:30:51,828 INFO qbc.e2: E2 chexpert xrv_densenet exact train: {'micro.P@10': 0.074, 'micro.R@10': 0.004, 'micro.AP@10': 0.038, 'micro.NDCG@10': 0.079, 'macro.P@10': 0.185, 'macro.R@10': 0.004, 'macro.AP@10': 0.111, 'macro.NDCG@10': 0.189}
+2026-11-26 04:32:56,495 INFO qbc.e2: E2 summary -> C:\Users\hozo1\qbc_work\results\e2\summary_20261126T043218Z_9401dd (79 flips, 10 resolved by bootstrap)

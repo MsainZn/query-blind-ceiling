@@ -1,0 +1,28 @@
+== e7 random_exact | Sat, Dec  5, 2026  4:32:42 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e7_20261205T163242Z_2161.log
+2026-12-05 16:32:47,093 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-12-05 16:32:47,605 INFO qbc.e7: E7 stages ['random_exact'] on cuda -> C:\Users\hozo1\qbc_work\results\e7\review_20261205T163247Z_99a665
+2026-12-05 16:32:52,475 INFO qbc.e7: E7 random_exact isic2019       class      random ranking, exact (seeded list): P@10 0.322 (0.294), mAP 0.322 (0.322), macro mAP 0.125 (0.126) | MC max |z| 2.7 | 5s
+2026-12-05 16:32:53,107 INFO qbc.e7: E7 random_exact breakhis       class      random ranking, exact (seeded list): P@10 0.257 (0.423), mAP 0.258 (0.251), macro mAP 0.134 (0.133) | MC max |z| 3.1 | 1s
+2026-12-05 16:32:53,566 INFO qbc.e7: E7 random_exact cbis_ddsm      jaccard0.5 random ranking, exact (seeded list): P@10 0.143 (0.161), mAP 0.146 (0.143), macro mAP 0.132 (0.131) | MC max |z| 3.4 | 0s
+2026-12-05 16:32:54,008 INFO qbc.e7: E7 random_exact cbis_ddsm      jaccard0.3 random ranking, exact (seeded list): P@10 0.265 (0.312), mAP 0.267 (0.266), macro mAP 0.243 (0.243) | MC max |z| 3.6 | 0s
+2026-12-05 16:32:54,388 INFO qbc.e7: E7 random_exact cbis_ddsm      exact      random ranking, exact (seeded list): P@10 0.030 (0.049), mAP 0.033 (0.032), macro mAP 0.029 (0.030) | MC max |z| 2.8 | 0s
+2026-12-05 16:32:54,690 INFO qbc.e7: E7 random_exact rfmid          share      random ranking, exact (seeded list): P@10 0.150 (0.134), mAP 0.154 (0.153), macro mAP 0.175 (0.175) | MC max |z| 3.4 | 0s
+2026-12-05 16:32:55,034 INFO qbc.e7: E7 random_exact rfmid          jaccard0.5 random ranking, exact (seeded list): P@10 0.119 (0.095), mAP 0.123 (0.122), macro mAP 0.155 (0.156) | MC max |z| 3.8 | 0s
+2026-12-05 16:32:55,343 INFO qbc.e7: E7 random_exact rfmid          exact      random ranking, exact (seeded list): P@10 0.084 (0.050), mAP 0.087 (0.087), macro mAP 0.132 (0.132) | MC max |z| 3.4 | 0s
+2026-12-05 16:32:58,324 INFO qbc.e7: E7 random_exact vindr_cxr      share      random ranking, exact (seeded list): P@10 0.543 (0.604), mAP 0.544 (0.542), macro mAP 0.427 (0.427) | MC max |z| 2.4 | 3s
+2026-12-05 16:33:03,145 INFO qbc.e7: E7 random_exact vindr_cxr      jaccard0.5 random ranking, exact (seeded list): P@10 0.522 (0.586), mAP 0.522 (0.519), macro mAP 0.391 (0.389) | MC max |z| 3.4 | 5s
+2026-12-05 16:33:06,503 INFO qbc.e7: E7 random_exact vindr_cxr      exact      random ranking, exact (seeded list): P@10 0.517 (0.578), mAP 0.517 (0.514), macro mAP 0.367 (0.365) | MC max |z| 2.3 | 3s
+2026-12-05 16:33:11,798 INFO qbc.e7: E7 random_exact chexpert       share      random ranking, exact (seeded list): P@10 0.588 (0.645), mAP 0.588 (0.591), macro mAP 0.361 (0.361) | MC max |z| 3.0 | 5s
+2026-12-05 16:33:19,797 INFO qbc.e7: E7 random_exact chexpert       jaccard0.5 random ranking, exact (seeded list): P@10 0.197 (0.225), mAP 0.198 (0.199), macro mAP 0.149 (0.148) | MC max |z| 2.8 | 8s
+2026-12-05 16:33:25,322 INFO qbc.e7: E7 random_exact chexpert       exact      random ranking, exact (seeded list): P@10 0.028 (0.018), mAP 0.028 (0.028), macro mAP 0.057 (0.056) | MC max |z| 3.6 | 6s
+2026-12-05 16:33:31,420 INFO qbc.e7: E7 random_exact padchest       share      random ranking, exact (seeded list): P@10 0.188 (0.196), mAP 0.188 (0.190), macro mAP 0.224 (0.227) | MC max |z| 5.4 | 6s
+2026-12-05 16:33:39,927 INFO qbc.e7: E7 random_exact padchest       jaccard0.5 random ranking, exact (seeded list): P@10 0.141 (0.161), mAP 0.142 (0.144), macro mAP 0.186 (0.189) | MC max |z| 5.6 | 9s
+2026-12-05 16:33:46,734 INFO qbc.e7: E7 random_exact padchest       exact      random ranking, exact (seeded list): P@10 0.175 (0.197), mAP 0.175 (0.178), macro mAP 0.183 (0.185) | MC max |z| 2.5 | 7s
+2026-12-05 16:33:52,251 INFO qbc.e7: E7 random_exact nih14          share      random ranking, exact (seeded list): P@10 0.343 (0.333), mAP 0.344 (0.343), macro mAP 0.336 (0.336) | MC max |z| 3.8 | 6s
+2026-12-05 16:34:00,673 INFO qbc.e7: E7 random_exact nih14          jaccard0.5 random ranking, exact (seeded list): P@10 0.311 (0.305), mAP 0.312 (0.312), macro mAP 0.303 (0.304) | MC max |z| 2.7 | 8s
+2026-12-05 16:34:06,870 INFO qbc.e7: E7 random_exact nih14          exact      random ranking, exact (seeded list): P@10 0.294 (0.280), mAP 0.295 (0.295), macro mAP 0.281 (0.281) | MC max |z| 2.5 | 6s
+2026-12-05 16:34:07,353 INFO qbc.e7: E7 random_exact nih_google2019 share      random ranking, exact (seeded list): P@10 0.446 (0.472), mAP 0.447 (0.450), macro mAP 0.447 (0.448) | MC max |z| 1.9 | 0s
+2026-12-05 16:34:07,954 INFO qbc.e7: E7 random_exact nih_google2019 jaccard0.5 random ranking, exact (seeded list): P@10 0.411 (0.450), mAP 0.413 (0.415), macro mAP 0.420 (0.420) | MC max |z| 1.9 | 1s
+2026-12-05 16:34:08,451 INFO qbc.e7: E7 random_exact nih_google2019 exact      random ranking, exact (seeded list): P@10 0.319 (0.362), mAP 0.320 (0.321), macro mAP 0.345 (0.344) | MC max |z| 2.5 | 0s
+2026-12-05 16:34:08,491 INFO qbc.e7: E7 stage random_exact finished in 81s
+2026-12-05 16:34:08,495 INFO qbc.e7: E7 -> C:\Users\hozo1\qbc_work\results\e7\review_20261205T163247Z_99a665 (copy this folder to the code folder's results/e7/)

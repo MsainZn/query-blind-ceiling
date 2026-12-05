@@ -1,0 +1,183 @@
+== e7  | Sat, Dec  5, 2026 10:51:05 AM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e7_20261205T105105Z_2142.log
+2026-12-05 10:51:11,514 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-12-05 10:51:11,965 INFO qbc.e7: E7 stages ['labels', 'perm_oracle', 'label_aware', 'resplit'] on cuda -> C:\Users\hozo1\qbc_work\results\e7\review_20261205T105111Z_66e268
+2026-12-05 10:51:15,825 INFO qbc.e7: E7 labels isic2019       class      excluded 0/5066 (0.00%), rare 0/918 | P@10 lazy(train) 0.509 best fixed(test) 0.509 random 0.322 | ratios 1.58 / 1.58 | beta perfect matcher -0.013
+2026-12-05 10:51:16,198 INFO qbc.e7: E7 labels breakhis       class      excluded 0/1516 (0.00%), rare 0/664 | P@10 lazy(train) 0.517 best fixed(test) 0.517 random 0.257 | ratios 2.01 / 2.01 | beta perfect matcher 0.285
+2026-12-05 10:51:16,427 INFO qbc.e7: E7 labels cbis_ddsm      jaccard0.5 excluded 0/704 (0.00%), rare 0/193 | P@10 lazy(train) 0.268 best fixed(test) 0.276 random 0.143 | ratios 1.87 / 1.93 | beta perfect matcher 0.529
+2026-12-05 10:51:16,634 INFO qbc.e7: E7 labels cbis_ddsm      jaccard0.3 excluded 0/704 (0.00%), rare 0/193 | P@10 lazy(train) 0.391 best fixed(test) 0.426 random 0.265 | ratios 1.48 / 1.61 | beta perfect matcher 0.519
+2026-12-05 10:51:16,804 INFO qbc.e7: E7 labels cbis_ddsm      exact      excluded 41/704 (5.82%), rare 29/193 | P@10 lazy(train) 0.113 best fixed(test) 0.113 random 0.030 | ratios 3.79 / 3.79 | beta perfect matcher 0.150
+2026-12-05 10:51:16,916 INFO qbc.e7: E7 labels rfmid          share      excluded 1/640 (0.16%), rare 1/21 | P@10 lazy(train) 0.375 best fixed(test) 0.383 random 0.150 | ratios 2.49 / 2.55 | beta perfect matcher 0.152
+2026-12-05 10:51:17,067 INFO qbc.e7: E7 labels rfmid          jaccard0.5 excluded 1/640 (0.16%), rare 1/21 | P@10 lazy(train) 0.246 best fixed(test) 0.246 random 0.119 | ratios 2.06 / 2.06 | beta perfect matcher 0.130
+2026-12-05 10:51:17,197 INFO qbc.e7: E7 labels rfmid          exact      excluded 31/640 (4.84%), rare 15/21 | P@10 lazy(train) 0.220 best fixed(test) 0.220 random 0.084 | ratios 2.63 / 2.63 | beta perfect matcher 0.087
+2026-12-05 10:51:19,728 INFO qbc.e7: E7 labels vindr_cxr      share      excluded 0/3000 (0.00%), rare 0/208 | P@10 lazy(train) 0.705 best fixed(test) 0.705 random 0.543 | ratios 1.30 / 1.30 | beta perfect matcher 0.140
+2026-12-05 10:51:24,149 INFO qbc.e7: E7 labels vindr_cxr      jaccard0.5 excluded 0/3000 (0.00%), rare 0/208 | P@10 lazy(train) 0.705 best fixed(test) 0.705 random 0.522 | ratios 1.35 / 1.35 | beta perfect matcher 0.042
+2026-12-05 10:51:27,049 INFO qbc.e7: E7 labels vindr_cxr      exact      excluded 54/3000 (1.80%), rare 49/208 | P@10 lazy(train) 0.718 best fixed(test) 0.718 random 0.517 | ratios 1.39 / 1.39 | beta perfect matcher -0.001
+2026-12-05 10:51:31,205 INFO qbc.e7: E7 labels chexpert       share      excluded 0/4008 (0.00%), rare 0/815 | P@10 lazy(train) 0.881 best fixed(test) 0.882 random 0.588 | ratios 1.50 / 1.50 | beta perfect matcher 0.385
+2026-12-05 10:51:38,982 INFO qbc.e7: E7 labels chexpert       jaccard0.5 excluded 0/4008 (0.00%), rare 0/815 | P@10 lazy(train) 0.437 best fixed(test) 0.437 random 0.197 | ratios 2.22 / 2.22 | beta perfect matcher 0.317
+2026-12-05 10:51:44,056 INFO qbc.e7: E7 labels chexpert       exact      excluded 58/4008 (1.45%), rare 55/815 | P@10 lazy(train) 0.081 best fixed(test) 0.081 random 0.028 | ratios 2.95 / 2.95 | beta perfect matcher 0.040
+2026-12-05 10:51:49,048 INFO qbc.e7: E7 labels padchest       share      excluded 0/4000 (0.00%), rare 0/277 | P@10 lazy(train) 0.367 best fixed(test) 0.367 random 0.188 | ratios 1.96 / 1.96 | beta perfect matcher 0.339
+2026-12-05 10:51:56,707 INFO qbc.e7: E7 labels padchest       jaccard0.5 excluded 36/4000 (0.90%), rare 21/277 | P@10 lazy(train) 0.370 best fixed(test) 0.370 random 0.141 | ratios 2.62 / 2.62 | beta perfect matcher 0.146
+2026-12-05 10:52:02,783 INFO qbc.e7: E7 labels padchest       exact      excluded 943/4000 (23.57%), rare 224/277 | P@10 lazy(train) 0.480 best fixed(test) 0.480 random 0.175 | ratios 2.74 / 2.74 | beta perfect matcher 0.004
+2026-12-05 10:52:07,452 INFO qbc.e7: E7 labels nih14          share      excluded 0/4000 (0.00%), rare 0/558 | P@10 lazy(train) 0.518 best fixed(test) 0.518 random 0.343 | ratios 1.51 / 1.51 | beta perfect matcher 0.152
+2026-12-05 10:52:14,860 INFO qbc.e7: E7 labels nih14          jaccard0.5 excluded 0/4000 (0.00%), rare 0/558 | P@10 lazy(train) 0.518 best fixed(test) 0.518 random 0.311 | ratios 1.66 / 1.66 | beta perfect matcher 0.032
+2026-12-05 10:52:20,293 INFO qbc.e7: E7 labels nih14          exact      excluded 68/4000 (1.70%), rare 62/558 | P@10 lazy(train) 0.527 best fixed(test) 0.527 random 0.294 | ratios 1.79 / 1.79 | beta perfect matcher 0.004
+2026-12-05 10:52:20,531 INFO qbc.e7: E7 labels nih_google2019 share      excluded 0/875 (0.00%), rare 0/91 | P@10 lazy(train) 0.612 best fixed(test) 0.615 random 0.446 | ratios 1.37 / 1.38 | beta perfect matcher 0.642
+2026-12-05 10:52:20,874 INFO qbc.e7: E7 labels nih_google2019 jaccard0.5 excluded 0/875 (0.00%), rare 0/91 | P@10 lazy(train) 0.562 best fixed(test) 0.562 random 0.411 | ratios 1.37 / 1.37 | beta perfect matcher 0.484
+2026-12-05 10:52:21,108 INFO qbc.e7: E7 labels nih_google2019 exact      excluded 0/875 (0.00%), rare 0/91 | P@10 lazy(train) 0.378 best fixed(test) 0.419 random 0.319 | ratios 1.19 / 1.32 | beta perfect matcher 0.124
+2026-12-05 10:52:21,123 INFO qbc.e7: E7 stage labels finished in 69s
+2026-12-05 10:52:22,669 INFO qbc.e7: E7 perm_oracle isic2019   perfect matcher survives: P@10 -0.007, AP@100 0.182, NDCG@100 -0.026 (2s)
+2026-12-05 10:52:23,150 INFO qbc.e7: E7 perm_oracle breakhis   perfect matcher survives: P@10 0.093, AP@100 0.242, NDCG@100 0.100 (0s)
+2026-12-05 10:52:23,626 INFO qbc.e7: E7 perm_oracle cbis_ddsm  perfect matcher survives: P@10 0.010, AP@100 0.081, NDCG@100 0.017 (0s)
+2026-12-05 10:52:24,164 INFO qbc.e7: E7 perm_oracle rfmid      perfect matcher survives: P@10 0.014, AP@100 0.093, NDCG@100 0.019 (1s)
+2026-12-05 10:52:25,026 INFO qbc.e7: E7 perm_oracle vindr_cxr  perfect matcher survives: P@10 0.006, AP@100 0.313, NDCG@100 0.052 (1s)
+2026-12-05 10:52:26,241 INFO qbc.e7: E7 perm_oracle chexpert   perfect matcher survives: P@10 0.157, AP@100 0.232, NDCG@100 0.131 (1s)
+2026-12-05 10:52:26,248 INFO qbc.e7: E7 stage perm_oracle finished in 5s
+2026-12-05 10:52:33,062 INFO qbc.e7: E7 label-aware isic2019   resnet50_in    micro.P@10   plain 0.524 -> 0.563 (pair.lam0.02) | lazy 0.509
+2026-12-05 10:52:33,062 INFO qbc.e7: E7 label-aware isic2019   resnet50_in    micro.mAP    plain 0.374 -> 0.551 (pair.lam1) | lazy 0.552
+2026-12-05 10:52:33,062 INFO qbc.e7: E7 label-aware isic2019   resnet50_in    macro.mAP    plain 0.156 -> 0.350 (macro.lam1) | lazy 0.382
+2026-12-05 10:52:33,062 INFO qbc.e7: E7 label-aware isic2019 resnet50_in done in 6s
+2026-12-05 10:52:38,292 INFO qbc.e7: E7 label-aware isic2019   dinov2_vitb14  micro.P@10   plain 0.554 -> 0.579 (pair.lam0.01) | lazy 0.509
+2026-12-05 10:52:38,293 INFO qbc.e7: E7 label-aware isic2019   dinov2_vitb14  micro.mAP    plain 0.416 -> 0.552 (pair.lam1) | lazy 0.552
+2026-12-05 10:52:38,294 INFO qbc.e7: E7 label-aware isic2019   dinov2_vitb14  macro.mAP    plain 0.165 -> 0.365 (macro.lam1) | lazy 0.382
+2026-12-05 10:52:38,294 INFO qbc.e7: E7 label-aware isic2019 dinov2_vitb14 done in 5s
+2026-12-05 10:52:43,538 INFO qbc.e7: E7 label-aware isic2019   clip_vitb16    micro.P@10   plain 0.538 -> 0.572 (pair.lam0.005) | lazy 0.509
+2026-12-05 10:52:43,539 INFO qbc.e7: E7 label-aware isic2019   clip_vitb16    micro.mAP    plain 0.380 -> 0.552 (pair.lam1) | lazy 0.552
+2026-12-05 10:52:43,539 INFO qbc.e7: E7 label-aware isic2019   clip_vitb16    macro.mAP    plain 0.159 -> 0.366 (macro.lam1) | lazy 0.382
+2026-12-05 10:52:43,539 INFO qbc.e7: E7 label-aware isic2019 clip_vitb16 done in 5s
+2026-12-05 10:52:48,685 INFO qbc.e7: E7 label-aware isic2019   biomedclip     micro.P@10   plain 0.561 -> 0.591 (pair.lam0.005) | lazy 0.509
+2026-12-05 10:52:48,686 INFO qbc.e7: E7 label-aware isic2019   biomedclip     micro.mAP    plain 0.409 -> 0.552 (pair.lam1) | lazy 0.552
+2026-12-05 10:52:48,686 INFO qbc.e7: E7 label-aware isic2019   biomedclip     macro.mAP    plain 0.177 -> 0.387 (macro.lam1) | lazy 0.382
+2026-12-05 10:52:48,686 INFO qbc.e7: E7 label-aware isic2019 biomedclip done in 5s
+2026-12-05 10:52:49,687 INFO qbc.e7: E7 label-aware breakhis   resnet50_in    micro.P@10   plain 0.417 -> 0.496 (pair.lam0.02) | lazy 0.517
+2026-12-05 10:52:49,688 INFO qbc.e7: E7 label-aware breakhis   resnet50_in    micro.mAP    plain 0.295 -> 0.538 (pair.lam1) | lazy 0.538
+2026-12-05 10:52:49,688 INFO qbc.e7: E7 label-aware breakhis   resnet50_in    macro.mAP    plain 0.165 -> 0.209 (pair.lam1) | lazy 0.357
+2026-12-05 10:52:49,688 INFO qbc.e7: E7 label-aware breakhis resnet50_in done in 1s
+2026-12-05 10:52:50,459 INFO qbc.e7: E7 label-aware breakhis   dinov2_vitb14  micro.P@10   plain 0.353 -> 0.468 (pair.lam0.005) | lazy 0.517
+2026-12-05 10:52:50,459 INFO qbc.e7: E7 label-aware breakhis   dinov2_vitb14  micro.mAP    plain 0.276 -> 0.538 (pair.lam1) | lazy 0.538
+2026-12-05 10:52:50,460 INFO qbc.e7: E7 label-aware breakhis   dinov2_vitb14  macro.mAP    plain 0.150 -> 0.209 (pair.lam1) | lazy 0.357
+2026-12-05 10:52:50,460 INFO qbc.e7: E7 label-aware breakhis dinov2_vitb14 done in 1s
+2026-12-05 10:52:51,232 INFO qbc.e7: E7 label-aware breakhis   clip_vitb16    micro.P@10   plain 0.389 -> 0.468 (pair.lam0.002) | lazy 0.517
+2026-12-05 10:52:51,233 INFO qbc.e7: E7 label-aware breakhis   clip_vitb16    micro.mAP    plain 0.293 -> 0.538 (pair.lam1) | lazy 0.538
+2026-12-05 10:52:51,233 INFO qbc.e7: E7 label-aware breakhis   clip_vitb16    macro.mAP    plain 0.155 -> 0.209 (pair.lam1) | lazy 0.357
+2026-12-05 10:52:51,233 INFO qbc.e7: E7 label-aware breakhis clip_vitb16 done in 1s
+2026-12-05 10:52:51,971 INFO qbc.e7: E7 label-aware breakhis   biomedclip     micro.P@10   plain 0.391 -> 0.447 (pair.lam0.005) | lazy 0.517
+2026-12-05 10:52:51,972 INFO qbc.e7: E7 label-aware breakhis   biomedclip     micro.mAP    plain 0.296 -> 0.538 (pair.lam1) | lazy 0.538
+2026-12-05 10:52:51,972 INFO qbc.e7: E7 label-aware breakhis   biomedclip     macro.mAP    plain 0.164 -> 0.209 (pair.lam1) | lazy 0.357
+2026-12-05 10:52:51,972 INFO qbc.e7: E7 label-aware breakhis biomedclip done in 1s
+2026-12-05 10:52:52,454 INFO qbc.e7: E7 label-aware cbis_ddsm  resnet50_in    micro.P@10   plain 0.318 -> 0.350 (pair.lam0.02) | lazy 0.268
+2026-12-05 10:52:52,454 INFO qbc.e7: E7 label-aware cbis_ddsm  resnet50_in    micro.mAP    plain 0.213 -> 0.307 (pair.lam1) | lazy 0.313
+2026-12-05 10:52:52,454 INFO qbc.e7: E7 label-aware cbis_ddsm  resnet50_in    macro.mAP    plain 0.199 -> 0.277 (pair.lam1) | lazy 0.234
+2026-12-05 10:52:52,455 INFO qbc.e7: E7 label-aware cbis_ddsm resnet50_in done in 0s
+2026-12-05 10:52:52,804 INFO qbc.e7: E7 label-aware cbis_ddsm  dinov2_vitb14  micro.P@10   plain 0.336 -> 0.372 (pair.lam0.02) | lazy 0.268
+2026-12-05 10:52:52,804 INFO qbc.e7: E7 label-aware cbis_ddsm  dinov2_vitb14  micro.mAP    plain 0.208 -> 0.304 (pair.lam1) | lazy 0.313
+2026-12-05 10:52:52,804 INFO qbc.e7: E7 label-aware cbis_ddsm  dinov2_vitb14  macro.mAP    plain 0.194 -> 0.275 (pair.lam1) | lazy 0.234
+2026-12-05 10:52:52,804 INFO qbc.e7: E7 label-aware cbis_ddsm dinov2_vitb14 done in 0s
+2026-12-05 10:52:53,148 INFO qbc.e7: E7 label-aware cbis_ddsm  clip_vitb16    micro.P@10   plain 0.311 -> 0.337 (pair.lam0.005) | lazy 0.268
+2026-12-05 10:52:53,149 INFO qbc.e7: E7 label-aware cbis_ddsm  clip_vitb16    micro.mAP    plain 0.201 -> 0.312 (pair.lam1) | lazy 0.313
+2026-12-05 10:52:53,149 INFO qbc.e7: E7 label-aware cbis_ddsm  clip_vitb16    macro.mAP    plain 0.191 -> 0.281 (pair.lam1) | lazy 0.234
+2026-12-05 10:52:53,149 INFO qbc.e7: E7 label-aware cbis_ddsm clip_vitb16 done in 0s
+2026-12-05 10:52:53,480 INFO qbc.e7: E7 label-aware cbis_ddsm  biomedclip     micro.P@10   plain 0.343 -> 0.384 (pair.lam0.02) | lazy 0.268
+2026-12-05 10:52:53,480 INFO qbc.e7: E7 label-aware cbis_ddsm  biomedclip     micro.mAP    plain 0.229 -> 0.233 (macro.lam0.1) | lazy 0.313
+2026-12-05 10:52:53,481 INFO qbc.e7: E7 label-aware cbis_ddsm  biomedclip     macro.mAP    plain 0.221 -> 0.260 (macro.lam0.2) | lazy 0.234
+2026-12-05 10:52:53,481 INFO qbc.e7: E7 label-aware cbis_ddsm biomedclip done in 0s
+2026-12-05 10:52:54,013 INFO qbc.e7: E7 label-aware rfmid      resnet50_in    micro.P@10   plain 0.454 -> 0.524 (pair.lam0.1) | lazy 0.375
+2026-12-05 10:52:54,014 INFO qbc.e7: E7 label-aware rfmid      resnet50_in    micro.mAP    plain 0.293 -> 0.375 (pair.lam0.2) | lazy 0.289
+2026-12-05 10:52:54,014 INFO qbc.e7: E7 label-aware rfmid      resnet50_in    macro.mAP    plain 0.363 -> 0.564 (macro.lam0.5) | lazy 0.561
+2026-12-05 10:52:54,014 INFO qbc.e7: E7 label-aware rfmid resnet50_in done in 0s
+2026-12-05 10:52:54,376 INFO qbc.e7: E7 label-aware rfmid      dinov2_vitb14  micro.P@10   plain 0.470 -> 0.509 (pair.lam0.05) | lazy 0.375
+2026-12-05 10:52:54,376 INFO qbc.e7: E7 label-aware rfmid      dinov2_vitb14  micro.mAP    plain 0.285 -> 0.358 (pair.lam0.1) | lazy 0.289
+2026-12-05 10:52:54,377 INFO qbc.e7: E7 label-aware rfmid      dinov2_vitb14  macro.mAP    plain 0.353 -> 0.564 (macro.lam0.2) | lazy 0.561
+2026-12-05 10:52:54,377 INFO qbc.e7: E7 label-aware rfmid dinov2_vitb14 done in 0s
+2026-12-05 10:52:54,755 INFO qbc.e7: E7 label-aware rfmid      clip_vitb16    micro.P@10   plain 0.445 -> 0.510 (pair.lam0.01) | lazy 0.375
+2026-12-05 10:52:54,756 INFO qbc.e7: E7 label-aware rfmid      clip_vitb16    micro.mAP    plain 0.265 -> 0.334 (pair.lam0.02) | lazy 0.289
+2026-12-05 10:52:54,756 INFO qbc.e7: E7 label-aware rfmid      clip_vitb16    macro.mAP    plain 0.321 -> 0.569 (macro.lam0.05) | lazy 0.561
+2026-12-05 10:52:54,756 INFO qbc.e7: E7 label-aware rfmid clip_vitb16 done in 0s
+2026-12-05 10:52:55,169 INFO qbc.e7: E7 label-aware rfmid      biomedclip     micro.P@10   plain 0.494 -> 0.544 (pair.lam0.02) | lazy 0.375
+2026-12-05 10:52:55,169 INFO qbc.e7: E7 label-aware rfmid      biomedclip     micro.mAP    plain 0.313 -> 0.378 (pair.lam0.05) | lazy 0.289
+2026-12-05 10:52:55,169 INFO qbc.e7: E7 label-aware rfmid      biomedclip     macro.mAP    plain 0.372 -> 0.578 (macro.lam0.05) | lazy 0.561
+2026-12-05 10:52:55,169 INFO qbc.e7: E7 label-aware rfmid biomedclip done in 0s
+2026-12-05 10:52:58,108 INFO qbc.e7: E7 label-aware vindr_cxr  resnet50_in    micro.P@10   plain 0.726 -> 0.748 (pair.lam0.005) | lazy 0.705
+2026-12-05 10:52:58,109 INFO qbc.e7: E7 label-aware vindr_cxr  resnet50_in    micro.mAP    plain 0.578 -> 0.730 (pair.lam1) | lazy 0.730
+2026-12-05 10:52:58,109 INFO qbc.e7: E7 label-aware vindr_cxr  resnet50_in    macro.mAP    plain 0.465 -> 0.599 (macro.lam1) | lazy 0.598
+2026-12-05 10:52:58,109 INFO qbc.e7: E7 label-aware vindr_cxr resnet50_in done in 2s
+2026-12-05 10:53:00,280 INFO qbc.e7: E7 label-aware vindr_cxr  dinov2_vitb14  micro.P@10   plain 0.734 -> 0.740 (pair.lam0.001) | lazy 0.705
+2026-12-05 10:53:00,280 INFO qbc.e7: E7 label-aware vindr_cxr  dinov2_vitb14  micro.mAP    plain 0.586 -> 0.730 (pair.lam0.5) | lazy 0.730
+2026-12-05 10:53:00,280 INFO qbc.e7: E7 label-aware vindr_cxr  dinov2_vitb14  macro.mAP    plain 0.460 -> 0.599 (macro.lam0.1) | lazy 0.598
+2026-12-05 10:53:00,280 INFO qbc.e7: E7 label-aware vindr_cxr dinov2_vitb14 done in 2s
+2026-12-05 10:53:02,446 INFO qbc.e7: E7 label-aware vindr_cxr  clip_vitb16    micro.P@10   plain 0.754 -> 0.757 (pair.lam0.001) | lazy 0.705
+2026-12-05 10:53:02,447 INFO qbc.e7: E7 label-aware vindr_cxr  clip_vitb16    micro.mAP    plain 0.571 -> 0.730 (pair.lam1) | lazy 0.730
+2026-12-05 10:53:02,447 INFO qbc.e7: E7 label-aware vindr_cxr  clip_vitb16    macro.mAP    plain 0.456 -> 0.598 (macro.lam0.2) | lazy 0.598
+2026-12-05 10:53:02,447 INFO qbc.e7: E7 label-aware vindr_cxr clip_vitb16 done in 2s
+2026-12-05 10:53:04,529 INFO qbc.e7: E7 label-aware vindr_cxr  biomedclip     micro.P@10   plain 0.783 -> 0.792 (pair.lam0.002) | lazy 0.705
+2026-12-05 10:53:04,529 INFO qbc.e7: E7 label-aware vindr_cxr  biomedclip     micro.mAP    plain 0.632 -> 0.730 (pair.lam1) | lazy 0.730
+2026-12-05 10:53:04,530 INFO qbc.e7: E7 label-aware vindr_cxr  biomedclip     macro.mAP    plain 0.504 -> 0.611 (macro.lam0.2) | lazy 0.598
+2026-12-05 10:53:04,530 INFO qbc.e7: E7 label-aware vindr_cxr biomedclip done in 2s
+2026-12-05 10:53:06,808 INFO qbc.e7: E7 label-aware vindr_cxr  xrv_densenet   micro.P@10   plain 0.817 -> 0.826 (pair.lam0.005) | lazy 0.705
+2026-12-05 10:53:06,809 INFO qbc.e7: E7 label-aware vindr_cxr  xrv_densenet   micro.mAP    plain 0.635 -> 0.730 (pair.lam1) | lazy 0.730
+2026-12-05 10:53:06,809 INFO qbc.e7: E7 label-aware vindr_cxr  xrv_densenet   macro.mAP    plain 0.523 -> 0.608 (macro.lam0.5) | lazy 0.598
+2026-12-05 10:53:06,809 INFO qbc.e7: E7 label-aware vindr_cxr xrv_densenet done in 2s
+2026-12-05 10:53:11,670 INFO qbc.e7: E7 label-aware chexpert   resnet50_in    micro.P@10   plain 0.655 -> 0.860 (pair.lam1) | lazy 0.881
+2026-12-05 10:53:11,671 INFO qbc.e7: E7 label-aware chexpert   resnet50_in    micro.mAP    plain 0.621 -> 0.802 (pair.lam1) | lazy 0.813
+2026-12-05 10:53:11,671 INFO qbc.e7: E7 label-aware chexpert   resnet50_in    macro.mAP    plain 0.400 -> 0.809 (macro.lam1) | lazy 0.810
+2026-12-05 10:53:11,671 INFO qbc.e7: E7 label-aware chexpert resnet50_in done in 4s
+2026-12-05 10:53:15,367 INFO qbc.e7: E7 label-aware chexpert   dinov2_vitb14  micro.P@10   plain 0.644 -> 0.877 (pair.lam1) | lazy 0.881
+2026-12-05 10:53:15,368 INFO qbc.e7: E7 label-aware chexpert   dinov2_vitb14  micro.mAP    plain 0.599 -> 0.811 (pair.lam1) | lazy 0.813
+2026-12-05 10:53:15,368 INFO qbc.e7: E7 label-aware chexpert   dinov2_vitb14  macro.mAP    plain 0.395 -> 0.810 (macro.lam1) | lazy 0.810
+2026-12-05 10:53:15,368 INFO qbc.e7: E7 label-aware chexpert dinov2_vitb14 done in 4s
+2026-12-05 10:53:18,924 INFO qbc.e7: E7 label-aware chexpert   clip_vitb16    micro.P@10   plain 0.634 -> 0.877 (pair.lam1) | lazy 0.881
+2026-12-05 10:53:18,925 INFO qbc.e7: E7 label-aware chexpert   clip_vitb16    micro.mAP    plain 0.600 -> 0.811 (pair.lam1) | lazy 0.813
+2026-12-05 10:53:18,925 INFO qbc.e7: E7 label-aware chexpert   clip_vitb16    macro.mAP    plain 0.386 -> 0.810 (macro.lam1) | lazy 0.810
+2026-12-05 10:53:18,925 INFO qbc.e7: E7 label-aware chexpert clip_vitb16 done in 4s
+2026-12-05 10:53:22,441 INFO qbc.e7: E7 label-aware chexpert   biomedclip     micro.P@10   plain 0.687 -> 0.866 (pair.lam1) | lazy 0.881
+2026-12-05 10:53:22,442 INFO qbc.e7: E7 label-aware chexpert   biomedclip     micro.mAP    plain 0.639 -> 0.807 (pair.lam1) | lazy 0.813
+2026-12-05 10:53:22,442 INFO qbc.e7: E7 label-aware chexpert   biomedclip     macro.mAP    plain 0.435 -> 0.810 (macro.lam1) | lazy 0.810
+2026-12-05 10:53:22,442 INFO qbc.e7: E7 label-aware chexpert biomedclip done in 4s
+2026-12-05 10:53:26,140 INFO qbc.e7: E7 label-aware chexpert   xrv_densenet   micro.P@10   plain 0.688 -> 0.857 (pair.lam1) | lazy 0.881
+2026-12-05 10:53:26,140 INFO qbc.e7: E7 label-aware chexpert   xrv_densenet   micro.mAP    plain 0.661 -> 0.798 (pair.lam1) | lazy 0.813
+2026-12-05 10:53:26,140 INFO qbc.e7: E7 label-aware chexpert   xrv_densenet   macro.mAP    plain 0.454 -> 0.809 (macro.lam1) | lazy 0.810
+2026-12-05 10:53:26,141 INFO qbc.e7: E7 label-aware chexpert xrv_densenet done in 4s
+2026-12-05 10:53:26,205 INFO qbc.e7: E7 stage label_aware finished in 60s
+2026-12-05 10:53:32,140 INFO qbc.e7: E7 resplit isic2019   original  train 17732 test 5066 (2755 groups) excluded 0 | Lambda pair 0.212 macro 0.822 micro 0.002 | 5s
+2026-12-05 10:53:36,729 INFO qbc.e7: E7 resplit isic2019   seed1     train 17734 test 5066 (2739 groups) excluded 0 | Lambda pair 0.212 macro 0.811 micro 0.001 | 5s
+2026-12-05 10:53:41,383 INFO qbc.e7: E7 resplit isic2019   seed2     train 17732 test 5065 (2708 groups) excluded 0 | Lambda pair 0.202 macro 0.816 micro 0.003 | 5s
+2026-12-05 10:53:45,922 INFO qbc.e7: E7 resplit isic2019   seed3     train 17732 test 5066 (2794 groups) excluded 0 | Lambda pair 0.209 macro 0.808 micro 0.003 | 5s
+2026-12-05 10:53:50,532 INFO qbc.e7: E7 resplit isic2019   seed4     train 17732 test 5062 (2783 groups) excluded 0 | Lambda pair 0.224 macro 0.790 micro 0.003 | 5s
+2026-12-05 10:53:55,195 INFO qbc.e7: E7 resplit isic2019   seed5     train 17732 test 5061 (2778 groups) excluded 0 | Lambda pair 0.223 macro 0.820 micro 0.002 | 5s
+2026-12-05 10:53:55,974 INFO qbc.e7: E7 resplit breakhis   original  train 5539 test 1516 (15 groups) excluded 0 | Lambda pair 0.498 macro 0.615 micro 0.364 | 0s
+2026-12-05 10:53:56,450 INFO qbc.e7: E7 resplit breakhis   seed1     train 5586 test 1524 (17 groups) excluded 0 | Lambda pair 0.296 macro 0.605 micro 0.405 | 0s
+2026-12-05 10:53:56,987 INFO qbc.e7: E7 resplit breakhis   seed2     train 5593 test 1578 (18 groups) excluded 0 | Lambda pair 0.528 macro 0.652 micro 0.413 | 1s
+2026-12-05 10:53:57,484 INFO qbc.e7: E7 resplit breakhis   seed3     train 5568 test 1555 (16 groups) excluded 0 | Lambda pair 0.113 macro 0.331 micro 0.243 | 0s
+2026-12-05 10:53:57,994 INFO qbc.e7: E7 resplit breakhis   seed4     train 5597 test 1502 (15 groups) excluded 0 | Lambda pair 0.318 macro 0.603 micro 0.518 | 1s
+2026-12-05 10:53:58,530 INFO qbc.e7: E7 resplit breakhis   seed5     train 5706 test 1570 (12 groups) excluded 0 | Lambda pair 0.407 macro 0.664 micro 0.497 | 1s
+2026-12-05 10:53:58,992 INFO qbc.e7: E7 resplit cbis_ddsm  original  train 2474 test 704 (349 groups) excluded 0 | Lambda pair 0.141 macro 0.119 micro 0.069 | 0s
+2026-12-05 10:53:59,311 INFO qbc.e7: E7 resplit cbis_ddsm  seed1     train 2501 test 712 (306 groups) excluded 0 | Lambda pair 0.139 macro 0.102 micro 0.046 | 0s
+2026-12-05 10:53:59,608 INFO qbc.e7: E7 resplit cbis_ddsm  seed2     train 2498 test 712 (321 groups) excluded 0 | Lambda pair 0.154 macro 0.177 micro 0.062 | 0s
+2026-12-05 10:53:59,916 INFO qbc.e7: E7 resplit cbis_ddsm  seed3     train 2503 test 712 (331 groups) excluded 0 | Lambda pair 0.168 macro 0.132 micro 0.069 | 0s
+2026-12-05 10:54:00,216 INFO qbc.e7: E7 resplit cbis_ddsm  seed4     train 2497 test 713 (309 groups) excluded 0 | Lambda pair 0.138 macro 0.106 micro 0.050 | 0s
+2026-12-05 10:54:00,522 INFO qbc.e7: E7 resplit cbis_ddsm  seed5     train 2498 test 709 (324 groups) excluded 0 | Lambda pair 0.154 macro 0.134 micro 0.062 | 0s
+2026-12-05 10:54:00,848 INFO qbc.e7: E7 resplit rfmid      original  train 1920 test 640 (640 groups) excluded 1 | Lambda pair 0.192 macro 0.242 micro 0.056 | 0s
+2026-12-05 10:54:01,060 INFO qbc.e7: E7 resplit rfmid      seed1     train 2240 test 640 (640 groups) excluded 1 | Lambda pair 0.200 macro 0.256 micro 0.070 | 0s
+2026-12-05 10:54:01,246 INFO qbc.e7: E7 resplit rfmid      seed2     train 2240 test 640 (640 groups) excluded 0 | Lambda pair 0.179 macro 0.243 micro 0.077 | 0s
+2026-12-05 10:54:01,444 INFO qbc.e7: E7 resplit rfmid      seed3     train 2240 test 640 (640 groups) excluded 0 | Lambda pair 0.191 macro 0.253 micro 0.069 | 0s
+2026-12-05 10:54:01,668 INFO qbc.e7: E7 resplit rfmid      seed4     train 2240 test 640 (640 groups) excluded 1 | Lambda pair 0.197 macro 0.254 micro 0.082 | 0s
+2026-12-05 10:54:01,862 INFO qbc.e7: E7 resplit rfmid      seed5     train 2240 test 640 (640 groups) excluded 1 | Lambda pair 0.202 macro 0.256 micro 0.074 | 0s
+2026-12-05 10:54:06,041 INFO qbc.e7: E7 resplit vindr_cxr  original  train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.148 macro 0.136 micro 0.023 | 4s
+2026-12-05 10:54:09,534 INFO qbc.e7: E7 resplit vindr_cxr  seed1     train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.155 macro 0.134 micro 0.022 | 3s
+2026-12-05 10:54:12,932 INFO qbc.e7: E7 resplit vindr_cxr  seed2     train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.154 macro 0.135 micro 0.022 | 3s
+2026-12-05 10:54:16,242 INFO qbc.e7: E7 resplit vindr_cxr  seed3     train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.149 macro 0.136 micro 0.023 | 3s
+2026-12-05 10:54:19,589 INFO qbc.e7: E7 resplit vindr_cxr  seed4     train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.164 macro 0.134 micro 0.023 | 3s
+2026-12-05 10:54:22,958 INFO qbc.e7: E7 resplit vindr_cxr  seed5     train 10500 test 3000 (3000 groups) excluded 0 | Lambda pair 0.159 macro 0.131 micro 0.022 | 3s
+2026-12-05 10:54:29,229 INFO qbc.e7: E7 resplit chexpert   original  train 14034 test 4008 (1326 groups) excluded 0 | Lambda pair 0.127 macro 0.586 micro 0.056 | 5s
+2026-12-05 10:54:34,576 INFO qbc.e7: E7 resplit chexpert   seed1     train 14035 test 3976 (1349 groups) excluded 0 | Lambda pair 0.122 macro 0.598 micro 0.054 | 5s
+2026-12-05 10:54:40,068 INFO qbc.e7: E7 resplit chexpert   seed2     train 14050 test 4008 (1282 groups) excluded 0 | Lambda pair 0.123 macro 0.593 micro 0.054 | 5s
+2026-12-05 10:54:45,398 INFO qbc.e7: E7 resplit chexpert   seed3     train 14047 test 4008 (1328 groups) excluded 0 | Lambda pair 0.120 macro 0.598 micro 0.054 | 5s
+2026-12-05 10:54:50,729 INFO qbc.e7: E7 resplit chexpert   seed4     train 14032 test 4009 (1336 groups) excluded 0 | Lambda pair 0.121 macro 0.592 micro 0.053 | 5s
+2026-12-05 10:54:56,051 INFO qbc.e7: E7 resplit chexpert   seed5     train 14033 test 4009 (1449 groups) excluded 0 | Lambda pair 0.122 macro 0.589 micro 0.053 | 5s
+2026-12-05 10:54:56,063 INFO qbc.e7: E7 resplit isic2019   5 new splits: P@10 gain 0.177-0.195, ratio 1.56-1.60, lazy mAP above best encoder in 5, rare-first macro mAP above in 5
+2026-12-05 10:54:56,064 INFO qbc.e7: E7 resplit breakhis   5 new splits: P@10 gain 0.074-0.275, ratio 1.43-2.06, lazy mAP above best encoder in 5, rare-first macro mAP above in 5
+2026-12-05 10:54:56,064 INFO qbc.e7: E7 resplit cbis_ddsm  5 new splits: P@10 gain 0.130-0.159, ratio 1.94-2.12, lazy mAP above best encoder in 5, rare-first macro mAP above in 3
+2026-12-05 10:54:56,065 INFO qbc.e7: E7 resplit rfmid      5 new splits: P@10 gain 0.222-0.244, ratio 2.49-2.67, lazy mAP above best encoder in 0, rare-first macro mAP above in 5
+2026-12-05 10:54:56,065 INFO qbc.e7: E7 resplit vindr_cxr  5 new splits: P@10 gain 0.162-0.175, ratio 1.30-1.32, lazy mAP above best encoder in 5, rare-first macro mAP above in 5
+2026-12-05 10:54:56,065 INFO qbc.e7: E7 resplit chexpert   5 new splits: P@10 gain 0.289-0.295, ratio 1.50-1.51, lazy mAP above best encoder in 5, rare-first macro mAP above in 5
+2026-12-05 10:54:56,082 INFO qbc.e7: E7 stage resplit finished in 90s
+2026-12-05 10:54:56,084 INFO qbc.e7: E7 -> C:\Users\hozo1\qbc_work\results\e7\review_20261205T105111Z_66e268 (copy this folder to the code folder's results/e7/)

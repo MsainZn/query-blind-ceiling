@@ -1,0 +1,43 @@
+== 03_prepare_data  | Wed, Nov 25, 2026  5:23:45 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/03_prepare_data_20261125T172345Z_1841.log
+2026-11-25 17:23:50,425 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-11-25 17:23:51,094 INFO qbc.prepare: isic2019: prepared version exists: C:\Users\hozo1\qbc_work\prepared\isic2019\isic2019__838bef6a1dde
+isic2019         prepared
+2026-11-25 17:23:52,661 INFO qbc.images: image cache: 0 of 7909 already present, 7909 to write
+2026-11-25 17:24:06,217 INFO qbc.images: cached 2000 / 7909
+2026-11-25 17:24:17,118 INFO qbc.images: cached 4000 / 7909
+2026-11-25 17:24:27,629 INFO qbc.images: cached 6000 / 7909
+2026-11-25 17:24:37,541 INFO qbc.prepare: breakhis: prepared 7909 images -> C:\Users\hozo1\qbc_work\prepared\breakhis\breakhis__165bf58322d6 ({'train': 5539, 'test': 1516, 'val': 854})
+breakhis         prepared
+2026-11-25 17:24:40,615 INFO qbc.images: image cache: 0 of 3566 already present, 3566 to write
+2026-11-25 17:24:47,383 INFO qbc.images: cached 2000 / 3566
+2026-11-25 17:24:50,911 INFO qbc.prepare: cbis_ddsm: prepared 3566 images -> C:\Users\hozo1\qbc_work\prepared\cbis_ddsm\cbis_ddsm__7af98c2425a3 ({'train': 2474, 'test': 704, 'val': 388})
+cbis_ddsm        prepared
+2026-11-25 17:24:51,640 INFO qbc.images: image cache: 0 of 3200 already present, 3200 to write
+2026-11-25 17:25:34,117 INFO qbc.images: cached 2000 / 3200
+2026-11-25 17:26:06,061 INFO qbc.prepare: rfmid: prepared 3200 images -> C:\Users\hozo1\qbc_work\prepared\rfmid\rfmid__cb74e5f0e45c ({'train': 1920, 'val': 640, 'test': 640})
+rfmid            prepared
+2026-11-25 17:26:08,547 INFO qbc.images: image cache: 0 of 15000 already present, 15000 to write
+2026-11-25 17:26:20,254 INFO qbc.images: cached 2000 / 15000
+2026-11-25 17:26:33,329 INFO qbc.images: cached 4000 / 15000
+2026-11-25 17:26:45,921 INFO qbc.images: cached 6000 / 15000
+2026-11-25 17:26:57,966 INFO qbc.images: cached 8000 / 15000
+2026-11-25 17:27:09,164 INFO qbc.images: cached 10000 / 15000
+2026-11-25 17:27:19,488 INFO qbc.images: cached 12000 / 15000
+2026-11-25 17:27:31,283 INFO qbc.images: cached 14000 / 15000
+2026-11-25 17:27:36,181 INFO qbc.prepare: vindr_cxr: prepared 15000 images -> C:\Users\hozo1\qbc_work\prepared\vindr_cxr\vindr_cxr__fc98acee9bb4 ({'train': 10500, 'test': 3000, 'val': 1500})
+vindr_cxr        prepared
+2026-11-25 17:28:06,016 ERROR qbc: prepare chexpert failed
+Traceback (most recent call last):
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\cli.py", line 60, in main
+    prepare(n, dsets[n], work, args.workers)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hozo1\Desktop\midl\github\src\qbc\data\prepare.py", line 459, in prepare
+    raise LayoutError(f"{name}: {len(missing)} source images do not exist, e.g. {missing[:3]}")
+qbc.data.prepare.LayoutError: chexpert: 20045 source images do not exist, e.g. ['C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00003\\study1\\view1_frontal.jpg', 'C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00025\\study1\\view1_frontal.jpg', 'C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00025\\study2\\view1_frontal.jpg']
+chexpert         NOT PREPARED: chexpert: 20045 source images do not exist, e.g. ['C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00003\\study1\\view1_frontal.jpg', 'C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00025\\study1\\view1_frontal.jpg', 'C:\\Users\\hozo1\\qbc_work\\raw\\chexpert\\CheXpert-v1.0-small\\train\\patient00025\\study2\\view1_frontal.jpg']
+2026-11-25 17:28:06,042 INFO qbc.prepare: padchest: prepared version exists: C:\Users\hozo1\qbc_work\prepared\padchest\padchest__66e80bf00cea
+padchest         prepared
+2026-11-25 17:28:06,042 INFO qbc.prepare: nih14: prepared version exists: C:\Users\hozo1\qbc_work\prepared\nih14\nih14__2207426f4168
+nih14            prepared
+2026-11-25 17:28:06,043 INFO qbc.prepare: nih_google2019: prepared version exists: C:\Users\hozo1\qbc_work\prepared\nih_google2019\nih_google2019__923781fbe3a8
+nih_google2019   prepared

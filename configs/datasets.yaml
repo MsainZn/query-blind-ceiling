@@ -1,0 +1,111 @@
+# Dataset registry. Every field can be overridden on the command line with --set key=value.
+# Raw downloads go to $QBC_WORK/raw/<name>/, prepared versions to $QBC_WORK/prepared/<name>/<hash>/.
+#
+# task:   single (one class per image) | multi (0/1 finding vector; all-zero = normal)
+# rules:  relevance rules evaluated for this dataset (class | exact | share | jaccard<tau>)
+# split:  official (use the dataset's split; val carved out of train by group) |
+#         group (patient/lesion-level 70/10/20 with the given seed)
+# cache:  images are re-encoded once to JPEG with the longer side <= max_side
+# aug:    augmentation family used by E3 fine-tuning
+
+isic2019:
+  task: single
+  rules: [class]
+  source:
+    kind: http
+    files:
+      - {url: "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_Input.zip", extract: true}
+      - {url: "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"}
+      - {url: "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_Metadata.csv"}
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+  cache: {max_side: 512, gray: false, quality: 95}
+  aug: derm
+
+breakhis:
+  task: single
+  rules: [class]
+  source:
+    kind: kaggle
+    slug: ambarish/breakhis
+    url_env: BREAKHIS_URL     # optional: direct link to BreaKHis_v1.tar.gz (official site) instead of Kaggle
+  options: {magnification: all}   # all | 40 | 100 | 200 | 400
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+  cache: {max_side: 512, gray: false, quality: 95}
+  aug: histo
+
+cbis_ddsm:
+  task: multi                 # attribute vector: type, pathology, mass shape/margins, calc type/distribution
+  rules: [jaccard0.5, jaccard0.3, exact]
+  source:
+    kind: kaggle
+    slug: awsaf49/cbis-ddsm-breast-cancer-image-dataset
+  options: {unit: crop}       # crop = one image per annotated abnormality (lesion retrieval) | full = full mammogram
+  macro_group: pathology_type # equal query mass per (abnormality type x pathology)
+  split: {kind: official, val_fraction: 0.125, seed: 0}
+  cache: {max_side: 512, gray: true, quality: 95}
+  aug: mammo
+
+rfmid:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  source:
+    kind: kaggle
+    slug: andrewmvd/retinal-disease-classification
+  split: {kind: official}     # RFMiD ships train / validation / test
+  cache: {max_side: 512, gray: false, quality: 95}
+  aug: fundus
+
+vindr_cxr:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  source:
+    kind: kaggle              # 1024px PNG conversion of the VinDr-CXR training set (15,000 images)
+    slug: xhlulu/vinbigdata-chest-xray-resized-png-1024x1024
+    labels: xrv               # radiologist labels (vinbigdata-train.csv) from the torchxrayvision wheel on PyPI
+    physionet: vindr-cxr/1.0.0   # alternative: original DICOMs (~200 GB); set source.kind=physionet
+  options: {min_votes: 2}     # finding present if >= 2 of the 3 radiologists marked it
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+  cache: {max_side: 512, gray: true, quality: 95}
+  aug: xray
+
+chexpert:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  source:
+    kind: kaggle              # CheXpert-v1.0-small mirror (11 GB); or set CHEXPERT_SMALL_URL to the Stanford AIMI link
+    slug: ashery/chexpert
+    url_env: CHEXPERT_SMALL_URL
+  options: {n_images: 20000, frontal_only: true, uncertain: zero, seed: 0}
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+  cache: {max_side: 512, gray: true, quality: 95}
+  aug: xray
+
+padchest:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  source:
+    kind: manual              # labels from the torchxrayvision wheel; images only via BIMCV registration
+    labels: xrv
+    image_dir_env: PADCHEST_IMAGE_DIR
+  options: {n_images: 20000, projections: [PA, AP, AP_horizontal], min_term_count: 1, seed: 0}
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+  cache: {max_side: 512, gray: true, quality: 95}
+  aug: xray
+
+# label-only extras for E0 (labels from the torchxrayvision wheel; no images needed)
+nih14:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  label_only: true
+  source: {kind: manual, labels: xrv}
+  options: {n_images: 20000, seed: 0}
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+
+nih_google2019:
+  task: multi
+  rules: [share, jaccard0.5, exact]
+  label_only: true
+  source: {kind: manual, labels: xrv}
+  split: {kind: group, fractions: [0.7, 0.1, 0.2], seed: 0}
+
+xrv_wheel: {package: torchxrayvision, version: "1.5.7"}

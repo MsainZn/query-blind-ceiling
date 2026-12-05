@@ -1,0 +1,84 @@
+{
+  "config": {
+    "chunk": 256,
+    "datasets": [
+      "isic2019",
+      "breakhis",
+      "cbis_ddsm",
+      "rfmid",
+      "vindr_cxr",
+      "chexpert"
+    ],
+    "device": "auto",
+    "encoders": [
+      "resnet50_in",
+      "dinov2_vitb14",
+      "clip_vitb16",
+      "biomedclip",
+      "xrv_densenet"
+    ],
+    "fractions": [
+      0.7,
+      0.1,
+      0.2
+    ],
+    "label_datasets": [
+      "isic2019",
+      "breakhis",
+      "cbis_ddsm",
+      "rfmid",
+      "vindr_cxr",
+      "chexpert",
+      "padchest",
+      "nih14",
+      "nih_google2019"
+    ],
+    "lams": [
+      0.001,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "mc_draws": 100,
+    "mc_queries": 64,
+    "n_perm": 20,
+    "objectives": [
+      "micro.P@10",
+      "micro.mAP",
+      "macro.mAP"
+    ],
+    "perm_chunk": 1024,
+    "priors": [
+      "pair",
+      "macro"
+    ],
+    "resplit_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seed": 0,
+    "stages": [
+      "random_exact"
+    ],
+    "xrv_datasets": [
+      "vindr_cxr",
+      "chexpert",
+      "padchest"
+    ]
+  },
+  "device": "cuda",
+  "stages": {
+    "random_exact": {
+      "seconds": 80.9
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# E2: frozen encoders. Extraction settings (GPU) and evaluation settings.
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest]
+encoders: [resnet50_in, resnet50_random, dinov2_vitb14, clip_vitb16, biomedclip, xrv_densenet]
+xrv_datasets: [vindr_cxr, chexpert, padchest]
+image_size: 224
+batch_size: 64              # inference; sized for a 6 GB GPU (256 is fine with 16 GB or more)
+num_workers: 8
+shard_size: 4096
+amp: auto          # auto = bf16 if supported else fp16 on CUDA; off on CPU
+compile: false     # torch.compile the encoder (PyTorch >= 2.1)
+device: auto
+n_train_queries: 5000
+seed: 0
+eval:
+  ks: [1, 5, 10, 20, 50, 100]
+  lk_Ks: [16, 64, 256, 1024]
+  lk_laws: [uniform, balanced, pop]
+  draws: 4
+  chunk: 256
+  seed: 0
+  n_boot: 1000
+  delta: 0.05

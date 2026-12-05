@@ -1,0 +1,23 @@
+# E7: checks requested in review (nothing is trained; CPU works, a GPU is faster). See src/qbc/experiments/e7_review.py.
+#   labels       queries left out, training-label lazy list vs best fixed list for the test labels, beta of a perfect matcher
+#   random_exact exact expected scores of a random ranking under every metric and weighting (labels only)
+#   perm_oracle  the E6 permutation test for a perfect matcher (reference for P@k and AP@k)
+#   label_aware  frozen encoders + lam * log prior from the training labels, lam chosen on validation
+#   resplit      the audit and the frozen encoders on new random group splits
+stages: [labels, random_exact, perm_oracle, label_aware, resplit]
+label_datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert, padchest, nih14, nih_google2019]
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert]   # image datasets, primary rule
+encoders: [resnet50_in, dinov2_vitb14, clip_vitb16, biomedclip, xrv_densenet]
+xrv_datasets: [vindr_cxr, chexpert, padchest]
+priors: [pair, macro]        # pair credit = common first (P@k, mAP); macro credit = rare first (class-balanced)
+lams: [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1.0]
+objectives: [micro.P@10, micro.mAP, macro.mAP]
+resplit_seeds: [1, 2, 3, 4, 5]
+fractions: [0.7, 0.1, 0.2]
+n_perm: 20
+seed: 0
+chunk: 256          # queries per block for full rankings (lower it if the GPU runs out of memory)
+perm_chunk: 1024
+mc_draws: 100        # random_exact: random rankings for the Monte Carlo check of the closed forms
+mc_queries: 64
+device: auto

@@ -1,0 +1,43 @@
+== 00_install  | Wed, Nov 25, 2026 12:27:21 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/00_install_20261125T122721Z_1649.log
+Checked 96 packages in 7ms
+2026-11-25 12:27:25,181 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+{
+  "time_utc": "2026-11-25T12:27:25Z",
+  "argv": [
+    "C:\\Users\\hozo1\\Desktop\\midl\\github\\src\\qbc\\__main__.py",
+    "env"
+  ],
+  "python": "3.13.15 (main, Sep  1 2026, 14:16:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "host": "DESKTOP-RVEFKD0",
+  "cwd": "C:\\Users\\hozo1\\Desktop\\midl\\github",
+  "qbc_version": "0.1.0",
+  "env": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "QBC_WORK": "C:/Users/hozo1/qbc_work",
+    "OMP_NUM_THREADS": "8",
+    "HF_HOME": "C:/Users/hozo1/qbc_work/weights/hf",
+    "TORCH_HOME": "C:/Users/hozo1/qbc_work/weights/torch",
+    "UV_PROJECT_ENVIRONMENT": null
+  },
+  "determinism": {
+    "QBC_DETERMINISTIC": "1",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "0",
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "tf32_matmul": false,
+    "tf32_cudnn": true
+  },
+  "torch": {
+    "version": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "cuda_available": true,
+    "devices": [
+      "NVIDIA RTX A3000 Laptop GPU"
+    ]
+  },
+torch 2.11.0+cu128 | CUDA available: True | GPU: NVIDIA RTX A3000 Laptop GPU | bf16: True

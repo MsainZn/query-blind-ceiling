@@ -1,0 +1,49 @@
+# E3 (cheap variant): frozen cached ResNet-50 features + MLP projection; many seeds in minutes.
+datasets: [isic2019, breakhis, cbis_ddsm, rfmid, vindr_cxr, chexpert]
+rules: {isic2019: class, cbis_ddsm: jaccard0.5, rfmid: share, breakhis: class, vindr_cxr: share, chexpert: share}
+samplers: [uniform, inbatch, inbatch_logq, balanced, pop]
+seeds: [0, 1, 2]
+anchor_law: micro          # micro = every anchor once per epoch | pair = anchors drawn proportional to degree (see e3_train.py)
+mode: head
+backbone: resnet50_in
+head_features: resnet50_in
+proj_dim: 128
+hidden_dim: 512
+tau: 0.07
+# Same number of candidates per anchor (24) as fine-tuning (e3.yaml, sized for a 6 GB GPU), so head and
+# fine-tune runs are comparable. Head mode itself needs almost no GPU memory.
+# batch_size must equal n_neg + 1, so every sampler sees the same number of candidates per anchor.
+batch_size: 24              # anchors per step = in-batch candidates per anchor
+n_neg: 23                   # shared sampled negatives; candidates per anchor = n_neg + 1 = batch_size
+epochs: 50
+lr: 1.0e-4                  # backbone
+head_lr: 1.0e-3             # projection
+weight_decay: 1.0e-4
+warmup_epochs: 1
+grad_clip: 5.0
+image_size: 224
+amp: auto
+compile: false
+channels_last: true
+num_workers: 8
+eval_batch_size: 128         # inference only (embedding every image for evaluation)
+ckpt_every_epochs: 10       # head runs take minutes; ~13 MB per checkpoint
+ckpt_every_iters: 0
+eval_every_epochs: 5        # full evaluation every 5 epochs and after the last one
+save_embeddings: true       # float16 embeddings of every image at every epoch
+eval_init: true             # also evaluate the untrained model (epoch -1)
+n_train_queries: 2000
+eval_loss_queries: 1024
+beta_cf_n_boot: 200         # bootstrap resamples for the per-epoch beta_CF interval (logging only; not in the run hash)
+select_metric: micro.mAP    # val metric for the reported epoch
+print_every: 50
+device: auto
+eval:
+  ks: [1, 5, 10, 20, 50, 100]
+  lk_Ks: [16, 64, 256, 1024]
+  lk_laws: [uniform, balanced, pop]
+  draws: 4
+  chunk: 256
+  seed: 0
+  n_boot: 300
+  delta: 0.05

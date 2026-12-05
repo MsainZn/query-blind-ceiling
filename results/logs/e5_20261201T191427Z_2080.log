@@ -1,0 +1,48 @@
+== e5  | Tue, Dec  1, 2026  7:14:27 PM | work: /c/Users/hozo1/qbc_work | log: /c/Users/hozo1/qbc_work/logs/e5_20261201T191427Z_2080.log
+2026-12-01 19:14:32,133 INFO qbc: determinism: {'QBC_DETERMINISTIC': '1', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'PYTHONHASHSEED': '0', 'deterministic_algorithms': True, 'deterministic_warn_only': True, 'cudnn_benchmark': False, 'cudnn_deterministic': True, 'tf32_matmul': False, 'tf32_cudnn': True}
+2026-12-01 19:15:02,321 WARNING py.warnings: C:\Users\hozo1\Desktop\midl\github\src\qbc\experiments\e5_pibisa.py:109: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  cur[t] = [float(loss), float(align), float(l1), float(tvl)]
+
+2026-12-01 19:17:24,846 INFO qbc.e5: E5 isic2019: 1 / 200 images
+2026-12-01 19:41:10,483 INFO qbc.e5: E5 isic2019: 11 / 200 images
+2026-12-01 20:04:56,454 INFO qbc.e5: E5 isic2019: 21 / 200 images
+2026-12-01 20:29:07,899 INFO qbc.e5: E5 isic2019: 31 / 200 images
+2026-12-01 20:53:24,960 INFO qbc.e5: E5 isic2019: 41 / 200 images
+2026-12-01 21:17:31,992 INFO qbc.e5: E5 isic2019: 51 / 200 images
+2026-12-01 21:41:43,453 INFO qbc.e5: E5 isic2019: 61 / 200 images
+2026-12-01 22:05:58,604 INFO qbc.e5: E5 isic2019: 71 / 200 images
+2026-12-01 22:30:11,485 INFO qbc.e5: E5 isic2019: 81 / 200 images
+2026-12-01 22:54:20,972 INFO qbc.e5: E5 isic2019: 91 / 200 images
+2026-12-01 23:18:28,868 INFO qbc.e5: E5 isic2019: 101 / 200 images
+2026-12-01 23:42:36,055 INFO qbc.e5: E5 isic2019: 111 / 200 images
+2026-12-02 00:06:41,407 INFO qbc.e5: E5 isic2019: 121 / 200 images
+2026-12-02 00:30:52,867 INFO qbc.e5: E5 isic2019: 131 / 200 images
+2026-12-02 00:54:56,155 INFO qbc.e5: E5 isic2019: 141 / 200 images
+2026-12-02 01:18:59,353 INFO qbc.e5: E5 isic2019: 151 / 200 images
+2026-12-02 01:43:01,404 INFO qbc.e5: E5 isic2019: 161 / 200 images
+2026-12-02 02:07:04,216 INFO qbc.e5: E5 isic2019: 171 / 200 images
+2026-12-02 02:31:05,724 INFO qbc.e5: E5 isic2019: 181 / 200 images
+2026-12-02 02:55:07,931 INFO qbc.e5: E5 isic2019: 191 / 200 images
+2026-12-02 03:16:48,798 INFO qbc.e5: E5 isic2019: {'n': 200, 'blind_border_enrichment_mean': 0.8973367309259871, 'encoder_border_enrichment_mean': 0.8481989069205399, 'wilcoxon_p': 0.0009775835866034995, 'diff_boot_ci': [0.02477907640271588, 0.07265786024047217]}
+2026-12-02 03:19:21,152 INFO qbc.e5: E5 cbis_ddsm: 1 / 200 images
+2026-12-02 03:43:23,146 INFO qbc.e5: E5 cbis_ddsm: 11 / 200 images
+2026-12-02 04:07:24,774 INFO qbc.e5: E5 cbis_ddsm: 21 / 200 images
+2026-12-02 04:31:26,147 INFO qbc.e5: E5 cbis_ddsm: 31 / 200 images
+2026-12-02 04:55:28,128 INFO qbc.e5: E5 cbis_ddsm: 41 / 200 images
+2026-12-02 05:19:28,733 INFO qbc.e5: E5 cbis_ddsm: 51 / 200 images
+2026-12-02 05:43:30,362 INFO qbc.e5: E5 cbis_ddsm: 61 / 200 images
+2026-12-02 06:07:31,707 INFO qbc.e5: E5 cbis_ddsm: 71 / 200 images
+2026-12-02 06:31:33,134 INFO qbc.e5: E5 cbis_ddsm: 81 / 200 images
+2026-12-02 06:55:35,857 INFO qbc.e5: E5 cbis_ddsm: 91 / 200 images
+2026-12-02 07:19:37,163 INFO qbc.e5: E5 cbis_ddsm: 101 / 200 images
+2026-12-02 07:43:37,849 INFO qbc.e5: E5 cbis_ddsm: 111 / 200 images
+2026-12-02 08:07:39,664 INFO qbc.e5: E5 cbis_ddsm: 121 / 200 images
+2026-12-02 08:31:40,978 INFO qbc.e5: E5 cbis_ddsm: 131 / 200 images
+2026-12-02 08:55:42,517 INFO qbc.e5: E5 cbis_ddsm: 141 / 200 images
+2026-12-02 09:19:46,338 INFO qbc.e5: E5 cbis_ddsm: 151 / 200 images
+2026-12-02 09:44:00,117 INFO qbc.e5: E5 cbis_ddsm: 161 / 200 images
+2026-12-02 10:07:49,234 INFO qbc.e5: E5 cbis_ddsm: 171 / 200 images
+2026-12-02 10:23:24,178 INFO qbc.e5: E5 cbis_ddsm: 181 / 200 images
+2026-12-02 10:38:03,273 INFO qbc.e5: E5 cbis_ddsm: 191 / 200 images
+2026-12-02 10:51:16,815 INFO qbc.e5: E5 cbis_ddsm: {'n': 200, 'blind_border_enrichment_mean': 0.9881043101722996, 'encoder_border_enrichment_mean': 1.0035633164582152, 'wilcoxon_p': 0.04281784326735476, 'diff_boot_ci': [-0.031924143762482954, 0.0004965071473270574]}

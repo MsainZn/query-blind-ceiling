@@ -1,0 +1,11 @@
+work/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+local.env
+kaggle.json
+
+# not part of the public repository
+_not_public/
+.DS_Store
