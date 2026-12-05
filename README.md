@@ -13,6 +13,10 @@ This repository implements a label-only audit that measures the free part before
 
 The audit needs only the labels and the protocol, which is the relevance rule, the query weighting, the split and the candidates. It runs in minutes on a CPU.
 
+![Overview of the lazy list and the query-blind audit](assets/fig_overview.png)
+
+*(a) A lazy list returns the same images to every query, and its score relative to a random ranking depends only on the protocol (ISIC 2019). (b) The query-blind audit. The labels and the protocol define a credit q(v), from which follow the ceiling Λ and the lazy list.*
+
 ## Main findings
 
 * All nine audited benchmarks have a free part.
@@ -21,6 +25,35 @@ The audit needs only the labels and the protocol, which is the relevance rule, t
 * The list reaches 40% to 43% of the P@10 gain of fine-tuned ResNet-50 networks without looking at the image. The networks keep at most 2% of their gain when each query receives the results of another query, so they earn it by matching. A random ranking is therefore too low a baseline, as it credits every model with a gain that needs no image.
 * The protocol alone yields three to seven different best models per dataset.
 * In training, the negative sampler sets how much popularity a network learns. Networks learn less of it from popularity negatives than from uniform ones in 16 of 17 combinations of model, dataset and anchor order. In-batch negatives with anchors drawn per relevant pair act as popularity negatives without log Q correction.
+
+## Results at a glance
+
+Test scores under the primary rule of each dataset with micro averaging, given as P@10 / mAP. The lazy list uses the training labels only and never looks at the image. Random is the exact expected score of a random ranking. Bold marks a lazy list above every frozen encoder.
+
+| Dataset | Random | Lazy list | Best frozen encoder | Trained head | Fine-tuned ResNet-50 |
+|---|---|---|---|---|---|
+| ISIC 2019 | 0.322 / 0.322 | 0.509 / **0.552** | 0.561 / 0.416 | 0.667 / 0.727 | 0.760 / 0.811 |
+| BreakHis | 0.257 / 0.258 | **0.517** / **0.538** | 0.417 / 0.296 | 0.529 / 0.584 | |
+| CBIS-DDSM | 0.143 / 0.146 | 0.268 / **0.313** | 0.343 / 0.229 | 0.432 / 0.471 | 0.452 / 0.442 |
+| RFMiD | 0.150 / 0.154 | 0.375 / 0.289 | 0.494 / 0.313 | 0.645 / 0.629 | 0.716 / 0.699 |
+| VinDr-CXR | 0.543 / 0.544 | 0.705 / **0.730** | 0.817 / 0.635 | 0.834 / 0.857 | |
+| CheXpert | 0.588 / 0.588 | **0.881** / **0.813** | 0.688 / 0.661 | 0.692 / 0.724 | |
+
+![Spider plots of every metric for the lazy lists, frozen encoders and trained head](assets/fig_spider_metrics.png)
+
+*Primary-rule test scores of the two lazy lists, the five frozen encoders (shaded range) and the trained head. Micro-averaged metrics are on the right and class-balanced ones (bal) on the left, growing outwards. The common-first lazy list lies above the encoder range under mAP on five of six datasets but under P@10 only on BreakHis and CheXpert. Under class-balanced mAP, the rare-first list lies above it on all six and above the head on CheXpert (0.810 against 0.503).*
+
+![Class-balanced R@10 of the frozen encoders before and after debiasing](assets/fig_debias.png)
+
+*Class-balanced R@10 of each frozen encoder before (solid) and after (light) debiasing at inference, relative to the rare-first lazy list (dashed). Only on ISIC 2019 and RFMiD does every debiased encoder beat it.*
+
+![Popularity sensitivity and popularity slopes of the trained models](assets/fig_spider_training.png)
+
+*(a) Popularity sensitivity S_pop (median over models, pair weighting, K = 1024), where the dashed polygon marks a pure popularity ranker. (b, c) Popularity slope β of the trained heads for each negative sampler, with every image an anchor once per epoch (b) and with anchors drawn per relevant pair (c).*
+
+![Number of training settings in which each prediction holds](assets/fig_predictions.png)
+
+*Number of training settings in which each prediction about the negative samplers holds, fails or is not resolved by the paired bootstrap. A setting is a combination of dataset and anchor order. The projection heads cover six datasets with three seeds, and the fine-tuned networks three datasets with two seeds.*
 
 ## Why it matters
 
@@ -48,6 +81,10 @@ The study covers nine public datasets and 23 combinations of dataset and relevan
 | NIH ChestX-ray14 | chest radiography | audit only (labels) |
 | NIH ChestX-ray14 expert relabels (Google 2019) | chest radiography | audit only (labels) |
 
+![Retrieval examples from the six image datasets](assets/fig_examples.png)
+
+*Test queries from the six image datasets with the first five images returned by the lazy list, which is the same for every query, and by the frozen BiomedCLIP encoder. Green frames mark relevant images and orange frames irrelevant ones under the primary rule. For each dataset, the upper query is drawn at random from the half of the test queries with more relevant training images, and the lower query from the other half.*
+
 Single-label data use the class rule. Multi-label data use three rules, which are a shared finding, a Jaccard index of the label sets above a threshold, and identical label sets.
 
 The models are as follows.
@@ -70,6 +107,7 @@ tests/        synthetic test suite (CPU)
 figures/      make_figures.py and perm_exact.py rebuild the paper's figures, tables and numbers from results/;
               make_examples.py draws the retrieval examples from prepared data and cached features
 results/      the result tables behind every number in the paper, and the run logs in results/logs/
+assets/       the figures shown in this README
 ```
 
 | Experiment | Script | What it computes | Paper |
